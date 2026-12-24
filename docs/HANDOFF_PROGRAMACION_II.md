@@ -1,0 +1,131 @@
+# Traspaso de Programación II
+
+## Estado al 24 de diciembre de 2026
+
+El trabajo local está verificado y organizado en commits en la rama `chore/programacion-ii-cierre`, creada desde `main` en `80c9c6c`. **No se ha publicado nada**: la rama no se subió, no se creó el repositorio de distribución y no se envió la actualización a Marketplace.
+
+### Archivos de la entrega
+
+Se generan en el equipo de autor y quedan fuera de Git.
+
+| Archivo en `outputs/` | Uso | SHA-256 |
+| --- | --- | --- |
+| `programacionii-academy/ProgramacionII-Academy-2026-12-24.zip` | Importar en PyCharm o enviar a Marketplace | `7e53a687a8a7964244555e79882fa9d9009663ec6778ca10fdd7c1ca304cdbcc` |
+| `publicacion/ProgramacionII-Estudiante-PyCharm-2026-12-24.zip` | Abrir como carpeta, sin Academy | `54f1765b39fa0582d31121a7329a619d00af6694b589a2d4470bb72d1b406a15` |
+| `publicacion/ProgramacionII-Docente-Publico-2026-12-24.zip` | Guías, presentaciones, criterios y curso | `7f2dbd39111b267ce34be66e0a65e1d18610acd7020fa9b29f695e4ca9beb9e8` |
+| `publicacion/ProgramacionII-Docente-RESERVADO-2026-12-24.zip` | Soluciones y planilla con claves. **No publicar** | `e42e99e79149c7d86fe20d4e9efc7f28fbd6545ae249d05abc180437cf01b9f6` |
+| `programacionii-academy/ProgramacionII-Academy-Piloto-2026-12-09.zip` | Piloto anterior, conservado sin cambios | `03850c28f5c7dc367b032d6c84cd6b5a4005326e56b97e2e37fa184fe2052048` |
+
+### Qué falta
+
+1. Aprobar el nombre de la rama y subirla. El remoto es público.
+2. Crear o elegir el repositorio de distribución y publicar los paquetes, salvo el reservado.
+3. Recorrer el ZIP nuevo en la interfaz de PyCharm: **Check** con respuesta incorrecta y correcta, un cuestionario y los diagramas en tema claro y oscuro. La importación solo se probó por línea de comandos.
+4. Enviar la actualización de la ficha 37186 y confirmar que se recibió.
+5. Hacer el piloto en un equipo del colegio.
+
+El corrector tiene un límite conocido. En las tareas `unittest`, la entrega comparte proceso con las pruebas y podría falsificar el informe. El CSV marca esos puntajes como **Provisional** y el docente debe leer el código.
+
+Las instrucciones vigentes para trabajar en el proyecto son las de AGENTS.md. Usa identificadores de credenciales y configuración en inglés. El contenido educativo y la comunicación con el docente van en español.
+
+## Qué es el proyecto
+
+Curso de Python de Programación de Computadoras para undécimo grado del Bachillerato en Tecnología Informática de Panamá. Sigue el programa de MEDUCA, con cuatro horas de dedicación indicadas en la ficha. El plan oficial es el mínimo. Se pueden incorporar temas y prácticas complementarias.
+
+| Trimestre | Lecciones | Proyecto guiado |
+| --- | --- | --- |
+| I | Historia y paradigmas, ambiente de desarrollo, comentarios e identificadores, variables y tipos, operadores y entrada/salida | Tarjeta de presentación |
+| II | Condicionales, ciclos, funciones, subrutinas y uso crítico de IA generativa | Calculadora de notas |
+| III | Vectores, matrices, listas dinámicas, pilas y diccionarios | Inventario escolar |
+
+- El curso tiene **15 lecciones, 3 proyectos y 184 actividades**. Hay 84 talleres `edu`, 22 ejercicios `output`, 60 cuestionarios y 18 lecturas o introducciones.
+- El título de JetBrains Marketplace es **Computer Programming II**. El curso sigue en español. Para la ficha se preparó una frase de apertura en inglés de acuerdo con la lista de revisión de JetBrains.
+- El alumnado trabaja en PyCharm con JetBrains Academy, Python 3.15 y `uv`. Puede completar el material sin un asistente de IA. La lección sobre IA trae código para analizar y verificar.
+- El docente puede recibir archivos `.py` por cualquier canal. No hay una dependencia de Studio. El corrector automatiza hasta 400 puntos de funcionamiento. Diseño, pruebas propias y explicación se califican con 200 puntos cada uno. El colegio aplica su propia fórmula y redondeo para convertir el total sobre 1000.
+- Hay tres retos individuales supervisados. Sus soluciones de referencia se conservan en el material docente reservado.
+- Los diagramas deben explicar qué cambia en el programa, incluir texto alternativo y preguntas de predicción. Los visuales propios tienen variantes para tema claro y oscuro donde corresponde. El retrato de Guido van Rossum es de Daniel Stroud, con atribución y licencia CC BY-SA 4.0 en la actividad.
+
+Consulta la [cobertura de MEDUCA](COBERTURA_MEDUCA.md), el [plan de acción](PLAN_ACCION_PROGRAMACION_II.md), la [revisión visual y editorial](PLAN_REVISION_VISUAL_Y_EDITORIAL.md) y las guías de [instalación](INSTALACION_LABORATORIO.md), [evaluación](EVALUACION_DOCENTE.md) y [Marketplace](../MARKETPLACE.md).
+
+## Reglas para los commits
+
+Las configuraciones del IDE, metadatos remotos, cachés, credenciales, datos escolares, respuestas reservadas y el XLSX con claves deben quedar fuera de cualquier commit que vaya a un remoto público. `.gitignore` excluye `outputs/`, `course-remote-info.yaml` y los parches de `docs/soluciones_autor/`. Los parches existen solo en el equipo de autor y en el paquete reservado: guarda una copia de respaldo.
+
+Prepara los commits con rutas explícitas. Mantén juntos los enunciados, las plantillas, los marcadores y las pruebas relacionadas. Los directorios `--archive=` y `--output=` de una ejecución antigua del IDE solo contienen carpetas vacías. La rama local `marketplace`, en `eb35bf1`, sigue marcada como trabajo en progreso.
+
+## Parches de autor
+
+Los parches de `docs/soluciones_autor/` sustituyen partes de las plantillas en copias temporales. En la copia de autor, cada `offset` y `length` se mide en unidades UTF-16 sobre el código resuelto. El `placeholder_text` debe reconstruir exactamente el fragmento de la plantilla de estudiante. Al corregir títulos o metadatos con el IDE, hay que volver a probar los parches.
+
+Los ocho conflictos anteriores están resueltos y los seis parches se aplican al curso vigente. Compruébalo después de cada cambio en una ficha o plantilla. Aplica los parches en una copia temporal, nunca en la rama activa.
+
+```bash
+for parche in docs/soluciones_autor/*.patch; do
+  printf '\n%s\n' "$parche"
+  git apply --check "$parche"
+done
+```
+
+El ZIP de Academy se genera desde la copia con las 103 soluciones de práctica. Para la copia de verificación docente agrega también las tres soluciones reservadas. El procedimiento está en [Soluciones de autor](soluciones_autor/README.md).
+
+## Cómo probar
+
+### Instalación y ejercicios
+
+```bash
+uv sync --locked
+uv run --locked python herramientas/comprobar_instalacion.py
+```
+
+Para una actividad, abre la terminal **en su carpeta**. Por ejemplo, `lesson_02_ambiente_desarrollo/edu_task_configurarpycharm` tiene un `tests/` propio.
+
+```bash
+uv run --locked python -m unittest discover -s tests
+```
+
+Para la comprobación total prepara las copias de autor y ejecuta este comando desde la raíz.
+
+```bash
+uv run --locked python herramientas/verificar_curso.py "$docente"
+```
+
+El resultado de referencia es **106 actividades de programación y 427 casos** aprobados. Los tres proyectos usan importaciones con el nombre completo de su carpeta. Se mantiene la ejecución como módulo desde la carpeta del proyecto para quienes ya la usan. Desde la raíz, el segundo proyecto puede ejecutarse con `uv run --locked python -m course_guided_project_ii_control.third_task.main` después de resolver los pasos previos.
+
+JetBrains Academy compara toda la salida, incluido el salto de línea final. El verificador de autor reproduce esa comparación. También mantiene abierta la entrada como el IDE. Para los ejercicios que leen varias líneas, respeta el marcador `FIN` cuando lo indique la consigna. Conserva las claves y los resultados esperados salvo cuando se corrija intencionalmente una contradicción.
+
+### PyCharm y ZIP
+
+1. En la copia docente, configura la `.venv` de Python 3.15. En la raíz del árbol **Course**, haz clic derecho y abre **Course Creator → Check Selected Tasks**. Esta ruta gráfica completó el curso con **All tasks are solved correctly** en la revisión del piloto. El comando interno `validateCourse --tests=true` agotaba el tiempo porque esperaba, sin mostrarlo en la terminal, el aviso de confianza del proyecto. Con las rutas de la copia temporal registradas como confiables en un IDE aislado termina en unos 90 segundos. El 24 de diciembre aprobó las **106 actividades de programación**. Marca como fallidos los 60 cuestionarios porque no selecciona respuestas. Ocurre igual con el ZIP piloto, cuyos cuestionarios se aprobaron en la interfaz. Los cuestionarios nuevos se deben comprobar en PyCharm.
+2. En la copia de autor para estudiantes, usa **Course Creator → Create Course Archive**. La opción **My Courses → Open Course from Disk** importa el archivo oficial. El ZIP normal generado por `herramientas/empaquetar_piloto.py` se abre como carpeta y sirve con Python o **Run**.
+3. Importa el ZIP en un directorio vacío y verifica que abra con 18 unidades y 184 actividades. Prueba **Check** con la plantilla y una respuesta válida para «Hola, mundo» y una actividad `unittest`. Repite la secuencia de pasos en Inventario. Abre un cuestionario y comprueba diagramas y créditos en **Task**, en tema claro, oscuro y sin conexión.
+4. Repite el recorrido en la máquina real del colegio. Desde la copia importada selecciona la `.venv` de `uv sync --locked` y ejecuta la comprobación de instalación. Registra la versión del IDE, del complemento y el entorno.
+
+El ZIP piloto disponible es `outputs/programacionii-academy/ProgramacionII-Academy-Piloto-2026-12-09.zip`. También está en `/home/cristianasprilla/Downloads/` con el mismo nombre. Ambos se comprobaron con SHA-256 `03850c28f5c7dc367b032d6c84cd6b5a4005326e56b97e2e37fa184fe2052048`. Es un ZIP de JetBrains válido y probado **antes** de la última tanda de cambios editoriales. Las versiones antiguas de igual carpeta se conservan como historial.
+
+### Corrector docente
+
+El corrector necesita la imagen local `python:3.15-slim` y acceso a Docker. Utiliza ejemplos inventados. No es necesario recopilar nombres ni correos.
+
+```bash
+docker image inspect python:3.15-slim --format '{{.Id}}'
+uv run --locked python herramientas/calificar_lote.py \
+  P2-reto_individual /ruta/a/entregas-ficticias --salida /ruta/a/resultados-nuevos.csv
+```
+
+Prepara tres entregas ficticias, una correcta, una parcialmente correcta y otra incompleta. Comprueba que el CSV refleje puntuación, evidencia y estado de revisión. Prueba también un paso con dependencias como `P3-fourth_task`, entregando `main.py` y las carpetas `first_task`, `second_task` y `third_task` con sus `main.py`. Copia las primeras siete columnas del CSV a **Lote** desde B7 y completa los tres criterios manuales. Usa la fórmula de notas del colegio.
+
+El 24 de diciembre se probó con nueve entregas ficticias y con las 106 soluciones de autor, todas con puntaje completo. También se probaron diez entregas hostiles que leían la respuesta, falsificaban el informe, inundaban la salida o terminaban con un código reservado. Ninguna obtuvo puntos, detuvo el lote ni dejó contenedores activos. La planilla se recalculó con los CSV resultantes.
+
+## Material pendiente por entregar
+
+| Entregable | Estado | Qué falta |
+| --- | --- | --- |
+| Revisión editorial y visual | Marcadores, cuestionarios y consignas corregidos. Se agregó el diagrama ausente de la lección 3 | Ver los diagramas en la interfaz de PyCharm |
+| Presentaciones | Cuatro PDF compilados y revisados, con [notas docentes](presentaciones/NOTAS_DOCENTES.md) | Nada pendiente |
+| Evaluación | Planilla sincronizada, edición pública sin claves y corrector probado | Probarlo con un docente |
+| Paquetes | Extraídos en carpetas limpias, con enlaces, pruebas e instalación comprobados | Publicarlos |
+| Repositorio de distribución | Nombre considerado: `programacion-ii-curso` | Autorizar y crear el destino |
+| JetBrains Marketplace | Ficha **37186**, versión inicial enviada | Actualizar la ficha y confirmar la recepción |
+| Piloto escolar | USB preparada con el piloto anterior | Copiar el ZIP nuevo y probar en el colegio |
+
+Para enviar una revisión, consulta la [ficha de JetBrains](https://plugins.jetbrains.com/plugin/37186-programaci-n-ii/edit), la [lista de aprobación](https://github.com/jetbrains-academy/.github/blob/main/marketplace_checklist.md) y la [guía de actualizaciones](https://plugins.jetbrains.com/docs/marketplace/plugin-updates.html).
