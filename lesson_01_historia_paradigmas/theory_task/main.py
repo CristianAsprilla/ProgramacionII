@@ -1,6 +1,7 @@
-def hello():
-    print('Hello!')
+def saludar():
+    print("¡Hola!")
 
-# Run this program to see the result
-if __name__ == '__main__':
-    hello()
+
+# Ejecuta este programa para ver el resultado.
+if __name__ == "__main__":
+    saludar()

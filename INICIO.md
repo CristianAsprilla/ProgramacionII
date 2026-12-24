@@ -22,6 +22,10 @@ El laboratorio necesita PyCharm y `uv` instalados. En la primera preparación,
 Python está disponible, puedes usar `uv sync --locked --offline`.
 [Instalación de uv](https://docs.astral.sh/uv/getting-started/installation/)
 
+**Si importaste el curso con JetBrains Academy**, haz también los pasos 3 y 4.
+PyCharm puede crear la `.venv` con otra versión de Python al importarlo.
+`uv sync --locked` la reemplaza por una con Python 3.15.
+
 ## Tu primer ejercicio
 
 En `lesson_02_ambiente_desarrollo/output_task_holamundo` abre `task.md`

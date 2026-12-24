@@ -56,12 +56,25 @@ los cuestionarios, la planilla y el corrector quedan fuera de ese archivo.
 ### Opción B. Importar como curso de JetBrains Academy
 
 Instala el plugin en la máquina piloto y en el equipo docente. Usa
-el ZIP del curso interactivo, `ProgramacionII-Academy-2026-12-24.zip`.
+el ZIP del curso interactivo, `ProgramacionII-Academy-2026-12-24.1.zip`.
 Para actualizarlo desde el proyecto de autor, usa **Create Course Archive**
 en PyCharm. En una cuenta de estudiante, abre
 **My Courses → Open Course from Disk** y selecciona ese archivo. Si el
-intérprete todavía no está configurado, selecciona la `.venv` de la copia
-importada o créala desde una terminal en su raíz con `uv sync --locked`.
+equipo ya tenía una versión anterior, PyCharm avisa que el curso existe.
+Elige **Create New** para usar la nueva. **Open Existing** abre la anterior.
+
+Después de importar, ejecuta siempre estos comandos en la terminal, desde la
+raíz del curso. PyCharm puede proponer otra versión instalada, como Python
+3.14, y crear la `.venv` con ella. El primer comando la reemplaza por una
+con Python 3.15.
+
+```bash
+uv sync --locked
+uv run --locked python herramientas/comprobar_instalacion.py
+```
+
+Comprueba que la barra inferior de PyCharm muestre Python 3.15. Si no,
+vuelve a seleccionar la `.venv` del curso como intérprete.
 
 Prueba **Check** con el ejercicio `Hola, mundo`: verifica que detecta la
 plantilla inicial y que acepta el saludo correcto. Abre también una lección

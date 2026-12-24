@@ -21,6 +21,8 @@ como en el ejemplo, o `match/case` para elegir entre opciones concretas.
 
 Usamos `==` (igual), `!=` (distinto), `<`, `>`, `<=` y `>=`. No confundas `==` con `=`, que asigna un valor. Las condiciones se combinan con `and`, `or` y `not`.
 
+PyCharm puede dibujar unidos los dos caracteres de un operador en este panel. En el teclado siempre se escriben por separado y sin espacio: «mayor o igual» es el signo `>` seguido de `=`.
+
 ### ¿Qué sucede justo en el mínimo?
 
 ![La decisión nota mayor o igual que 3.0 tiene dos ramas. La nota 3.0 alcanza el mínimo y la nota 2.9 queda por debajo.](decision_umbral.png)

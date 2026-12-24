@@ -20,6 +20,8 @@ Las funciones básicas de PyCharm son gratuitas. Los ejercicios del curso usan l
    uv run --locked python herramientas/comprobar_instalacion.py
    ```
 
+   No omitas este paso aunque PyCharm ya haya creado un entorno al abrir el curso, porque puede haber usado otra versión de Python. `uv sync --locked` lo reemplaza por uno con Python 3.15.
+
    El segundo comando muestra `Python 3.15.x`, donde `x` identifica la revisión instalada. El último ejecuta tres pruebas y termina con `OK` si el entorno está listo.
 
 4. Comprueba que **Python Interpreter** en PyCharm apunte a la `.venv` del curso. Si el IDE te pide seleccionar un intérprete, el archivo es `.venv/Scripts/python.exe` en Windows o `.venv/bin/python` en Linux y macOS.
