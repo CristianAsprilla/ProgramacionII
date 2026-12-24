@@ -7,7 +7,7 @@ from zipfile import ZIP_DEFLATED, ZipFile
 
 CURSO = Path(__file__).resolve().parent.parent
 ARCHIVOS_COMUNES = (
-    ".gitignore", ".courseignore", ".python-version", "pyproject.toml", "uv.lock",
+    ".gitignore", ".courseignore", ".python-version", ".noai", "pyproject.toml", "uv.lock",
     "INICIO.md", "LICENSE", "COLABORADORES.md", "course-info.yaml",
     "herramientas/comprobar_instalacion.py",
 )

@@ -12,6 +12,10 @@ vendor:
   name: Cristian Asprilla
 programming_language: Python
 environment: unittest
+solutions_hidden: true
+disabled_features:
+  - ai-completion
+  - ai-hints
 content:
   - lesson_01_historia_paradigmas
   - lesson_02_ambiente_desarrollo
@@ -43,6 +47,8 @@ additional_files:
   - name: uv.lock
     visible: true
   - name: .python-version
+    visible: true
+  - name: .noai
     visible: true
   - name: herramientas/comprobar_instalacion.py
     visible: true

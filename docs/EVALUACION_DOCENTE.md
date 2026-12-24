@@ -21,10 +21,28 @@ con el reto correspondiente.
 ### Preparación del laboratorio para el reto individual
 
 En una sesión supervisada, deja disponibles el curso, Python y el depurador.
-Si JetBrains AI Assistant está habilitado, puedes desactivarlo para el
-proyecto desde el menú de JetBrains AI o con un archivo vacío `.noai` en la
-raíz del proyecto del estudiante. Para otras extensiones de IA instaladas,
-revisa sus controles en **Settings → Plugins → Installed**.
+El curso importado con JetBrains Academy ya desactiva el autocompletado con
+IA de PyCharm y trae un archivo `.noai`, que apaga AI Assistant en el
+proyecto. No hay que configurar cada máquina. La lista normal de nombres y
+funciones de Python sigue disponible.
+
+PyCharm guarda ese ajuste al cerrarse. Después de importar el curso por
+primera vez, ciérralo una vez con **File → Exit**. Si el equipo se apaga
+antes, el autocompletado con IA puede volver y hay que importar otra copia.
+
+Quedan dos controles a cargo del docente:
+
+- **Get Hint.** Después de un **Check** fallido, JetBrains Academy ofrece este
+  botón también en los retos. Muestra una pista escrita por IA y envía el
+  código a JetBrains. El curso pide desactivarlo, pero la versión 2026.10 del
+  complemento no lo aplica. Indica al grupo que no lo use y supervisa la
+  sesión.
+- **Otras extensiones de IA.** Revisa **Settings → Plugins → Installed**.
+
+En el ZIP que se abre como carpeta, sin JetBrains Academy, el autocompletado
+con IA sigue activo. Se apaga en **Settings → Editor → General → Code
+Completion → Inline**. Para un reto calificado conviene usar la versión de
+JetBrains Academy.
 [Controles de AI Assistant](https://www.jetbrains.com/help/ai-assistant/disable-ai-assistant.html)
 [Administración de plugins en PyCharm](https://www.jetbrains.com/help/pycharm/managing-plugins.html)
 
