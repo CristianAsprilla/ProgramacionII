@@ -114,8 +114,8 @@ pruebas al ejercicio y vuelve a ejecutar el lote con otro nombre de salida.
 
 En las tareas `unittest`, el código entregado se ejecuta junto a las pruebas.
 Un programa escrito para falsificar el informe podría obtener el puntaje
-completo. Lee el código antes de registrar la nota y confírmala con la
-demostración individual.
+completo, por eso el CSV marca el resultado como **Provisional**. Lee el
+código antes de registrar la nota y confírmala con la demostración individual.
 
 Para un taller con varios módulos, guarda una carpeta por estudiante.
 Coloca `main.py` y los módulos de ese taller directamente en ella. Si el

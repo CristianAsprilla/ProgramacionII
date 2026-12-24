@@ -281,7 +281,8 @@ def main():
                 total = resultado["total"]
                 puntos = (800 * resultado["aprobadas"] + total) // (2 * total)
                 evidencia = resultado["evidencia"]
-                estado = "Pruebas ejecutadas"
+                # En unittest la entrega comparte proceso con las pruebas y podría falsificar el informe.
+                estado = "Pruebas ejecutadas" if tipo == "output" else "Provisional"
             resultados.append([nombre, opciones.actividad, puntos, "", "", "", evidencia, estado])
         with opciones.salida.open("x", newline="", encoding="utf-8-sig") as archivo:
             escritor = csv.writer(archivo)
@@ -291,7 +292,7 @@ def main():
     except (OSError, ValueError, subprocess.TimeoutExpired) as error:
         parser.exit(1, f"{error}\n")
     resumen = Counter(fila[-1] for fila in resultados)
-    print(f"{len(resultados)} entregas. {resumen['Pruebas ejecutadas']} verificadas, "
+    print(f"{len(resultados)} entregas. {len(resultados) - resumen['Revisar']} con puntaje, "
           f"{resumen['Revisar']} para revisar. CSV: {opciones.salida}")
 
 
