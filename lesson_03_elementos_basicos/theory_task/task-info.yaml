@@ -9,3 +9,9 @@ files:
   - name: academy_logo_dark.png
     visible: false
     is_binary: true
+  - name: partes_instruccion.png
+    visible: false
+    is_binary: true
+  - name: partes_instruccion_dark.png
+    visible: false
+    is_binary: true
