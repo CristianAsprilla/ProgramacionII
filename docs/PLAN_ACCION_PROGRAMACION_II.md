@@ -100,5 +100,7 @@ Al cerrar cada sesión, registrar la unidad o entregable, qué se modificó, la 
 - El corrector compara la salida esperada fuera del contenedor, valida el informe de las pruebas y marca como provisional el puntaje de las tareas `unittest`.
 - La validación nativa de JetBrains Academy aprobó las 106 actividades de programación. No responde cuestionarios, así que esos quedan para la revisión en la interfaz.
 - `herramientas/empaquetar_docente.py` crea el paquete docente público y el reservado.
+- Al recorrer ese ZIP en la interfaz se encontraron y corrigieron varios problemas, y se generó `ProgramacionII-Academy-2026-12-24.1.zip`. Los mensajes de error mostraban invertidos el valor esperado y el obtenido en 71 archivos de pruebas. Las soluciones de práctica se podían abrir después de un fallo. Varias opciones de cuestionarios mostraban tildes dañadas.
+- El curso importado desactiva el autocompletado con IA de PyCharm. **Get Hint** sigue visible y queda a cargo de la supervisión docente.
 
-Falta probar el ZIP nuevo en la interfaz de PyCharm y en un equipo del colegio, hacer público el repositorio de distribución `programacion-ii-curso` y enviar la actualización a Marketplace.
+Falta probar el ZIP nuevo en un equipo del colegio, hacer público el repositorio de distribución `programacion-ii-curso` y enviar la actualización a Marketplace.

@@ -2,7 +2,7 @@
 
 ## Estado al 24 de diciembre de 2026
 
-El trabajo local está verificado y organizado en commits en la rama `chore/programacion-ii-cierre`, creada desde `main` en `80c9c6c`. La rama está en GitHub y su revisión se sigue en el [PR 1](https://github.com/CristianAsprilla/ProgramacionII/pull/1) hacia `main`. Los tres paquetes compartibles están en la versión preliminar [v2026.12.24](https://github.com/CristianAsprilla/programacion-ii-curso/releases/tag/v2026.12.24) de `programacion-ii-curso`, un repositorio **privado** por ahora. El paquete reservado no se subió. Falta enviar la actualización a Marketplace.
+El trabajo local está verificado y organizado en commits en la rama `chore/programacion-ii-cierre`, creada desde `main` en `80c9c6c`. La rama está en GitHub y su revisión se sigue en el [PR 1](https://github.com/CristianAsprilla/ProgramacionII/pull/1) hacia `main`. Los tres paquetes compartibles están en la versión preliminar [v2026.12.24.1](https://github.com/CristianAsprilla/programacion-ii-curso/releases/tag/v2026.12.24.1) de `programacion-ii-curso`, un repositorio **privado** por ahora. El paquete reservado no se subió. Falta enviar la actualización a Marketplace.
 
 ### Archivos de la entrega
 
@@ -10,19 +10,31 @@ Se generan en el equipo de autor y quedan fuera de Git.
 
 | Archivo en `outputs/` | Uso | SHA-256 |
 | --- | --- | --- |
-| `programacionii-academy/ProgramacionII-Academy-2026-12-24.zip` | Importar en PyCharm o enviar a Marketplace | `7e53a687a8a7964244555e79882fa9d9009663ec6778ca10fdd7c1ca304cdbcc` |
-| `publicacion/ProgramacionII-Estudiante-PyCharm-2026-12-24.zip` | Abrir como carpeta, sin Academy | `54f1765b39fa0582d31121a7329a619d00af6694b589a2d4470bb72d1b406a15` |
-| `publicacion/ProgramacionII-Docente-Publico-2026-12-24.zip` | Guías, presentaciones, criterios y curso | `7f2dbd39111b267ce34be66e0a65e1d18610acd7020fa9b29f695e4ca9beb9e8` |
-| `publicacion/ProgramacionII-Docente-RESERVADO-2026-12-24.zip` | Soluciones y planilla con claves. **No publicar** | `e42e99e79149c7d86fe20d4e9efc7f28fbd6545ae249d05abc180437cf01b9f6` |
+| `programacionii-academy/ProgramacionII-Academy-2026-12-24.1.zip` | Importar en PyCharm o enviar a Marketplace | `8bb4caf3efe0e5c9e57cbcd54bac41fc638e597ab722ac98593d35db4ee100dd` |
+| `publicacion/ProgramacionII-Estudiante-PyCharm-2026-12-24.1.zip` | Abrir como carpeta, sin Academy | `bcd839e4534ec381ae838aaef26d9d106124dce16c339a6323c54d05b3ae38e5` |
+| `publicacion/ProgramacionII-Docente-Publico-2026-12-24.1.zip` | Guías, presentaciones, criterios y curso | `c0cdaa24e94b6d72f8090af47b4aa726df5c99183fa2cca1ce190fe43120ac18` |
+| `publicacion/ProgramacionII-Docente-RESERVADO-2026-12-24.1.zip` | Soluciones y planilla con claves. **No publicar** | `6422e804074903b77fb5f9c88dd6b323e3f8084f0d8ff55c1677b896347e58ac` |
 | `programacionii-academy/ProgramacionII-Academy-Piloto-2026-12-09.zip` | Piloto anterior, conservado sin cambios | `03850c28f5c7dc367b032d6c84cd6b5a4005326e56b97e2e37fa184fe2052048` |
+
+Los paquetes `2026-12-24.1` reemplazan a los `2026-12-24`. La versión v2026.12.24 se conserva como historial y no debe usarse con estudiantes.
+
+### Ajustes de JetBrains Academy
+
+`course-info.yaml` tiene dos ajustes que viajan en el ZIP. Se comprobaron en la interfaz de PyCharm 2026.3.2 con el complemento 2026.10.
+
+- `solutions_hidden: true` oculta **Peek Solution** hasta que la actividad se resuelve. Las soluciones de práctica siguen cifradas dentro del ZIP. Las tres de evaluación no van.
+- `disabled_features` con `ai-completion` apaga el autocompletado con IA en el proyecto. PyCharm lo guarda en `.idea/workspace.xml` al cerrarse. Si el primer cierre es abrupto, se pierde. `ai-hints` está declarado, pero esta versión del complemento no lo aplica y **Get Hint** sigue visible.
+
+El panel de cuestionarios no declara la codificación y a veces daña las tildes de las opciones. Por eso las opciones usan entidades HTML, como `&oacute;`. Mantén esa forma al editarlas.
+
+En las pruebas, `assertEqual` recibe primero el valor esperado y después el obtenido. PyCharm los muestra en ese orden como **Expected** y **Actual**.
 
 ### Qué falta
 
 1. Revisar y fusionar el PR 1. El repositorio no tiene comprobaciones automáticas.
-2. Hacer público `programacion-ii-curso` y quitar la marca de versión preliminar después de los pasos 3 y 5. Mientras sea privado, solo descargan los colaboradores invitados.
-3. Recorrer el ZIP nuevo en la interfaz de PyCharm: **Check** con respuesta incorrecta y correcta, un cuestionario y los diagramas en tema claro y oscuro. La importación solo se probó por línea de comandos.
-4. Enviar la actualización de la ficha 37186 y confirmar que se recibió.
-5. Hacer el piloto en un equipo del colegio.
+2. Hacer público `programacion-ii-curso` y quitar la marca de versión preliminar después del paso 4. Mientras sea privado, solo descargan los colaboradores invitados.
+3. Enviar la actualización de la ficha 37186 y confirmar que se recibió.
+4. Hacer el piloto en un equipo del colegio.
 
 El corrector tiene un límite conocido. En las tareas `unittest`, la entrega comparte proceso con las pruebas y podría falsificar el informe. El CSV marca esos puntajes como **Provisional** y el docente debe leer el código.
 
@@ -120,11 +132,11 @@ El 24 de diciembre se probó con nueve entregas ficticias y con las 106 solucion
 
 | Entregable | Estado | Qué falta |
 | --- | --- | --- |
-| Revisión editorial y visual | Marcadores, cuestionarios y consignas corregidos. Se agregó el diagrama ausente de la lección 3 | Ver los diagramas en la interfaz de PyCharm |
+| Revisión editorial y visual | Marcadores, cuestionarios y consignas corregidos. Se agregó el diagrama ausente de la lección 3. Los diez diagramas se vieron en PyCharm en tema claro y oscuro | Nada pendiente |
 | Presentaciones | Cuatro PDF compilados y revisados, con [notas docentes](presentaciones/NOTAS_DOCENTES.md) | Nada pendiente |
 | Evaluación | Planilla sincronizada, edición pública sin claves y corrector probado | Probarlo con un docente |
 | Paquetes | Extraídos en carpetas limpias, con enlaces, pruebas e instalación comprobados. Publicados en el repositorio privado, salvo el reservado | Nada pendiente |
-| Repositorio de distribución | `programacion-ii-curso` creado como privado, con la versión v2026.12.24 | Hacerlo público después de las pruebas |
+| Repositorio de distribución | `programacion-ii-curso` creado como privado, con la versión v2026.12.24.1 | Hacerlo público después de las pruebas |
 | JetBrains Marketplace | Ficha **37186**, versión inicial enviada | Actualizar la ficha y confirmar la recepción |
 | Piloto escolar | USB preparada con el piloto anterior | Copiar el ZIP nuevo y probar en el colegio |
 

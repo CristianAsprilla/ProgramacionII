@@ -8,7 +8,7 @@ autor. [Publicar un curso con JetBrains Academy](https://www.jetbrains.com/acade
 
 ## Preparar el archivo
 
-El archivo vigente es `outputs/programacionii-academy/ProgramacionII-Academy-2026-12-24.zip`. Se
+El archivo vigente es `outputs/programacionii-academy/ProgramacionII-Academy-2026-12-24.1.zip`. Se
 genera en el equipo de autor y queda fuera del repositorio. Incluye 184 actividades y los archivos de configuración de `uv`.
 
 1. Abre el repositorio de autor en PyCharm con el complemento JetBrains
