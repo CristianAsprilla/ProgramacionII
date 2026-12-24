@@ -1,0 +1,88 @@
+\documentclass[aspectratio=169,12pt]{beamer}
+\input{tema}
+\title[Trimestre II]{Control y funciones}
+\hypersetup{pdfsubject={Programación II, segundo trimestre}}
+
+\begin{document}
+\portada{Control y funciones}{Segundo}
+  {../../lesson_06_control_alternativo/theory_task/decision_umbral.png}
+  {Diagrama de decisión del curso.}
+
+\section{6. Control alternativo}
+\visual{Una decisión en el límite}
+  {../../lesson_06_control_alternativo/theory_task/decision_umbral.png}
+  {Traza la rama que sigue el programa, incluso cuando el dato coincide con el límite.}
+  {Lee la comparación del rombo. ¿Qué flecha sigues si ambos valores son iguales?}
+\demostracion{Comprueba el umbral}{06-condicional}
+  {¿Qué mensaje aparece con \texttt{3.0}? ¿Qué imprimiría si cambias \texttt{>=} por \texttt{>}?}
+\practica{Prueba las ramas}
+  {Compara \texttt{2.9}, \texttt{3.0} y \texttt{3.1}. Agrega un tramo superior con \texttt{elif} y comprueba el nuevo límite. Para opciones de un menú, bosqueja casos literales con \texttt{match} y un caso general \texttt{\_}.}
+  {Explica por qué el orden de las comparaciones puede cambiar la rama elegida.}
+
+\section{7. Control repetitivo}
+\visual{Una lectura antes de decidir}
+  {../../lesson_07_control_repetitivo/theory_task/flujo_ciclo_poscondicion.png}
+  {Distingue un recorrido con \texttt{for} de una repetición condicionada con \texttt{while}.}
+  {Sigue el diagrama. Señala dónde se ejecuta la primera lectura y dónde se decide repetir.}
+\demostracion{Salir del ciclo con \texttt{break}}{07-poscondicion}
+  {¿Cuántas veces pide datos al recibir \texttt{N}, \texttt{N} y \texttt{S}? ¿Cuántas si la primera respuesta es \texttt{S}?}
+\practica{Registra cada vuelta}
+  {Traza las dos secuencias y prueba ambas. En otro archivo, recorre tres estaciones con \texttt{for} y \texttt{range(1, 4)}. Usa \texttt{continue} para omitir la estación 2 y comprueba qué se imprime.}
+  {¿Qué tendría que pasar para que el ciclo de lectura siguiera pidiendo datos?}
+
+\section{8. Funciones}
+\visual{El valor que vuelve a la llamada}
+  {../../lesson_08_funciones/theory_task/retorno_funcion.png}
+  {Define una función con parámetros y distingue el valor devuelto de un mensaje impreso.}
+  {Lee la figura en el orden de ejecución. Identifica los argumentos y la asignación que recibe el resultado.}
+\demostracion{Imprimir y devolver valores}{08-retorno}
+  {Predice las dos líneas impresas. ¿Qué valor guarda \texttt{encabezado} si la función solo imprime?}
+\practica{Usa el resultado de una llamada}
+  {Llama a \texttt{calcular\_total} con otros datos. Guarda el resultado, suma otro importe y comprueba la salida. Una pareja escribe una función sin parámetros y la otra explica cómo se llama.}
+  {¿Qué tendrías que cambiar para conservar el texto del encabezado y mostrarlo más tarde?}
+
+\section{9. Subrutinas}
+\visual{Dos nombres pueden compartir un objeto}
+  {../../lesson_09_subrutinas/theory_task/parametros_objeto_compartido.png}
+  {Predice el efecto de reasignar un parámetro o de modificar una lista que recibe una función.}
+  {Identifica qué nombres apuntan al mismo objeto durante la llamada.}
+\demostracion{Reasignar y modificar}{09-argumentos}
+  {Predice los dos números que se imprimen y cómo queda \texttt{asistencia} después de llamar a \texttt{registrar}.}
+\practica{Organiza el código en dos módulos}
+  {Mueve las funciones a \texttt{registro.py}. Impórtalas en el archivo que llama y vuelve a ejecutar. En una copia, prueba sustituir \texttt{append} por una reasignación local y observa el efecto.}
+  {¿Qué instrucción cambia el objeto compartido? Usa los conceptos de valor y referencia para explicar el dibujo.}
+
+\section{10. IA generativa de código}
+\begin{frame}{Comprueba una propuesta con pruebas}
+  \objetivo{Evalúa una propuesta de código frente a un contrato y registra cualquier corrección.}
+  \begin{itemize}
+    \item Especifica qué recibe la función y qué devuelve. En esta práctica, el promedio devuelve \texttt{None} cuando la lista está vacía.
+    \item Predice una salida normal y una de borde. Ejecuta el código y compara ambos resultados.
+    \item Usa el ejemplo de la clase para hacer todas las pruebas.
+  \end{itemize}
+\end{frame}
+\demostracion{¿Qué pasa con una lista vacía?}{10-verificacion}
+  {Predice qué se imprime para cada lista. Localiza la expresión donde puede ocurrir un error.}
+\practica{Contrasta el contrato con la ejecución}
+  {En parejas, registren resultado esperado y observado para ambas listas. Propongan una corrección, vuelvan a ejecutar y comparen con la versión inicial.}
+  {¿Qué caso conservarías como prueba para detectar si reaparece el error?}
+
+\section{Proyecto II. Calculadora de notas}
+\begin{frame}{Una calculadora con menú}
+  \objetivo{Identifica funciones que calcula cada opción y una forma de probar el menú.}
+  \begin{itemize}
+    \item El usuario registra notas, las consulta, solicita estadísticas o sale del menú.
+    \item Dibuja cómo vuelve al menú después de una acción y cómo responde ante una opción inválida.
+    \item Separa funciones que calculan valores de las que muestran información.
+  \end{itemize}
+\end{frame}
+\demostracion{Obtén un dato para el menú}{p2-calculadora}
+  {¿Qué recibe \texttt{print} con estas tres notas? ¿Qué recibe cuando todavía no hay notas?}
+\practica{Simula una sesión del menú}
+  {Dibuja el flujo para una opción válida, una inválida y salir. Pide a otra pareja que siga el diagrama. Antes de conectar el menú, verifica una estadística con una lista vacía.}
+  {¿Qué función probarías de forma aislada antes de integrarla y con qué datos?}
+\evaluacion{Resumen de una jornada escolar}
+  {Lee el enunciado del reto del curso. Presenta una traza del recorrido y prueba un día justo en el mínimo.}
+  {el recorrido, la condición y el valor de retorno}
+
+\end{document}

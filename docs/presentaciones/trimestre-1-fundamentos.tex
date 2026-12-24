@@ -1,0 +1,87 @@
+\documentclass[aspectratio=169,12pt]{beamer}
+\input{tema}
+\title[Trimestre I]{Fundamentos de Python}
+\hypersetup{pdfsubject={Programación II, primer trimestre}}
+
+\begin{document}
+\portada{Fundamentos de Python}{Primer}
+  {guido-van-rossum.jpg}
+  {Guido van Rossum, 2014. Foto de
+    \href{https://commons.wikimedia.org/wiki/File:Guido-portrait-2014.jpg}{Daniel Stroud}.
+    \href{https://creativecommons.org/licenses/by-sa/4.0/}{CC BY-SA 4.0}.}
+
+\section{1. Historia y paradigmas}
+\input{leccion-01}
+
+\section{2. Ambiente de desarrollo}
+\begin{frame}{Del archivo \texttt{.py} a la salida}
+  \objetivo{Comprueba el intérprete del curso y ejecuta un programa en PyCharm y en la terminal.}
+  \begin{description}
+    \item[Editor] Guarda el código en el archivo \texttt{.py}.
+    \item[Intérprete] Ejecuta el código. Verifica la versión con \texttt{uv run --locked python --version}.
+    \item[Terminal] Ejecuta el comando desde la carpeta que contiene el archivo.
+    \item[Run y Check] Run muestra la salida de una ejecución. Check compara el comportamiento con las pruebas de la actividad.
+  \end{description}
+\end{frame}
+\demostracion{Tu primer programa}{02-hola}
+  {Escribe la línea exacta que aparecerá en la consola. ¿Cuántas líneas verás si repites la instrucción?}
+\practica{Otra pareja reproduce tu ejecución}
+  {Guarda el ejemplo como \texttt{hola.py}. Ejecútalo con Run y, desde su carpeta, con \texttt{uv run --locked python hola.py}. Escribe los pasos y prueba la guía de otra pareja.}
+  {Al escribir el comando aparece «archivo no encontrado». ¿Qué dos datos comprobarías primero?}
+
+\section{3. Elementos básicos}
+\begin{frame}{Nombres que se pueden usar}
+  \objetivo{Distingue un identificador válido de una palabra reservada y explica qué aporta un comentario.}
+  \begin{itemize}
+    \item Un identificador puede empezar con una letra o \texttt{\_}. Los dígitos pueden aparecer después.
+    \item Un comentario empieza con \texttt{\#}. Explica una decisión que el código por sí solo no comunica.
+    \item \texttt{class} tiene un significado reservado. \texttt{match} tiene un significado especial en un contexto específico.
+  \end{itemize}
+\end{frame}
+\demostracion{¿Qué verifica cada consulta?}{03-identificadores}
+  {Predice qué nombre activa \texttt{iskeyword} y cuál activa \texttt{issoftkeyword}. ¿Puede \texttt{isidentifier} devolver verdadero para una palabra reservada?}
+\practica{Revisa los nombres del programa}
+  {Pongan a prueba \texttt{total2}, \texttt{2total} y \texttt{nota final}. Renombren una variable para explicar qué guarda y escriban un comentario que aclare la unidad del dato.}
+  {¿Por qué \texttt{nota\_final} aporta más información que \texttt{n1}? Da un contexto donde conocer la unidad sea importante.}
+
+\section{4. Variables y tipos}
+\visual{Sigue el valor de cada variable}
+  {../../lesson_04_variables_tipos/theory_task/flujo_asignacion.png}
+  {Traza una asignación y reconoce el tipo del valor que queda asociado a cada nombre.}
+  {Lee primero la expresión a la derecha del signo igual. ¿En qué paso cambia el valor?}
+\demostracion{Un valor nuevo para \texttt{saldo}}{04-asignacion}
+  {¿Qué valores tendrán \texttt{saldo} y \texttt{copia} después de sumar 5? ¿Qué nombre de tipo aparecerá?}
+\practica{Registra valores y tipos}
+  {Haz una tabla de valores línea por línea. Luego repite con \texttt{12.5}. Agrega un nombre para la unidad, uno para un valor lógico y una constante \texttt{MAX\_INTENTOS}.}
+  {¿Qué cambia si el valor inicial es \texttt{"12"}? Explica cuándo aparece el error.}
+
+\section{5. Operadores, entrada y salida}
+\visual{De la entrada al resultado}
+  {../../lesson_05_operadores_entradasalida/theory_task/flujo_entrada_proceso_salida.png}
+  {Convierte entradas de texto y usa una expresión para entregar un resultado con formato.}
+  {Señala en el diagrama dónde se necesita la conversión de tipo.}
+\demostracion{Calcula el área de un rectángulo}{05-entrada-salida}
+  {Escribe la última línea que esperas con base \texttt{2.5} y altura \texttt{4}. ¿Qué cambia con altura cero?}
+\practica{Compara las salidas}
+  {Prueben dos entradas válidas y una con coma decimal. Registren el tipo antes y después de la conversión. Después calculen el perímetro con \texttt{2 * (base + altura)} y verifiquen qué cambia al quitar los paréntesis.}
+  {¿Para qué sirve \texttt{:.2f} al mostrar el resultado? ¿Qué operación hace \texttt{float()}?}
+
+\section{Proyecto I. Tarjeta de presentación}
+\begin{frame}{Una tarjeta con datos ficticios}
+  \objetivo{Identifica qué información recibe la tarjeta y cómo se transforma en un mensaje.}
+  \begin{itemize}
+    \item El proyecto integra saludo, validación de edad y cálculos con textos y números.
+    \item Prueba las partes por separado. Reúne los resultados en un programa de consola.
+    \item Conserva entradas y salidas observadas para demostrar el funcionamiento.
+  \end{itemize}
+\end{frame}
+\demostracion{Presenta una ficha de ejemplo}{p1-tarjeta}
+  {Predice la segunda línea con edad \texttt{16}. ¿Qué sucede si guardas la edad como \texttt{"16"}?}
+\practica{Diseña las entradas de la tarjeta}
+  {Elijan datos ficticios. Dibujen el flujo de un campo desde la entrada hasta la salida. Prueben un dato cuya conversión funcione y otro que deba solicitarse de nuevo.}
+  {¿Qué valor necesita tu programa como número y cómo lo compruebas?}
+\evaluacion{Presupuesto de la feria escolar}
+  {Lee el enunciado del reto del curso. Incluye una prueba con cantidad cero y comprueba el formato de la salida.}
+  {los tipos y el cálculo del subtotal}
+
+\end{document}

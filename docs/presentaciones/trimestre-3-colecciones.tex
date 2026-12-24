@@ -1,0 +1,116 @@
+\documentclass[aspectratio=169,12pt]{beamer}
+\input{tema}
+\title[Trimestre III]{Colecciones de datos}
+\hypersetup{pdfsubject={Programación II, tercer trimestre}}
+
+\begin{document}
+\portada{Colecciones de datos}{Tercer}
+  {../../lesson_14_pilas/theory_task/secuencia_pila_lifo.png}
+  {Diagrama de una pila del curso.}
+
+\section{11. Arreglos unidimensionales}
+\begin{frame}{Una posición para cada dato}
+  \objetivo{Accede a un elemento por su índice, recorre el vector y localiza un dato.}
+  \begin{center}
+    \renewcommand{\arraystretch}{1.4}
+    \begin{tabular}{l|c|c|c|c|}
+      \textbf{Índice} & 0 & 1 & 2 & 3 \\
+      \hline
+      \textbf{Valor} & 25 & 18 & 22 & 20 \\
+    \end{tabular}
+  \end{center}
+  \begin{itemize}
+    \item El primer índice es 0. El último es la cantidad de elementos menos uno.
+    \item \texttt{tiempos[4]} produce \texttt{IndexError} porque esa posición no existe.
+  \end{itemize}
+\end{frame}
+\demostracion{Ordena y busca un tiempo}{11-vector}
+  {Escribe la lista después de \texttt{sort()}. ¿En qué índice queda el \texttt{25}? ¿Qué imprime la última línea?}
+\practica{Busca sin usar \texttt{in}}
+  {Recorran \texttt{[25, 18, 22, 20]} con \texttt{for} y \texttt{range(len(tiempos))}. Anoten el índice donde aparece \texttt{22} y cuántas comparaciones hicieron. Repitan con un tiempo que no esté.}
+  {¿Qué debería devolver una función de búsqueda cuando el dato no aparece? Justifica tu elección.}
+
+\section{12. Arreglos bidimensionales}
+\visual{Primero la fila, después la columna}
+  {../../lesson_12_arreglos_bidimensionales/theory_task/indices_matriz_notas.png}
+  {Localiza una celda con dos índices y recorre una matriz por filas.}
+  {¿Qué índices necesitas para leer \texttt{5.0}? Compruébalo contando desde cero.}
+\demostracion{Suma cada fila}{12-matriz}
+  {¿Qué celda cambia antes del ciclo? Predice la suma de la segunda fila con el valor nuevo.}
+\practica{De filas a columnas}
+  {Calculen en papel la suma de la primera columna. Escriban un ciclo que recorra las filas y acumule \texttt{fila[0]}. Comparen el resultado y repitan con otra columna.}
+  {¿Qué índice queda fijo al sumar una columna y cuál cambia en cada vuelta?}
+
+\section{13. Listas dinámicas}
+\begin{frame}{Una lista que crece y se reduce}
+  \objetivo{Predice cómo cambian las posiciones al insertar o retirar elementos.}
+  \begin{center}
+    \renewcommand{\arraystretch}{1.35}
+    \begin{tabular}{lll}
+      \textbf{Operación} & \textbf{Lista después} & \textbf{Devuelve} \\
+      \hline
+      \texttt{append("pan")} & \texttt{["arroz", "pan"]} & \texttt{None} \\
+      \texttt{insert(1, "leche")} & \texttt{["arroz", "leche", "pan"]} & \texttt{None} \\
+      \texttt{pop()} & \texttt{["arroz", "leche"]} & \texttt{"pan"} \\
+    \end{tabular}
+  \end{center}
+  Al insertar en medio, los elementos siguientes avanzan una posición.
+\end{frame}
+\demostracion{Inserta y retira}{13-lista}
+  {Dibuja la lista después de cada línea. ¿Qué guarda \texttt{retirado}?}
+\practica{Compara dos formas de retirar}
+  {Cambien \texttt{pop()} por \texttt{pop(0)} y después por \texttt{remove("pan")}. Registren la lista final y el valor que devuelve cada llamada.}
+  {¿Cuándo conviene retirar por posición y cuándo por valor?}
+
+\section{14. Pilas}
+\visual{El último que entra sale primero}
+  {../../lesson_14_pilas/theory_task/secuencia_pila_lifo.png}
+  {Aplica el orden LIFO con \texttt{append} y \texttt{pop} en el mismo extremo.}
+  {Señala la cima en cada paso. ¿Qué queda después de \texttt{pop()}?}
+\demostracion{Consulta y retira la cima}{14-pila}
+  {¿Por qué \texttt{segundo} aparece dos veces? ¿Qué diferencia hay entre \texttt{pila[-1]} y \texttt{pop()}?}
+\practica{Deshacer acciones}
+  {Escriban tres acciones de un editor de texto y apílenlas. Deshagan dos y anoten el estado de la pila. Después intenten deshacer con la pila vacía y propongan cómo evitar el error.}
+  {¿Por qué una pila sirve para deshacer y una cola no?}
+
+\section{15. Diccionarios}
+\begin{frame}{De una clave a su valor}
+  \objetivo{Consulta y actualiza datos por clave y decide qué hacer cuando la clave no existe.}
+  \begin{center}
+    \renewcommand{\arraystretch}{1.35}
+    \begin{tabular}{ll}
+      \textbf{Consulta} & \textbf{Resultado} \\
+      \hline
+      \texttt{estudiante["grado"]} & \texttt{11} \\
+      \texttt{estudiante["correo"]} & \texttt{KeyError} \\
+      \texttt{estudiante.get("correo")} & \texttt{None} \\
+      \texttt{estudiante.get("correo", "Sin registro")} & \texttt{"Sin registro"} \\
+    \end{tabular}
+  \end{center}
+\end{frame}
+\demostracion{Una clave que falta}{15-diccionario}
+  {Predice las tres líneas. ¿Se agrega \texttt{correo} al diccionario al consultarlo con \texttt{get}?}
+\practica{Una ficha por producto}
+  {Creen un diccionario con tres productos y su cantidad. Actualicen uno, agreguen otro y recorran el resultado con \texttt{items()}. Busquen un producto que no exista sin detener el programa.}
+  {¿Cuándo elegirías un diccionario en lugar de una lista? Da un ejemplo del colegio.}
+
+\section{Proyecto III. Inventario escolar}
+\begin{frame}{Cada estructura tiene una función}
+  \objetivo{Justifica qué colección guarda cada dato del inventario.}
+  \begin{description}
+    \item[Diccionario] El catálogo encuentra un producto por su nombre.
+    \item[Lista] El historial conserva las operaciones en orden.
+    \item[Pila] Deshacer revierte primero la última operación.
+    \item[Matriz] Las ventas se organizan por período y producto.
+  \end{description}
+\end{frame}
+\demostracion{Consulta el catálogo}{p3-inventario}
+  {¿Qué guarda \texttt{producto}? ¿Qué se imprime si buscas \texttt{"Regla"}?}
+\practica{Sigue una operación y su reversa}
+  {Partan de 20 cuadernos. Resten 3, registren la operación en la pila y deshagan. Anoten el catálogo, el historial y la pila después de cada paso.}
+  {¿Qué dato debe guardar la pila para poder revertir el cambio?}
+\evaluacion{Préstamo de materiales}
+  {Lee el enunciado del reto del curso. Prueba un préstamo rechazado y un deshacer con historial vacío.}
+  {el catálogo, los estados y la reversión LIFO}
+
+\end{document}

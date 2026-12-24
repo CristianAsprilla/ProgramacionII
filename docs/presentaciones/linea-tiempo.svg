@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="522" viewBox="0 0 900 522" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Cuatro hitos de la programación</title>
+  <desc id="descripcion">1843, Ada Lovelace documenta un algoritmo. 1957, el equipo de IBM publica Fortran para cálculos científicos. 1964, Dartmouth crea BASIC para que más estudiantes programen. 1991, Guido van Rossum publica Python.</desc>
+  <rect width="900" height="522" rx="20" fill="#F4F7FC"/>
+  <g font-family="DejaVu Sans, sans-serif">
+    <text x="42" y="59" font-size="38" font-weight="700" fill="#172742">Cuatro hitos de la programación</text>
+    <text x="43" y="96" font-size="24" fill="#405473">Una selección en orden cronológico</text>
+    <line x1="61" y1="147" x2="61" y2="449" stroke="#4C6A9A" stroke-width="3"/>
+    <g fill="#1F55A5">
+      <circle cx="61" cy="155" r="9"/>
+      <circle cx="61" cy="253" r="9"/>
+      <circle cx="61" cy="351" r="9"/>
+      <circle cx="61" cy="449" r="9"/>
+    </g>
+    <g font-size="27" font-weight="700" fill="#1F55A5">
+      <text x="87" y="164">1843</text>
+      <text x="87" y="262">1957</text>
+      <text x="87" y="360">1964</text>
+      <text x="87" y="458">1991</text>
+    </g>
+    <g font-size="30" font-weight="700" fill="#172742">
+      <text x="192" y="163">Ada Lovelace</text>
+      <text x="192" y="261">FORTRAN · Equipo de IBM</text>
+      <text x="192" y="359">BASIC · Equipo de Dartmouth</text>
+      <text x="192" y="457">Python · Guido van Rossum</text>
+    </g>
+    <g font-size="24" fill="#405473">
+      <text x="192" y="199">Documenta un algoritmo para la máquina analítica.</text>
+      <text x="192" y="297">Facilita escribir programas para cálculos científicos.</text>
+      <text x="192" y="395">Acerca la programación a más estudiantes.</text>
+      <text x="192" y="493">Publica un lenguaje de propósito general.</text>
+    </g>
+  </g>
+</svg>

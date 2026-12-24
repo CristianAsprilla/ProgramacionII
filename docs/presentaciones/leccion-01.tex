@@ -1,0 +1,93 @@
+\begin{frame}{Programar para distintos propósitos}
+  Relaciona el propósito de un lenguaje con un paradigma.
+  \medskip
+  \begin{columns}[c,onlytextwidth]
+    \begin{column}{.74\textwidth}
+      \includegraphics[width=\linewidth]{linea_tiempo_programacion.png}
+    \end{column}
+    \begin{column}{.22\textwidth}
+      \raggedright
+      \textbf{¿Qué hito ayudó a que más estudiantes pudieran programar?}
+      \medskip\par
+      Cita una pista de la imagen.
+    \end{column}
+  \end{columns}
+  \vspace{.12cm}
+  {\scriptsize\color{gris}
+    \href{https://hsm.ox.ac.uk/node/2750441}{Oxford},
+    \href{https://www.ibm.com/history/fortran}{IBM},
+    \href{https://exhibits.library.dartmouth.edu/s/dtss/page/people}{Dartmouth} y
+    \href{https://docs.python.org/3/faq/general.html\#why-was-python-created-in-the-first-place}{documentación de Python}.}
+\end{frame}
+
+\begin{frame}{Cómo nació Python}
+  \large
+  \begin{itemize}
+    \setlength\itemsep{.42cm}
+    \item Guido van Rossum trabajó con el lenguaje ABC en el centro de investigación CWI.
+    \item En 1989 empezó a implementar Python y en febrero de 1991 publicó una primera versión.
+    \item En Python, la sangría permite ver qué instrucciones pertenecen a un mismo bloque.
+  \end{itemize}
+  \vfill
+  {\scriptsize\color{gris}\href{https://docs.python.org/3/faq/general.html\#why-was-python-created-in-the-first-place}{Relato de Guido sobre el origen de Python}.}
+\end{frame}
+
+\begin{frame}{Formas de organizar un programa}
+  Un \textbf{paradigma} es una manera de estructurar la solución de un problema.
+  \vspace{.38cm}
+  \begin{description}
+    \setlength\itemsep{.24cm}
+    \item[Imperativo] Sigue instrucciones y actualiza valores.
+    \item[Orientado a objetos] Agrupa datos y acciones en objetos.
+    \item[Funcional] Combina funciones para transformar datos.
+    \item[Lógico] Describe hechos y reglas para responder consultas.
+  \end{description}
+\end{frame}
+
+\begin{frame}{Predice el resultado del ciclo}
+  \begin{columns}[c,onlytextwidth]
+    \begin{column}{.54\textwidth}
+\lstinputlisting{ejemplos/01-acumulador.py}
+    \end{column}
+    \begin{column}{.40\textwidth}
+      \textbf{Antes de ejecutar}\par
+      \medskip
+      Anota el valor de \texttt{total} después de cada vuelta.\par
+      \medskip
+      ¿Qué imprimiría con una lista vacía?
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Comprueba tu predicción}
+  \begin{columns}[c,onlytextwidth]
+    \begin{column}{.47\textwidth}
+      \renewcommand{\arraystretch}{1.4}
+      \begin{tabular}{lr}
+        \textbf{Cantidad procesada} & \textbf{Total} \\
+        \hline
+        3 & 3 \\
+        2 & 5 \\
+        5 & 10
+      \end{tabular}
+    \end{column}
+    \begin{column}{.46\textwidth}
+      El programa imprime \texttt{10}. El ciclo ilustra el enfoque
+      imperativo porque cada instrucción actualiza el valor acumulado.\par
+      \medskip
+      Con una lista vacía, \texttt{total} sigue en \texttt{0}.
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Relaciona un lenguaje con su propósito}
+  \begin{block}{En parejas}
+    Elijan un hito de la línea de tiempo y expliquen qué tarea hizo más accesible.
+    Incluyan un dato histórico y su fuente.
+  \end{block}
+  \vspace{.35cm}
+  \begin{block}{Cierre individual}
+    Cambia la lista por \texttt{[4, 0, 2]}. Escribe el total después de
+    cada vuelta y explica qué ocurre en la vuelta que procesa el cero.
+  \end{block}
+\end{frame}
