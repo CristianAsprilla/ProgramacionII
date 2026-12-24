@@ -24,19 +24,19 @@ catalogo = {
 
 ### `agregar_producto(catalogo, nombre, precio, stock)`
 
-- Si el `nombre` **ya existe** en el catálogo, devolvé `False` (no se pisa).
-- Si no existe, agrega `{"precio": precio, "stock": stock}` y devolvé `True`.
+- Si el `nombre` **ya existe** en el catálogo, devuelve `False` (no se pisa).
+- Si no existe, agrega `{"precio": precio, "stock": stock}` y devuelve `True`.
 
 ### `buscar_producto(catalogo, nombre)`
 
-- Devolvé el diccionario interno con precio y stock.
-- Si el producto no existe, devolvé `None`.
+- Devuelve el diccionario interno con precio y stock.
+- Si el producto no existe, devuelve `None`.
 
 ### `actualizar_stock(catalogo, nombre, cantidad)`
 
-- Si el producto **no existe**, devolvé `False`.
-- Si existe, sumá `cantidad` al stock actual (puede ser negativo para restar)
-  y devolvé `True`.
+- Si el producto **no existe**, devuelve `False`.
+- Si existe, suma `cantidad` al stock actual (puede ser negativo para restar)
+  y devuelve `True`.
 
 ## Pistas
 
@@ -47,4 +47,4 @@ catalogo = {
 
 ## ¿Cómo probar?
 
-Hacé clic en **Check** y verifica que pasan los 8 tests.
+Haz clic en **Check** y comprueba que pasan las pruebas.

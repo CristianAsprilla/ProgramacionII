@@ -1,10 +1,12 @@
-# Analizá identificadores en código
+# Analiza identificadores en código
 
 Los identificadores son los nombres que usamos para variables, funciones y otros elementos del programa. Python aplica reglas claras: un identificador no puede comenzar con un número, no puede usar guiones medios y tampoco puede ser una palabra reservada como `class`.
 
 ## Tu tarea
 
-lee varias líneas desde la entrada estándar. En cada línea hay una asignación, por ejemplo `mi_variable = 1`. Tomá la parte que aparece antes del signo `=` y revisa si es un identificador válido de Python.
+Lee asignaciones desde la entrada estándar, una por línea, hasta encontrar
+`FIN`. Para cada asignación, por ejemplo `mi_variable = 1`, toma la parte
+que aparece antes de `=` y revisa si es un identificador válido de Python.
 
 Para cada nombre imprime una línea con uno de estos formatos exactos:
 
@@ -13,7 +15,8 @@ válido: nombre
 inválido: nombre
 ```
 
-puedes apoyarte en `str.isidentifier()` y en `keyword.iskeyword()`. La salida debe conservar los acentos de las etiquetas `válido` e `inválido`.
+Puedes apoyarte en `str.isidentifier()` y en `keyword.iskeyword()`. La salida
+debe conservar los acentos de las etiquetas `válido` e `inválido`.
 
 ### Ejemplo
 
@@ -24,9 +27,10 @@ mi_variable = 1
 2var = 2
 _valor = 3
 class = 4
+FIN
 ```
 
-la salida esperada es:
+La salida esperada es:
 
 ```text
 válido: mi_variable

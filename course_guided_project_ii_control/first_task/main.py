@@ -30,8 +30,8 @@ def listar_notas(notas):
     Returns:
         str: texto listo para imprimir con todas las notas numeradas.
     """
-    # TODO: si la lista está vacía devolvé "No hay notas todavía."
-    # Si no, devolvé un string con cada nota en una línea numerada.
+    # TODO: si la lista está vacía devuelve "No hay notas todavía."
+    # Si no, devuelve un string con cada nota en una línea numerada.
     return ""
 
 

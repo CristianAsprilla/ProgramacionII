@@ -29,3 +29,10 @@ class TestEsIdentificadorValido(unittest.TestCase):
 
     def test_caracteres_especiales_invalido(self):
         self.assertFalse(es_identificador_valido("var!"))
+
+    def test_palabras_reservadas_y_contextuales(self):
+        self.assertFalse(es_identificador_valido("class"))
+        self.assertTrue(es_identificador_valido("match"))
+
+    def test_identificador_con_tilde(self):
+        self.assertTrue(es_identificador_valido("año"))

@@ -1,6 +1,6 @@
 # Ejercicio: suma de 1 hasta N
 
-Una operacion clasica para practicar bucles. En esta actividad vas a sumar todos los numeros de 1 hasta N usando un bucle `for` o `while`.
+Una operación clásica para practicar bucles. En esta actividad vas a sumar todos los números de 1 hasta N usando un bucle `for` o `while`.
 
 ## Objetivo
 
@@ -22,6 +22,6 @@ Implementa `suma_hasta_n(n)` que retorne la suma de los enteros de 1 hasta n.
 - Acumula en una variable `total`.
 - Si n = 0, retorna 0 (sin entrar al bucle).
 
-## ¿Como probar?
+## ¿Cómo probar?
 
-Hace clic en **Check** y verifica que los 5 tests pasen.
+Haz clic en **Check** y verifica que las 5 pruebas pasen.

@@ -1,16 +1,16 @@
-# Ejercicio: categorizar lenguajes por epoca
+# Ejercicio: categorizar lenguajes por época
 
-En esta actividad vas a clasificar lenguajes de programacion segun su ano de creacion, una habilidad util para entender la evolucion del software.
+En esta actividad vas a clasificar lenguajes de programación según su año de creación, una habilidad útil para entender la evolución del software.
 
 ## Objetivo
 
-Implementa la funcion `categoria_por_ano(ano)` que retorna un string segun estas reglas:
+Implementa la función `categoria_por_ano(ano)` que retorna un cadena de texto según estas reglas:
 
-| Rango | Categoria |
+| Rango | Categoría |
 |-------|-----------|
 | Antes de 1990 | "antiguo" |
 | 1990 a 2010 (inclusive) | "moderno" |
-| Despues de 2010 | "reciente" |
+| Después de 2010 | "reciente" |
 
 ## Ejemplos
 
@@ -31,6 +31,6 @@ Implementa la funcion `categoria_por_ano(ano)` que retorna un string segun estas
 - 1990 y 2010 son **inclusivos** en el rango "moderno".
 - Compara con `<` y `>=`.
 
-## ¿Como probar?
+## ¿Cómo probar?
 
-Hace clic en **Check** y verifica que los 5 tests pasen.
+Haz clic en **Check** y verifica que las 5 pruebas pasen.

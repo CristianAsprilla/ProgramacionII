@@ -1,18 +1,20 @@
 type: choice
 is_multiple_choice: false
 options:
-  - text: Excelente
+  - text: Acceso completo
     is_correct: false
-  - text: Aprobado
+  - text: Acceso solo en horario diurno
     is_correct: true
-  - text: Reprobado
+  - text: Acceso con acompañante
     is_correct: false
-  - text: No imprime nada
+  - text: Acceso denegado
     is_correct: false
-message_correct: "4.2 no es >= 4.5, pero si es >= 3.0, asi que imprime 'Aprobado'."
-message_incorrect: "4.2 esta entre 3.0 y 4.5, asi que la condicion del elif se cumple."
+message_correct: "Correcto. Con 15 años fallan las condiciones edad >= 18 y edad >=\
+  \ 16. Como tiene_permiso es True, se ejecuta el segundo elif."
+message_incorrect: Compara 15 con 18 y después con 16. Luego revisa qué condición
+  depende solo de tiene_permiso.
 files:
   - name: main.py
     visible: true
-custom_name: Trazar codigo con if/elif
+custom_name: Trazar código con if/elif
 local_check: true

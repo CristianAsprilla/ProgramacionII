@@ -1,6 +1,7 @@
-custom_name: "Leccion 11: Arreglos unidimensionales (vectores)"
+custom_name: "Lección 11: Arreglos unidimensionales (vectores)"
 content:
   - theory_task
+  - edu_task_buscar_ordenar
   - edu_task
   - edu_task_estadisticas
   - edu_task_mediana

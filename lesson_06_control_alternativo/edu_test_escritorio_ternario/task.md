@@ -1,10 +1,10 @@
 # Ejercicio: prueba de escritorio del operador ternario
 
-En Python, el operador ternario permite elegir entre dos valores segun una condicion: `valor_true if condicion else valor_false`. En esta actividad vas a implementar esa logica en una funcion.
+En Python, el operador ternario permite elegir entre dos valores según una condición: `valor_true if condicion else valor_false`. En esta actividad vas a implementar esa lógica en una función.
 
 ## Objetivo
 
-Implementa `evaluar_ternario(condicion, valor_true, valor_false)` que retorne `valor_true` si la condicion es `True`, sino `valor_false`.
+Implementa `evaluar_ternario(condicion, valor_true, valor_false)` que retorne `valor_true` si la condición es `True`, sino `valor_false`.
 
 ## Ejemplos
 
@@ -19,8 +19,8 @@ Implementa `evaluar_ternario(condicion, valor_true, valor_false)` que retorne `v
 ## Pistas
 
 - En Python: `valor_true if condicion else valor_false`.
-- En funcion: `return valor_true if condicion else valor_false`.
+- En función: `return valor_true if condicion else valor_false`.
 
-## ¿Como probar?
+## ¿Cómo probar?
 
-Hace clic en **Check** y verifica que los 5 tests pasen.
+Haz clic en **Check** y verifica que las 5 pruebas pasen.

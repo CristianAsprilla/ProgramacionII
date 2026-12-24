@@ -1,11 +1,11 @@
 type: edu
-custom_name: "Ejercicio: verificar si un numero es primo"
+custom_name: "Ejercicio: verificar si un número es primo"
 files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 228
-        length: 47
+      - offset: 232
+        length: 43
         placeholder_text: "# TODO: implementa la verificacion de primo"
   - name: tests/test.py
     visible: true

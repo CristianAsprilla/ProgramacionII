@@ -4,9 +4,9 @@ files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 303
-        length: 56
-        placeholder_text: "# TODO: calcula el volumen como largo * ancho * alto"
+      - offset: 96
+        length: 52
+        placeholder_text: "# TODO: devuelve el producto de las tres dimensiones"
   - name: tests/output.txt
     visible: true
   - name: tests/input.txt

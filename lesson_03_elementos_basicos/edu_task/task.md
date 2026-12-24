@@ -1,4 +1,4 @@
-Ya conoces las **palabras reservadas** (keywords) de Python. Ahora vamos a
+Ya conoces las **palabras reservadas** de Python. Ahora vamos a
 usarlas en un programa.
 
 ### Ejercicio
@@ -6,7 +6,7 @@ usarlas en un programa.
 Vas a implementar la función `contar_palabras_reservadas(lineas)` que está
 declarada en `main.py`. La función debe:
 
-1. Recibir una **lista de strings** (cada elemento es una línea de código o
+1. Recibir una **lista de cadenas de texto** (cada elemento es una línea de código o
  texto).
 2. Devolver un **entero** con la **cantidad total** de palabras reservadas
  que aparecen en todas las líneas.
@@ -15,9 +15,9 @@ declarada en `main.py`. La función debe:
 
 - Una palabra reservada cuenta **cada vez que aparece**. Si en una línea hay
  `for i in range(10):`, se cuentan `for` **e** `in` (es decir, 2).
-- **NO** cuentes substrings: `informacion` no debe contar como `in`. Solo
+- **NO** cuentes fragmentos de palabras: `informacion` no debe contar como `in`. Solo
  cuenta la palabra completa.
-- Las keywords disponibles están en `keyword.kwlist` (ya importado en el
+- Las palabras reservadas disponibles están en `keyword.kwlist` (ya importado en el
  archivo).
 - Si la lista está vacía, devuelve `0`.
 
@@ -38,8 +38,8 @@ lineas = [
 # Resultado esperado: 5
 ```
 
-#### Tests
+#### Pruebas
 
 `tests/test.py` ejecuta casos de prueba con `unittest`. Vas a poder verificar
-tu solución con el botón *Check*. Si los tests no pasan, revisa tu lógica y
+tu solución con el botón *Check*. Si las pruebas no pasan, revisa tu lógica y
 volvé a intentarlo.

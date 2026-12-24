@@ -1,12 +1,12 @@
 type: output
-custom_name: "Sumá del 1 hasta N"
+custom_name: Sumá del 1 hasta N
 files:
   - name: main.py
     visible: true
     placeholders:
       - offset: 0
-        length: 67
-        placeholder_text: "# TODO: lee el numero y muestra el factorial calculado por un bucle"
+        length: 45
+        placeholder_text: "# TODO: lee N y muestra la suma del 1 hasta N"
   - name: tests/input.txt
     visible: true
   - name: tests/output.txt

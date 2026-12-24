@@ -1,44 +1,24 @@
 # Proyecto Guiado I: Tarjeta de presentación del estudiante
 
-Bienvenido al primer proyecto guiado del curso. Vas a construir una pequeña aplicación
-que muestra una **tarjeta de presentación** con tus datos como estudiante del Bachillerato Tecnico
-(Bachillerato Técnico) del colegios de Panamá.
+Construye una tarjeta de presentación en la consola con datos ficticios. En
+el proyecto vas a usar entrada y salida, tipos de datos, operadores y
+funciones reutilizables.
 
-Con este proyecto vas a poner en práctica:
+## Recorrido del proyecto
 
-- **Entrada y salida de datos** (`input` y `print` con f-strings).
-- **Variables y tipos de datos** (`str`, `int`, `float`).
-- **Operadores** aritméticos y de concatenación.
-- La forma correcta de **organizar un programa** en funciones.
+1. Genera un saludo con el nombre y la edad.
+2. Formatea una tarjeta académica con el programa, el trimestre, el promedio
+   y la cantidad de materias. Usa notas de ejemplo en la escala de 1.0 a 5.0.
+3. Lee el nombre y la edad desde la consola.
+4. Practica una fórmula y una clasificación con los valores ficticios
+   indicados en el ejercicio de IMC.
+5. Valida el nombre y la edad antes de usar los datos.
+6. Integra la lectura, la validación y el cálculo en `main()`. Prueba la
+   tarjeta final con el ejemplo de ese paso y con una entrada que requiera
+   volver a pedir un dato.
 
-El proyecto se divide en **dos pasos**:
-
-1. En el **primer paso**, vas a implementar una función que reciba tu nombre y
-   tu edad y devuelva un saludo.
-2. En el **segundo paso**, vas a ampliar el programa para que también muestre tu
-   promedio de notas y la cantidad de materias que estás viendo este trimestre.
-
-A medida que completes cada paso, tu código de la tarea anterior se mantiene
-disponible para la siguiente. Esto se llama **proyecto guiado** y es una forma
-sencilla de ir construyendo un programa más complejo paso a paso.
-
-## ¿Qué construirás?
-
-Al finalizar, tu programa se verá (más o menos) así cuando lo ejecutes:
-
-```
-========================================
-   TARJETA DE PRESENTACIÓN DEL ESTUDIANTE
-========================================
-Nombre:           María González
-Edad:             17 años
-Programa:        Bachillerato Tecnico
-Trimestre actual: III
-Promedio de notas: 92.5
-Materias inscritas: 6
-========================================
-¡Éxito en tu trimestre!
-```
+Guarda tus funciones en el paso donde las implementas. En la integración
+podrás importar las que necesitas desde los pasos anteriores.
 
 ## Antes de empezar
 

@@ -9,7 +9,7 @@ options:
     is_correct: false
   - text: "Error: match no existe en Python"
     is_correct: false
-message_correct: "Correcto. match/case es una caracteristica de Python 3.10+. El bloque\
+message_correct: "Correcto. match/case es una característica de Python 3.10+. El bloque\
   \ case 1: ejecuta 'Uno' porque comando == 1."
 message_incorrect: "Pista: match/case funciona como un switch de otros lenguajes.\
   \ La variable comando == 1 entra en case 1."

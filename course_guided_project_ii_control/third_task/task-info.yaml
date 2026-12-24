@@ -1,17 +1,17 @@
 type: edu
-custom_name: "Paso 3: conectar las funciones en un menu interactivo"
+custom_name: "Paso 3: conectar las funciones en un menú interactivo"
 files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 436
-        length: 97
-        placeholder_text: "# TODO: imprime el menu con las opciones: 1=agregar, 2=listar, 3=promedio, 4=max/min, 5=salir"
-      - offset: 812
-        length: 67
+      - offset: 805
+        length: 78
+        placeholder_text: "# TODO: imprime las opciones del 1 al 5 y devuelve la opción leída con input()"
+      - offset: 1169
+        length: 63
         placeholder_text: "# TODO: usa match/case (o if/elif) para manejar las 5 opciones."
-      - offset: 1090
-        length: 75
+      - offset: 1449
+        length: 71
         placeholder_text: "# TODO: muestra el menu en bucle, lee la opcion del usuario, ejecutala,"
   - name: tests/test_task.py
     visible: true

@@ -1,0 +1,17 @@
+type: edu
+custom_name: Parámetros y cambios en el objeto
+files:
+  - name: main.py
+    visible: true
+    placeholders:
+      - offset: 93
+        length: 34
+        placeholder_text: "# TODO: modifica la lista recibida"
+      - offset: 249
+        length: 32
+        placeholder_text: "# TODO: devuelve una lista nueva"
+  - name: tests/test.py
+    visible: true
+  - name: tests/__init__.py
+    visible: true
+    propagatable: false

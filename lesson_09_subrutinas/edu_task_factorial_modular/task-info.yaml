@@ -4,8 +4,8 @@ files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 242
-        length: 52
+      - offset: 246
+        length: 48
         placeholder_text: "# TODO: implementa el factorial de forma modular"
   - name: tests/test.py
     visible: true

@@ -22,10 +22,10 @@ class TestSimularDiccionario(unittest.TestCase):
         # ciudad no existe, retorna None
         self.assertEqual(simular_diccionario(ops), ["Ana", None])
 
-    def test_valores_enteros(self):
-        ops = ["set x 10", "get x"]
-        self.assertEqual(simular_diccionario(ops), [10])
+    def test_conserva_valores_numericos_como_texto(self):
+        ops = ["set x 010", "get x"]
+        self.assertEqual(simular_diccionario(ops), ["010"])
 
     def test_sobreescribir(self):
         ops = ["set x 1", "set x 2", "get x"]
-        self.assertEqual(simular_diccionario(ops), [2])
+        self.assertEqual(simular_diccionario(ops), ["2"])

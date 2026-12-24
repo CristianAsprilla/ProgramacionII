@@ -2,7 +2,13 @@
 
 
 # Importamos las funciones del paso 1
-from first_task.main import agregar_producto, buscar_producto, actualizar_stock
+# Admite también ejecutar el paso como módulo desde la carpeta del proyecto guiado.
+if __package__ == "second_task":
+    from first_task.main import agregar_producto, buscar_producto, actualizar_stock
+else:
+    from course_guided_project_iii_colecciones.first_task.main import (
+        agregar_producto, buscar_producto, actualizar_stock,
+    )
 
 
 def registrar_operacion(historial, tipo, detalles):
@@ -27,7 +33,7 @@ def ver_historial(historial):
     Returns:
         str: texto con las operaciones, una por linea.
     """
-    # TODO: si historial esta vacio, retorna "Sin operaciones todavia."
+    # TODO: si historial esta vacio, retorna "Sin operaciones todavía."
     # Si no, retorna un string con cada operacion formateada
     return ""
 

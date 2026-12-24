@@ -1,20 +1,20 @@
 # Paso 5: validar los datos del estudiante
 
-En este paso vas a anadir **validacion** para que la tarjeta no acepte datos invalidos. Implementa tres funciones.
+En este paso vas a añadir **validación** para que la tarjeta no acepte datos inválidos. Implementa tres funciones.
 
 ## Objetivo
 
 ### `validar_nombre(nombre)`
 
-Retorna `True` si el nombre tiene al menos 2 caracteres (despues de quitar espacios).
+Retorna `True` si el nombre tiene al menos 2 caracteres (después de quitar espacios).
 
 ### `validar_edad(edad)`
 
-Retorna `True` si la edad esta entre 5 y 100 (inclusivo).
+Retorna `True` si la edad está entre 5 y 100 (inclusivo).
 
 ### `pedir_nombre_valido()`
 
-Pide el nombre al usuario en un bucle hasta que ingrese uno valido (usa `validar_nombre`).
+Pide el nombre al usuario en un bucle hasta que ingrese uno válido (usa `validar_nombre`).
 
 ```python
 >>> pedir_nombre_valido()
@@ -30,6 +30,6 @@ Tu nombre: Maria
 - Para `validar_edad`: `return 5 <= edad <= 100`.
 - Para `pedir_nombre_valido`: usa un bucle `while True` con `input()` y `validar_nombre`.
 
-## ¿Como probar?
+## ¿Cómo probar?
 
-Hace clic en **Check** y verifica que los 7 tests pasen.
+Haz clic en **Check** y comprueba que pasan las pruebas.

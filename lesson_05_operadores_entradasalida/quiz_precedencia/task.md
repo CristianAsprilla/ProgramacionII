@@ -1,9 +1,9 @@
-# Quiz: precedencia de operadores
+# Cuestionario: precedencia de operadores
 
 ## Pregunta
 
-¿Cual operador tiene la **mayor precedencia** en Python?
+¿Cuál de los operadores de las opciones se evalúa primero en una expresión de Python?
 
 ## Pista
 
-Piensa en orden de operaciones matematicas: las potencias (como `2^3` = 8) se resuelven antes que las multiplicaciones.
+Traza `2 * 3 ** 2` en dos pasos. Identifica qué operación va primero y usa su resultado en la segunda.

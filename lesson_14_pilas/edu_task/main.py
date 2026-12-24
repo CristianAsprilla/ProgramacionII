@@ -2,39 +2,26 @@ class Pila:
     def __init__(self):
         self.elementos = []
 
-    # INICIO DE LA IMPLEMENTACIÓN
     def apilar(self, elemento):
-        self.elementos.append(elemento)
+        # TODO: agrega un elemento a la cima
+        pass
 
     def desapilar(self):
-        if self.esta_vacia():
-            # TODO: implementa los metodos de la clase Pila
-            return None
-        return self.elementos.pop()
+        # TODO: retira y devuelve la cima si hay elementos
+        return None
 
     def cima(self):
-        if self.esta_vacia():
-            return None
-        return self.elementos[-1]
+        # TODO: devuelve la cima si hay elementos
+        return None
 
     def esta_vacia(self):
-        return len(self.elementos) == 0
-    # FIN DE LA IMPLEMENTACIÓN
+        # TODO: comprueba si la pila está vacía
+        return True
 
 
 def parentesis_balanceados(expresion):
-    pila = Pila()
-    parejas = {")": "(", "]": "[", "}": "{"
-    }
-    aperturas = set(parejas.values())
-
-    for caracter in expresion:
-        if caracter in aperturas:
-            pila.apilar(caracter)
-        elif caracter in parejas:
-            if pila.esta_vacia() or pila.desapilar() != parejas[caracter]:
-                return False
-    return pila.esta_vacia()
+    # TODO: usa Pila para verificar los pares de símbolos
+    return False
 
 
 if __name__ == "__main__":

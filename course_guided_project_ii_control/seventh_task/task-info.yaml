@@ -4,12 +4,14 @@ files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 295
-        length: 78
-        placeholder_text: "# TODO: abre el archivo en modo escritura y escribe cada nota en una linea"
-      - offset: 603
-        length: 100
-        placeholder_text: "# TODO: abre el archivo en modo lectura, lee cada linea, conviertela a float, y retorna la lista"
+      - offset: 299
+        length: 74
+        placeholder_text: "# TODO: abre el archivo en modo escritura y escribe cada nota\
+      \ en una linea"
+      - offset: 607
+        length: 96
+        placeholder_text: "# TODO: abre el archivo en modo lectura, lee cada linea, conviertela\
+      \ a float, y retorna la lista"
   - name: tests/test_task.py
     visible: true
   - name: tests/__init__.py

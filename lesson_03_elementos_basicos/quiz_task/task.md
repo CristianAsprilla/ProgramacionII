@@ -1,9 +1,9 @@
 Repasemos lo que aprendiste sobre **identificadores** y **palabras reservadas**
-con un *quiz* rápido.
+con un *cuestionario* rápido.
 
 ### Pregunta
 
-¿Cuál de las siguientes líneas es un **identificador válido** en Python?
+¿Cuál de las siguientes asignaciones usa un **identificador válido** en Python?
 
 ```python
 total = 30

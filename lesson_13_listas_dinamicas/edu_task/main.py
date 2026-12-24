@@ -1,29 +1,21 @@
 def agregar_producto(lista, producto):
-    # INICIO DE LA IMPLEMENTACIÓN
-    lista.append(producto)
-    # FIN DE LA IMPLEMENTACIÓN
+    # TODO: agrega el producto al final
+    pass
 
 
 def eliminar_producto(lista, producto):
-    # INICIO DE LA IMPLEMENTACIÓN
-    if producto in lista:
-        lista.remove(producto)
-        # TODO: implementa las funciones de la lista (agregar, buscar, ordenar)
-        return True
+    # TODO: elimina la primera coincidencia, si existe
     return False
-    # FIN DE LA IMPLEMENTACIÓN
 
 
 def buscar_producto(lista, producto):
-    # INICIO DE LA IMPLEMENTACIÓN
-    return producto in lista
-    # FIN DE LA IMPLEMENTACIÓN
+    # TODO: comprueba si el producto está en la lista
+    return False
 
 
 def listar_productos(lista):
-    # INICIO DE LA IMPLEMENTACIÓN
-    return lista.copy()
-    # FIN DE LA IMPLEMENTACIÓN
+    # TODO: devuelve una copia de la lista
+    return []
 
 
 if __name__ == "__main__":

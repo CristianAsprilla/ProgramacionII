@@ -4,8 +4,8 @@ files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 241
-        length: 50
+      - offset: 245
+        length: 46
         placeholder_text: "# TODO: retorna la suma de todos los elementos"
   - name: tests/test.py
     visible: true

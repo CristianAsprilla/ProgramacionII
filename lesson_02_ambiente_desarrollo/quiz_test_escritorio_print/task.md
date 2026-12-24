@@ -1,8 +1,8 @@
-# Quiz de escritorio: print con varios argumentos
+# Prueba de escritorio: print con varios argumentos
 
 ## Pregunta
 
-¿Que imprime este codigo?
+¿Qué imprime este código?
 
 ```python
 print("Hola", "Mundo")

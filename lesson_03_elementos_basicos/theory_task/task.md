@@ -10,7 +10,7 @@ puedes usar como nombres de variables.
 ## 1. Comentarios
 
 Un **comentario** es texto que el intérprete de Python ignora. Sirve para
-explicar qué hace el código, a tú mismo o a alguien que lo lea después.
+explicar qué hace el código, a ti mismo o a alguien que lo lea después.
 
 ### Comentarios de una línea: `#`
 
@@ -24,7 +24,7 @@ print("Hola") # Esto también es un comentario, al final de una línea
 Los comentarios son útiles para:
 
 - Explicar **por qué** se hace algo (no *qué* hace — para eso está el código).
-- Desactivar temporalmente una línea de código mientras probás algo.
+- Desactivar temporalmente una línea de código mientras pruebas algo.
 - Dejar notas para tu equipo o para tu yo del futuro.
 
 ### Docstrings: `"""..."""`
@@ -35,26 +35,21 @@ documentarlo.
 
 ```python
 def area_rectangulo(base, altura):
- """
- Calcula el area de un rectangulo.
+    """Calcula el área de un rectángulo.
 
- Parametros:
- base (float): la base del rectangulo.
- altura (float): la altura del rectangulo.
-
- Retorna:
- float: el area (base * altura).
- """
- return base * altura
+    Los parámetros base y altura son números.
+    Devuelve el producto de ambos.
+    """
+    return base * altura
 ```
 
 Los docstrings tienen tres ventajas:
 
 1. Sirven de documentación oficial (aparecen en herramientas como `help()`).
-2. Los IDEs los usan para mostrarte ayuda mientras escribís código.
+2. Los IDEs los usan para mostrarte ayuda mientras escribes código.
 3. Pueden ser leídos por generadores automáticos de documentación.
 
-> 💡 **Tip**: escribí docstrings para todas las funciones que declares. Es un
+> 💡 **Tip**: escribe docstrings para todas las funciones que declares. Es un
 > hábito profesional que te va a servir en el bachillerato **y** en la
 > universidad.
 
@@ -67,13 +62,14 @@ módulo. En Python hay reglas **obligatorias** y **convenciones** recomendadas.
 
 ### Reglas obligatorias
 
-1. Puede contener letras (a–z, A–Z), dígitos (0–9) y el guión bajo (`_`).
+1. En los ejemplos iniciales usaremos letras (a–z, A–Z), dígitos (0–9) y
+   el guion bajo (`_`). Python también admite letras de otros alfabetos.
 2. **No puede empezar con un dígito**.
 
  ```python
  nombre = "Ana" # correcto
  _contador = 0 # correcto
- 2do_trimestre = 11 # ERROR: empieza con digito
+ 2do_trimestre = 11 # ERROR: empieza con un dígito
  ```
 
 3. **No puede ser una palabra reservada** (las vemos en la próxima sección).
@@ -85,47 +81,66 @@ módulo. En Python hay reglas **obligatorias** y **convenciones** recomendadas.
 - **snake_case** para variables y funciones: `nota_final`, `calcular_promedio`.
 - **PascalCase** (o **CapWords**) para clases: `Estudiante`, `NotaMensual`.
 - **UPPER_SNAKE_CASE** para constantes: `PI = 3.14159`, `MAX_INTENTOS = 3`.
-- Nombres descriptivos: preferí `edad_usuario` sobre `x` cuando `x` represente
- una edad.
+- Elige nombres que expliquen qué guarda una variable. Por ejemplo,
+  `edad_usuario` te dice qué dato contiene con solo leerlo.
 
-> 🇨🇦 — perdón, **🇵🇦 Panamá**: en este curso vamos a usar **nombres en
-> español** siempre que tenga sentido (`promedio`, `nota`, `lista_estudiantes`),
-> porque te ayuda a leer el código como si fuera una receta en tu idioma.
-> También aceptamos la nomenclatura estándar en inglés cuando es la forma más
-> natural (`for i in range(...)`).
+En este curso usamos nombres descriptivos en español, como `nota_final` y
+`calcular_promedio`. Puedes elegir los nombres de tus propias variables y
+funciones.
+
+En `for intento in range(3)`, tú eliges el nombre `intento`. Las palabras
+`for` e `in` tienen un significado en Python, y `range` es el nombre de una
+herramienta incluida en el lenguaje. También verás `i` como nombre corto
+para contar las vueltas de un ciclo.
 
 ---
 
-## 3. Palabras reservadas (keywords)
+### Reconoce las partes de una instrucción
+
+![En if nota_final >= 3.0, if es una palabra reservada y nota_final es un identificador. En la misma línea, el comentario empieza con # y dice Mínimo aprobatorio.](partes_instruccion.png)
+
+Clasifica `if`, `asistencia` y el texto que comienza con `#` en este fragmento.
+¿Qué nombre eligió quien escribió el código?
+
+```python
+if asistencia >= 80:  # Porcentaje mínimo
+    print("Cumple")
+```
+
+## 3. Palabras reservadas
 
 Python reserva una lista de palabras para usos especiales del lenguaje. **No
 puedes usarlas como nombres de variables, funciones ni clases**.
 
-La lista completa en Python 3.10+ es:
+Estas son las palabras reservadas que devuelve `keyword.kwlist`.
 
 ```
 False None True and as
-assert async await break case
+assert async await break
 class continue def del elif
 else except finally for from
 global if import in is
-lambda match nonlocal not or
+lambda nonlocal not or
 pass raise return try while
 with yield
 ```
 
-(Algunas — `case`, `match` — aparecieron en Python 3.10 con la sentencia
-`match`.)
+`match` y `case` son palabras clave **contextuales**. Python les da un
+significado especial en la estructura `match/case`, pero los nombres
+siguen disponibles en otros contextos. El módulo `keyword` distingue las palabras reservadas de las contextuales. Consulta la lista completa para tu versión de Python con `keyword.softkwlist`.
+[Referencia léxica de Python](https://docs.python.org/3/reference/lexical_analysis.html#soft-keywords)
 
 ### ¿Cómo saber si una palabra es reservada?
 
-usa el módulo `keyword`:
+Consulta el módulo `keyword`.
 
 ```python
 import keyword
 print(keyword.kwlist) # imprime la lista completa
 print(keyword.iskeyword("for")) # True
 print(keyword.iskeyword("nota")) # False
+print(keyword.iskeyword("match")) # False
+print(keyword.issoftkeyword("match")) # True
 ```
 
 ### ¿Qué pasa si intento usar una palabra reservada?
@@ -142,7 +157,7 @@ Python te avisa con un `SyntaxError` antes de ejecutar el programa.
 ## 4. Ejemplos integrados
 
 ```python
-# Calculo del promedio de tres notas (escala del colegio (1.0 a 5.0): 1.0 a 5.0)
+# Cálculo del promedio de tres notas en la escala de 1.0 a 5.0
 NOTA_MINIMA = 1.0
 NOTA_MAXIMA = 5.0
 PROMEDIO_APROBACION = 3.0  # minimo aprobatorio en el colegio
@@ -164,7 +179,7 @@ promedio = calcular_promedio(nota_matematica, nota_programacion, nota_ingles)
 print(f"Tu promedio es {promedio:.2f}")
 ```
 
-> 📌 **Nota sobre escalas de calificación:** en el colegio de Panama se
+> 📌 **Nota sobre escalas de calificación:** en el colegio de Panamá se
 > usa la escala **1.0 a 5.0**, donde 3.0 es el mínimo aprobatorio. Las
 > universidades suelen trabajar con escala **0 a 100**. En este curso usaremos la
 > escala del colegio.
@@ -193,9 +208,9 @@ Fijate en:
 
 ### 📚 Para profundizar
 
-- [PEP 8 — Guía de estilo para código Python (en español)](https://peps.python.org/pep-0008/)
+- [PEP 8 — Guía de estilo para código Python (en inglés)](https://peps.python.org/pep-0008/)
 - [Docstrings en Python (realpython.com)](https://realpython.com/documenting-python-code/)
-- [Lista oficial de keywords](https://docs.python.org/3/reference/lexical_analysis.html#keywords)
+- [Lista oficial de palabras reservadas](https://docs.python.org/3/reference/lexical_analysis.html#keywords)
 
 <div class="hint" title="¿Qué archivos puedes ver?">
 

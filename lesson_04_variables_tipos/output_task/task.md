@@ -3,7 +3,7 @@ información del usuario usando la entrada estándar (`stdin`).
 
 ### Ejercicio
 
-Escribí un programa en `main.py` que:
+Escribe un programa en `main.py` que:
 
 1. **Lea un número entero** desde `stdin` (la entrada estándar, usando `input()`).
 2. **Imprima** dos líneas:

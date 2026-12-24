@@ -11,7 +11,7 @@ implementa `calcular(a, b, operacion)`, que recibe dos números y una cadena con
 - `"multiplicacion"`
 - `"division"`
 
-devuelve el resultado correspondiente. Para mantener un comportamiento claro, cuando se intente dividir entre cero devuelve `None`. Si recibís otro nombre de operación, lanzá `ValueError`.
+devuelve el resultado correspondiente. Para mantener un comportamiento claro, cuando se intente dividir entre cero devuelve `None`. Si recibes otro nombre de operación, lanzá `ValueError`.
 
 Ejemplos:
 
@@ -23,4 +23,4 @@ calcular(8, 5, "division") # 1.6
 calcular(8, 0, "division") # None
 ```
 
-Los tests comprueban las cuatro operaciones, la división por cero y el manejo de una operación desconocida.
+Las pruebas comprueban las cuatro operaciones, la división por cero y el manejo de una operación desconocida.

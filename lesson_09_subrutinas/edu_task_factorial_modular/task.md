@@ -20,6 +20,6 @@ Implementa `factorial_modular(n)` que calcule n! = n * (n-1) * ... * 2 * 1.
 - Recursivo: `n! = n * (n-1)!`.
 - Iterativo: usa un bucle `for` con un acumulador.
 
-## ¿Como probar?
+## ¿Cómo probar?
 
-Hace clic en **Check** y verifica que los 6 tests pasen.
+Haz clic en **Check** y comprueba que pasan las pruebas.

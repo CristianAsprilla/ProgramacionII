@@ -1,12 +1,12 @@
 type: output
-custom_name: "Estado del clima en Panamá con match/case"
+custom_name: Estado del clima en Panamá con match/case
 files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 22
-        length: 71
-        placeholder_text: "# TODO: usa match/case para traducir el código a la estación correcta."
+      - offset: 126
+        length: 61
+        placeholder_text: "# TODO: usa match/case para traducir el código a su etiqueta."
   - name: tests/input.txt
     visible: true
   - name: tests/output.txt

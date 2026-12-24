@@ -1,9 +1,9 @@
-¡Muy bien! Ahora un pequeño *quiz* para verificar que los conceptos principales
+¡Muy bien! Ahora un pequeño *cuestionario* para verificar que los conceptos principales
 sobre paradigmas quedaron claros.
 
 ### Pregunta
 
-observa los siguientes fragmentos de código. ¿A qué **paradigma de programación**
+Observa los siguientes fragmentos de código. ¿A qué **paradigma de programación**
 pertenece cada uno?
 
 ```python
@@ -16,12 +16,12 @@ print(cuadrados)
 ```python
 # Fragmento B
 class Estudiante:
- def __init__(self, nombre):
- self.nombre = nombre
- self.notas = []
+    def __init__(self, nombre):
+        self.nombre = nombre
+        self.notas = []
 
- def agregar_nota(self, nota):
- self.notas.append(nota)
+    def agregar_nota(self, nota):
+        self.notas.append(nota)
 ```
 
 ```python
@@ -32,5 +32,4 @@ for i in range(1, 11):
 print(total)
 ```
 
-Selecciona la opción que **mejor describe** la combinación de paradigmas presentes en
-el **Fragmento A**:
+Selecciona la opción que **mejor describe** el paradigma principal del **fragmento A**.

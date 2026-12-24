@@ -1,8 +1,8 @@
-# Quiz de escritorio: return basico
+# Prueba de escritorio: return básico
 
 ## Pregunta
 
-¿Que imprime este codigo?
+¿Qué imprime este código?
 
 ```python
 def doble(x):
@@ -13,4 +13,4 @@ print(doble(5))
 
 ## Pista
 
-Una funcion que termina con `return valor` devuelve ese valor a quien la llamo. `print()` muestra el valor devuelto.
+Una función que termina con `return valor` devuelve ese valor a quien la llamó. `print()` muestra el valor devuelto.

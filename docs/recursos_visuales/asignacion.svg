@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 382" width="900" height="382" role="img">
+  <title>Tres instrucciones y tres estados</title>
+  <rect width="900" height="382" rx="20" fill="#F4F7FC"/>
+  <g font-family="DejaVu Sans,sans-serif" fill="#172742">
+    <text x="38" y="57" font-size="34" font-weight="700">Tres instrucciones y tres estados</text>
+    <text x="38" y="95" font-size="23" fill="#405473">Observa el valor de cada nombre después de cada línea.</text>
+    <g fill="#DFEAFB" stroke="#4C6A9A">
+      <rect x="34" y="123" width="249" height="179" rx="13"/>
+      <rect x="325" y="123" width="249" height="179" rx="13"/>
+      <rect x="616" y="123" width="249" height="179" rx="13"/>
+    </g>
+    <g font-family="DejaVu Sans Mono,monospace" font-weight="700" fill="#1F55A5" font-size="30">
+      <text x="54" y="170">a = 4</text><text x="346" y="170">b = a</text><text x="637" y="170">a = 7</text>
+      <text x="292" y="221">→</text><text x="583" y="221">→</text>
+    </g>
+    <g font-size="27">
+      <text x="54" y="227">a vale 4</text><text x="54" y="267">b aún no existe</text>
+      <text x="346" y="227">a vale 4</text><text x="346" y="267">b vale 4</text>
+      <text x="637" y="227">a vale 7</text><text x="637" y="267">b vale 4</text>
+    </g>
+    <text x="38" y="347" font-size="23" fill="#405473">La tercera línea vuelve a asignar a. b conserva su valor.</text>
+  </g>
+</svg>

@@ -2,7 +2,7 @@
 
 ## Objetivo
 
-Lee numeros desde stdin (uno por linea, hasta leer "FIN") y los imprimi en orden inverso, uno por linea.
+Lee números desde stdin (uno por línea, hasta leer "FIN") y los imprimi en orden inverso, uno por línea.
 
 ## Ejemplo
 
@@ -25,10 +25,10 @@ La salida debe ser:
 
 ## Pistas
 
-- Guarda los numeros en una lista.
+- Guarda los números en una lista.
 - Al encontrar "FIN", sal del bucle.
 - Imprime la lista en reverso: `lista[::-1]` o `lista.reverse()`.
 
-## ¿Como probar?
+## ¿Cómo probar?
 
-Hace clic en **Check**.
+Haz clic en **Check**.

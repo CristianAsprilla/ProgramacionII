@@ -2,7 +2,7 @@
 
 ## Pregunta
 
-¿Que imprime este codigo?
+¿Qué imprime este código?
 
 ```python
 pila = []
@@ -14,4 +14,4 @@ print(pila.pop())
 
 ## Pista
 
-En una pila LIFO (Last In, First Out), `pop()` quita el **ultimo** elemento agregado, que fue el `3`.
+En una pila LIFO (Last In, First Out), `pop()` quita el **último** elemento agregado, que fue el `3`.

@@ -1,17 +1,17 @@
 type: choice
 is_multiple_choice: false
 options:
-  - text: 3
+  - text: '3'
     is_correct: true
-  - text: 1
+  - text: '1'
     is_correct: false
-  - text: 2
+  - text: '2'
     is_correct: false
-  - text: "Error: pila vacia"
+  - text: "Error: pila vacía"
     is_correct: false
-message_correct: "Correcto. En una pila LIFO, pop() quita el ultimo elemento agregado.\
-  \ Se apilo 1, luego 2, luego 3. pop() devuelve 3."
-message_incorrect: "Pista: en una pila LIFO (Last In, First Out), pop() quita el ULTIMO\
+message_correct: "Correcto. En una pila LIFO, pop() quita el último elemento agregado.\
+  \ Se apiló 1, luego 2, luego 3. pop() devuelve 3."
+message_incorrect: "Pista: en una pila LIFO (Last In, First Out), pop() quita el ÚLTIMO\
   \ elemento agregado, que fue el 3."
 files:
   - name: main.py

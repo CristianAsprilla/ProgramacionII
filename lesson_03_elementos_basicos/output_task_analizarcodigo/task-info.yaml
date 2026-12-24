@@ -4,8 +4,8 @@ files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 200
-        length: 35
+      - offset: 204
+        length: 31
         placeholder_text: "# TODO: completa la validación."
   - name: tests/input.txt
     visible: true

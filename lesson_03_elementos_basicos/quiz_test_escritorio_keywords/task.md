@@ -1,8 +1,8 @@
-# Quiz de escritorio: keywords y sintaxis
+# Prueba de escritorio: palabras reservadas y sintaxis
 
 ## Pregunta
 
-¿Que pasa al ejecutar este codigo?
+¿Qué pasa al ejecutar este código?
 
 ```python
 x = 5

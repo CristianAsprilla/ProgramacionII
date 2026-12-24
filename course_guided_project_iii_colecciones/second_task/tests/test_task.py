@@ -23,7 +23,7 @@ class TestVerHistorial(unittest.TestCase):
 
     def test_historial_vacio(self):
         resultado = ver_historial([])
-        self.assertIn("no", resultado.lower())
+        self.assertEqual(resultado, "Sin operaciones todavía.")
 
     def test_historial_con_operaciones(self):
         historial = [

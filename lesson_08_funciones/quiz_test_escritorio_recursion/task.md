@@ -1,8 +1,8 @@
-# Quiz de escritorio: recursion (factorial)
+# Prueba de escritorio: recursión (factorial)
 
 ## Pregunta
 
-¿Que imprime este codigo?
+¿Qué imprime este código?
 
 ```python
 def factorial(n):
@@ -15,4 +15,4 @@ print(factorial(5))
 
 ## Pista
 
-`factorial(n) = n * factorial(n-1)`, hasta llegar a `factorial(0) = 1`. `5! = 5 * 4 * 3 * 2 * 1` = ?
+`factorial(n) = n * factorial(n-1)`, hasta llegar a `factorial(1) = 1`. `5! = 5 * 4 * 3 * 2 * 1` = ?

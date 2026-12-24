@@ -11,10 +11,10 @@ options:
     is_correct: false
 message_correct: "Correcto. 10 > 5 es True, entonces se ejecuta el bloque del if y\
   \ se imprime 'mayor'."
-message_incorrect: "Pista: 10 > 5 es True, asi que se ejecuta el codigo dentro del\
+message_incorrect: "Pista: 10 > 5 es True, así que se ejecuta el código dentro del\
   \ if."
 files:
   - name: main.py
     visible: true
-custom_name: "Quiz de escritorio: if basico"
+custom_name: "Quiz de escritorio: if básico"
 local_check: true

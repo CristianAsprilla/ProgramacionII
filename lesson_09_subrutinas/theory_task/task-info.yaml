@@ -3,3 +3,9 @@ custom_name: "Procedimientos, módulos y paquetes"
 files:
   - name: main.py
     visible: true
+  - name: parametros_objeto_compartido.png
+    visible: false
+    is_binary: true
+  - name: parametros_objeto_compartido_dark.png
+    visible: false
+    is_binary: true

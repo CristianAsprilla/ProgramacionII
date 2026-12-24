@@ -1,11 +1,6 @@
 def suma_diagonal_principal(matriz):
-    # INICIO DE LA IMPLEMENTACIÓN
-    suma = 0
-    for indice in range(len(matriz)):
-        suma += matriz[indice][indice]
-    # FIN DE LA IMPLEMENTACIÓN
-    # TODO: implementa la suma de todos los elementos retornando el total
-    return suma
+    # TODO: recorre la diagonal principal y devuelve su suma
+    return 0
 
 
 if __name__ == "__main__":

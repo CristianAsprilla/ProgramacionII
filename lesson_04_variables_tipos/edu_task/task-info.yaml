@@ -4,9 +4,10 @@ files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 393
-        length: 77
-        placeholder_text: "# TODO: calcula el area (base * altura) y perimetro (2 * (base + altura))"
+      - offset: 397
+        length: 73
+        placeholder_text: "# TODO: calcula el area (base * altura) y perimetro (2 * (base\
+      \ + altura))"
   - name: tests/test.py
     visible: true
   - name: tests/__init__.py

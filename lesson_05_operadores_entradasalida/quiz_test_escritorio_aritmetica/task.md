@@ -1,8 +1,8 @@
-# Quiz de escritorio: aritmetica basica
+# Prueba de escritorio: aritmética básica
 
 ## Pregunta
 
-¿Que imprime este codigo?
+¿Qué imprime este código?
 
 ```python
 print(2 + 3 * 4 - 1)
@@ -10,4 +10,4 @@ print(2 + 3 * 4 - 1)
 
 ## Pista
 
-En Python, la **multiplicacion** se evalua antes que la **suma** y la **resta**. Primero `3 * 4`, despues los otros.
+En Python, la **multiplicación** se evalúa antes que la **suma** y la **resta**. Primero `3 * 4`, después los otros.

@@ -1,10 +1,10 @@
-# Ejercicio: contar comentarios en codigo
+# Ejercicio: contar comentarios en código
 
-En esta actividad vas a usar `str.splitlines()` para iterar por las lineas de un codigo y contar las que son comentarios.
+En esta actividad vas a usar `str.splitlines()` para iterar por las líneas de un código y contar las que son comentarios.
 
 ## Objetivo
 
-Implementa `contar_comentarios(codigo)` que reciba un codigo fuente multilinea y cuente las lineas que empiezan con `#`.
+Implementa `contar_comentarios(codigo)` que reciba un código fuente multilínea y cuente las líneas que empiezan con `#`.
 
 ## Ejemplos
 
@@ -18,10 +18,10 @@ Implementa `contar_comentarios(codigo)` que reciba un codigo fuente multilinea y
 
 ## Pistas
 
-- Divide el codigo en lineas con `codigo.splitlines()`.
-- Para cada linea, verifica si `linea.startswith("#")`.
-- Tambien considera lineas que son solo espacios (no cuentan como comentario).
+- Divide el código en líneas con `codigo.splitlines()`.
+- Para cada línea, verifica si `linea.startswith("#")`.
+- También considera líneas que son solo espacios (no cuentan como comentario).
 
-## ¿Como probar?
+## ¿Cómo probar?
 
-Hace clic en **Check** y verifica que los 5 tests pasen.
+Haz clic en **Check** y verifica que las 5 pruebas pasen.

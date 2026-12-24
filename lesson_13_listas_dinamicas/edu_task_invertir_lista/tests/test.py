@@ -24,6 +24,6 @@ class TestInvertirLista(unittest.TestCase):
     def test_no_usa_reverse(self):
         # Verifica que el codigo no use reverse() ni reversed()
         import pathlib
-        source = pathlib.Path(__file__).parent.joinpath("main.py").read_text()
+        source = pathlib.Path(__file__).parents[1].joinpath("main.py").read_text(encoding="utf-8")
         self.assertNotIn(".reverse()", source.replace(" ", ""))
         self.assertNotIn("reversed(", source)

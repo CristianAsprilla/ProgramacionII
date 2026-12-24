@@ -2,6 +2,6 @@ Hagamos un diagnóstico rápido para ubicar algunos lenguajes importantes en la 
 
 ### Pregunta
 
-**¿Cuál de estos lenguajes es de los más antiguos?**
+**¿Cuál de estos lenguajes se publicó primero?**
 
-Selecciona una sola opción. piensa en los lenguajes que aparecieron durante los primeros años de la computación de alto nivel.
+Selecciona una sola opción. Piensa en los lenguajes que aparecieron durante los primeros años de la computación de alto nivel.

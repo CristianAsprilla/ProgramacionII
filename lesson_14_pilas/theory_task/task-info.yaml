@@ -3,3 +3,9 @@ custom_name: "Teoría: pilas y principio LIFO"
 files:
   - name: main.py
     visible: true
+  - name: secuencia_pila_lifo.png
+    visible: false
+    is_binary: true
+  - name: secuencia_pila_lifo_dark.png
+    visible: false
+    is_binary: true

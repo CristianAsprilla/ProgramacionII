@@ -9,11 +9,12 @@ options:
     is_correct: false
   - text: No imprime nada
     is_correct: false
-message_correct: "x = 5, no es > 10, pero si es > 3, asi que imprime 'B'."
-message_incorrect: "Python evalua las condiciones en orden. x=5 no es >10, pero si\
-  \ es >3, asi que va al elif."
+message_correct: "Con nota = 80 la primera condición es falsa, porque 80 no alcanza\
+  \ 90. La segunda es verdadera, así que imprime B."
+message_incorrect: "Python evalúa las condiciones en orden. Compara 80 con 90 y después\
+  \ con 80. El operador >= incluye el valor límite."
 files:
   - name: main.py
     visible: true
-custom_name: Trazar codigo con if/elif/else
+custom_name: Trazar código con if/elif/else
 local_check: true

@@ -5,9 +5,17 @@ en un sistema completo de inventario para la tiendita.
 """
 
 # Importamos todo lo de los pasos anteriores
-from first_task.main import agregar_producto, buscar_producto, actualizar_stock
-from second_task.main import registrar_operacion, ver_historial
-from third_task.main import apilar_operacion, deshacer
+# Admite también ejecutar el paso como módulo desde la carpeta del proyecto guiado.
+if __package__ == "fourth_task":
+    from first_task.main import agregar_producto, buscar_producto, actualizar_stock
+    from second_task.main import registrar_operacion, ver_historial
+    from third_task.main import apilar_operacion, deshacer
+else:
+    from course_guided_project_iii_colecciones.first_task.main import (
+        agregar_producto, buscar_producto, actualizar_stock,
+    )
+    from course_guided_project_iii_colecciones.second_task.main import registrar_operacion, ver_historial
+    from course_guided_project_iii_colecciones.third_task.main import apilar_operacion, deshacer
 
 # Matriz 4x3: filas = trimestres (Trim I, II, III, total), columnas = productos.
 ventas = [[0, 0, 0], [0, 0, 0], [0, 0, 0], [0, 0, 0]]
@@ -57,10 +65,10 @@ def ejecutar_opcion(opcion, catalogo, ventas, historial, pila):
         pila (list): pila de undo.
 
     Returns:
-        bool: True si el usuario quiere salir, False si no.
+        bool: False al salir y True si el menú debe continuar.
     """
     # TODO: implementa la logica del menu usando las funciones de pasos anteriores:
-    # 1=agregar producto, 2=actualizar stock, 3=registrar venta, 4=reporte, 5=deshacer, 6=salir
+    # 1=agregar, 2=buscar, 3=actualizar, 4=deshacer, 5=reporte, 6=salir
     return False
 
 

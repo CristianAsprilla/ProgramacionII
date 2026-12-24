@@ -30,3 +30,39 @@ for numero in range(1, 10):
 Los ciclos pueden anidarse. Por ejemplo, uno recorre filas y otro columnas; el ciclo interno se completa por cada vuelta del externo.
 
 Al terminar podrás escoger entre `while` y `for`, controlar un ciclo y resolver secuencias numéricas.
+
+## Condición al inicio o al final
+
+Un `while condicion` comprueba la condición antes de ejecutar el cuerpo.
+Puede ejecutarse cero veces. Un `do-while`, en lenguajes que lo ofrecen,
+ejecuta primero el cuerpo y luego comprueba si debe repetir. Por eso el cuerpo
+se ejecuta al menos una vez.
+
+Python expresa ese orden con `while True` y una salida con `break`. Es útil
+cuando debes pedir una opción antes de saber si la persona quiere seguir.
+
+```python
+while True:
+    opcion = input("Escribe S para salir: ")
+    if opcion == "S":
+        break
+```
+
+![Leer una opción y comprobar si es S. Si lo es, terminar. Si no, volver a leer una opción.](flujo_ciclo_poscondicion.png)
+
+Antes de programar, usa el diagrama para predecir cuántas lecturas ocurren si escribes `S` de inmediato y si escribes `A` y luego `S`. El pseudocódigo debe seguir el mismo orden.
+
+```text
+REPETIR
+    LEER opcion
+MIENTRAS opcion sea distinta de "S"
+```
+
+Completa la traza para `A` seguida de `S`. Usa una fila por lectura.
+
+| Vuelta | Opción leída | ¿Es `S`? | Siguiente acción |
+| --- | --- | --- | --- |
+| 1 | `A` | No | Volver a leer |
+| 2 | | | |
+
+Para depurar el ciclo, comprueba primero el caso en que el cuerpo se ejecuta una sola vez.

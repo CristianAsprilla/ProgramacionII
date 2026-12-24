@@ -1,6 +1,6 @@
 # Práctica: mediana de notas
 
-En el colegio de Panama las notas se manejan en escala de **1.0 a 5.0** (3.0 es el
+En el colegio de Panamá las notas se manejan en escala de **1.0 a 5.0** (3.0 es el
 mínimo aprobatorio). En este ejercicio vas a implementar una función que calcule la **mediana**
 de una lista de notas.
 

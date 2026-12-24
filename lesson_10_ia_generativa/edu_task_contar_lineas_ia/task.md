@@ -1,10 +1,10 @@
-# Ejercicio: contar lineas de codigo
+# Ejercicio: contar líneas de código
 
-La IA generativa produce codigo que a veces incluye comentarios innecesarios o lineas vacias. En esta actividad vas a implementar una funcion que cuenta las lineas que tienen codigo real.
+La IA generativa produce código que a veces incluye comentarios innecesarios o líneas vacías. En esta actividad vas a implementar una función que cuenta las líneas que tienen código real.
 
 ## Objetivo
 
-Implementa `contar_lineas_codigo(codigo)` que cuente lineas que NO son comentarios (no empiezan con #) NI vacias.
+Implementa `contar_lineas_codigo(codigo)`. Cuenta las líneas que tienen contenido después de quitar los espacios de los extremos y cuyo primer carácter visible es distinto de `#`. Un comentario al final de una línea de código no afecta el conteo.
 
 ## Ejemplos
 
@@ -19,10 +19,9 @@ Implementa `contar_lineas_codigo(codigo)` que cuente lineas que NO son comentari
 ## Pistas
 
 - Divide con `splitlines()`.
-- Ignora lineas que empiezan con `#`.
-- Ignora lineas que solo tienen espacios (usa `.strip()`).
-- Ignora lineas vacias.
+- Aplica `.strip()` a cada línea.
+- Descarta la línea si queda vacía o comienza con `#`.
 
-## ¿Como probar?
+## ¿Cómo probar?
 
-Hace clic en **Check** y verifica que los 5 tests pasen.
+Haz clic en **Check** y comprueba que pasan las pruebas.

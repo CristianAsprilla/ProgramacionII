@@ -1,16 +1,19 @@
 # Ejercicio: validar identificadores en Python
 
-Los identificadores en Python siguen reglas estrictas. En esta actividad vas a implementar una funcion que las verifica.
+En esta actividad comprobarás si un nombre se puede usar como identificador en Python.
 
 ## Objetivo
 
-Implementa `es_identificador_valido(nombre)` que reciba un string y retorne `True` si puede usarse como nombre de variable, funcion o clase en Python.
+Implementa `es_identificador_valido(nombre)`. Devuelve `True` cuando la cadena
+pueda usarse como nombre de variable, función o clase en Python.
 
-## Reglas de identificadores validos
+## Reglas de identificadores válidos
 
-1. Debe empezar con letra (a-z, A-Z) o guion bajo (`_`).
-2. Despues puede tener letras, digitos (0-9) o guiones bajos.
-3. **NO** puede ser una palabra reservada (keyword) de Python.
+1. El nombre debe cumplir la sintaxis de un identificador. Una letra o un
+   guion bajo pueden iniciar el nombre. Los dígitos que usamos en este
+   ejercicio solo pueden aparecer después del primer carácter.
+2. Una palabra reservada como `class` da un resultado falso. Una palabra
+   contextual como `match` se puede usar como nombre de variable.
 
 ## Ejemplos
 
@@ -27,11 +30,12 @@ False
 
 ## Pistas
 
-- Verifica que `nombre` no este vacio.
-- Verifica que el primer caracter sea letra o `_`: `nombre[0].isalpha() or nombre[0] == "_"`.
-- Verifica que todos los caracteres sean alfanumericos o `_`: `nombre.isidentifier()` de Python hace esto, pero intenta implementarlo manualmente.
-- Verifica que no sea keyword: `import keyword; keyword.iskeyword(nombre)`.
+- Usa `nombre.isidentifier()` para comprobar la sintaxis, incluso si el
+  nombre contiene letras con tilde.
+- Importa `keyword` y usa `keyword.iskeyword(nombre)` para comprobar si
+  el nombre es una palabra reservada.
 
-## ¿Como probar?
+## ¿Cómo probar?
 
-Hace clic en **Check** y verifica que los 8 tests pasen.
+Haz clic en **Check**. También puedes comprobar qué ocurre con
+`"año"`, `"match"` y `"class"` antes de revisar tus resultados.

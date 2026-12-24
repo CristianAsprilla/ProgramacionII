@@ -4,12 +4,12 @@ files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 477
-        length: 62
+      - offset: 747
+        length: 58
         placeholder_text: "# TODO: agrega al historial un diccionario con las claves:"
-      - offset: 871
-        length: 71
-        placeholder_text: "# TODO: si historial esta vacio, retorna 'Sin operaciones todavia.'"
+      - offset: 1141
+        length: 67
+        placeholder_text: "# TODO: si historial esta vacio, retorna \"Sin operaciones todavía.\""
   - name: tests/test_task.py
     visible: true
   - name: tests/__init__.py

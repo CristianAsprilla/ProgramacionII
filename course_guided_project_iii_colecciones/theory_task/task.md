@@ -5,17 +5,17 @@
 
 Con este proyecto vas a integrar todo lo aprendido en el tercer trimestre:
 
-- **Arreglos unidimensionales** (listas) para guardar el catálogo.
+- **Arreglos unidimensionales** (listas) para manejar totales y resultados de reportes.
 - **Arreglos bidimensionales** (matrices) para el reporte de ventas por mes.
 - **Listas dinámicas** para gestionar el historial de movimientos.
 - **Pilas** para el sistema de "deshacer" (undo).
-- **Diccionarios** para representar cada producto con sus datos.
+- **Diccionarios** para buscar un producto por nombre y consultar sus datos.
 
 ## ¿Cómo se verá el programa?
 
 ```
 ========================================
-   INVENTARIO - TIENDITA LA SALLE
+   INVENTARIO - TIENDITA ESCOLAR
 ========================================
 1. Agregar producto
 2. Buscar producto
@@ -33,7 +33,7 @@ Producto 'Cuaderno' agregado con éxito.
 
 ## Estructura del proyecto
 
-El proyecto se divide en **cuatro pasos**:
+Los primeros cuatro pasos construyen el sistema principal.
 
 1. **Paso 1**: gestionar el catálogo de productos con un **diccionario** (cada
    producto tiene `nombre`, `precio` y `stock`).
@@ -43,4 +43,6 @@ El proyecto se divide en **cuatro pasos**:
 4. **Paso 4**: armar el **reporte de ventas** con una **matriz** y conectar
    todo en el menú principal.
 
-¡Vamos!
+Los pasos 5 a 9 practican consultas sobre catálogos de ejemplo,
+ordenamiento por precio, resúmenes, alertas de stock y análisis de matrices
+de ventas.

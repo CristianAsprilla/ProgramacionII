@@ -1,6 +1,6 @@
 # Ejercicio: prueba de escritorio de pila (push/pop)
 
-Una pila es una estructura LIFO (Last In, First Out): el ultimo en entrar es el primero en salir. En esta actividad vas a simular operaciones de pila.
+Una pila es una estructura LIFO (Last In, First Out): el último en entrar es el primero en salir. En esta actividad vas a simular operaciones de pila.
 
 ## Objetivo
 
@@ -9,7 +9,7 @@ Implementa `simular_pila(operaciones)` que reciba una lista de operaciones y ret
 ## Formato de operaciones
 
 - `"push X"` agrega X al tope de la pila.
-- `"pop"` quita el tope de la pila (asume que no esta vacia).
+- `"pop"` quita el tope de la pila. Si la pila está vacía, déjala igual.
 
 ## Ejemplo
 
@@ -21,10 +21,10 @@ print(simular_pila(ops))  # [1, 2, 4]
 
 ## Pistas
 
-- Parsea cada operacion: `parts = op.split()`; si parts[0] == "push", agregar int(parts[1]).
+- Separa cada operación: `parts = op.split()`; si parts[0] == "push", agregar int(parts[1]).
 - Si es "pop", quita con `.pop()` o `[:-1]`.
 - Trata los valores como enteros.
 
-## ¿Como probar?
+## ¿Cómo probar?
 
-Hace clic en **Check** y verifica que los 6 tests pasen.
+Haz clic en **Check** y comprueba que pasan las pruebas.

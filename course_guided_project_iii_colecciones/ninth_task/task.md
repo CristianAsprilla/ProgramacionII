@@ -10,18 +10,23 @@ Retorna una lista con el total de ventas de cada mes (suma de cada columna).
 
 ### `mejor_dia(matriz_ventas)`
 
-Retorna el indice (0-based) del dia con mayores ventas, o -1 si esta vacia.
+Retorna el índice (0-based) del día con mayores ventas, o -1 si está vacía.
 
 ### `promedio_diario(matriz_ventas)`
 
-Retorna el promedio de ventas por dia (total / cantidad de dias), o 0 si esta vacia.
+Devuelve el promedio de los promedios diarios. Primero divide el total de
+cada fila entre la cantidad de columnas. Luego promedia esos resultados.
+Si la matriz está vacía, devuelve `0.0`.
+
+Con `[[10, 20], [30, 40]]`, los dos promedios son 15 y 35. El resultado
+es 25.0.
 
 ## Pistas
 
 - Para `ventas_por_mes`: itera columnas, suma cada columna.
 - Para `mejor_dia`: usa `max(range(len(matriz)), key=lambda i: sum(matriz[i]))`.
-- Para `promedio_diario`: total de la matriz / numero de filas.
+- Para `promedio_diario`, usa `sum(fila) / len(fila)` para cada día.
 
-## ¿Como probar?
+## ¿Cómo probar?
 
-Hace clic en **Check** y verifica que los 7 tests pasen.
+Haz clic en **Check** y comprueba que pasan las pruebas.

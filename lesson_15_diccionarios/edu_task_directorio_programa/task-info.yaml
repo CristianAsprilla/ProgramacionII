@@ -1,12 +1,13 @@
 type: edu
-custom_name: "Ejercicio: directorio del programa academico"
+custom_name: "Ejercicio: directorio del programa académico"
 files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 263
-        length: 72
-        placeholder_text: "# TODO: devuelve un diccionario con los datos del programa academico"
+      - offset: 267
+        length: 68
+        placeholder_text: "# TODO: devuelve un diccionario con los datos del programa\
+      \ academico"
   - name: tests/test.py
     visible: true
   - name: tests/__init__.py

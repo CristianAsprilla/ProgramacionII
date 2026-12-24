@@ -2,7 +2,11 @@
 
 
 # Importamos las funciones del paso 1
-from first_task.main import agregar_nota, listar_notas
+# Admite también ejecutar el paso como módulo desde la carpeta del proyecto guiado.
+if __package__ == "second_task":
+    from first_task.main import agregar_nota, listar_notas
+else:
+    from course_guided_project_ii_control.first_task.main import agregar_nota, listar_notas
 
 
 def calcular_promedio(notas):

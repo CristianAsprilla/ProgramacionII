@@ -12,9 +12,9 @@ options:
 message_correct: "Correcto. En Python, el operador + entre dos strings los concatena\
   \ directamente sin agregar espacio. 'Hola' + 'Mundo' produce 'HolaMundo'."
 message_incorrect: "Pista: en Python el operador + entre dos strings concatena sin\
-  \ agregar espacio entre ellos. Probalo mentalmente: 'Hola' + 'Mundo' = ?"
+  \ agregar espacio entre ellos. Pruébalo mentalmente: 'Hola' + 'Mundo' = ?"
 files:
   - name: main.py
     visible: true
-custom_name: "Quiz de escritorio: concatenacion de strings"
+custom_name: "Quiz de escritorio: concatenación de strings"
 local_check: true

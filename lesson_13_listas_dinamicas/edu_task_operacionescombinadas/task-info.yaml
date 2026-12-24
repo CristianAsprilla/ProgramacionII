@@ -4,12 +4,13 @@ files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 31
-        length: 47
+      - offset: 35
+        length: 43
         placeholder_text: "# TODO Retorna los elementos mayores que n."
-      - offset: 115
-        length: 72
-        placeholder_text: "# TODO Retorna una nueva lista con cada elemento repetido dos veces."
+      - offset: 119
+        length: 68
+        placeholder_text: "# TODO Retorna una nueva lista con cada elemento repetido dos\
+      \ veces."
   - name: tests/test.py
     visible: true
   - name: tests/__init__.py

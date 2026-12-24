@@ -1,12 +1,6 @@
 def analizar_notas(notas):
-    # INICIO DE LA IMPLEMENTACIÓN
-    suma = sum(notas)
-    promedio = suma / len(notas)
-    nota_maxima = max(notas)
-    resultado = (promedio, nota_maxima)
-    # FIN DE LA IMPLEMENTACIÓN
-    # TODO: implementa el calculo del promedio retornando el resultado
-    return resultado
+    # TODO: devuelve una tupla con el promedio y la nota máxima
+    return 0.0, 0.0
 
 
 if __name__ == "__main__":

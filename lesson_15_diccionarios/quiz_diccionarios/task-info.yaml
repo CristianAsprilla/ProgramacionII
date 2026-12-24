@@ -1,20 +1,20 @@
 type: choice
 is_multiple_choice: false
 options:
-  - text: 11
+  - text: '11'
     is_correct: false
-  - text: Programacion II
+  - text: "Programación II\nPendiente\n['curso', 'grado', 'activo']"
     is_correct: true
-  - text: '''curso'''
+  - text: "'curso'"
     is_correct: false
   - text: Error
     is_correct: false
-message_correct: "datos['curso'] accede al valor asociado a la clave 'curso', que\
-  \ es 'Programacion II'."
-message_incorrect: "datos['curso'] retorna el VALOR de la clave 'curso', no la clave\
-  \ misma."
+message_correct: "Correcto. Se imprime el valor de curso, el valor alternativo de\
+  \ get y la lista de claves en orden de inserción."
+message_incorrect: Resuelve cada print por separado. La clave docente no está en el
+  diccionario.
 files:
   - name: main.py
     visible: true
-custom_name: Acceso e iteracion de diccionarios
+custom_name: Acceso e iteración de diccionarios
 local_check: true

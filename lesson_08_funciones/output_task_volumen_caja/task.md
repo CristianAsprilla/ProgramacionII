@@ -2,7 +2,7 @@
 
 ## Objetivo
 
-Lee 3 numeros (largo, ancho y alto) por stdin, uno por linea, e imprime el volumen de la caja (largo * ancho * alto).
+Lee 3 números (largo, ancho y alto) por entrada estándar, uno por línea, e imprime el volumen de la caja (largo * ancho * alto).
 
 ## Ejemplo
 
@@ -22,10 +22,9 @@ La salida debe ser:
 
 ## Pistas
 
-- Lee con `input()` 3 veces.
-- Convierte a float: `float(linea)`.
-- Imprime con `print(f"{volumen}")` o similar.
+- El bloque principal ya lee las tres dimensiones, las convierte a `float` e imprime el resultado.
+- Completa `volumen_caja` y devuelve el producto con `return`.
 
-## ¿Como probar?
+## ¿Cómo probar?
 
-Hace clic en **Check**.
+Haz clic en **Check**.

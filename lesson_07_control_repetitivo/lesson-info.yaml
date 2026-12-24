@@ -1,6 +1,7 @@
-custom_name: "Leccion 7: Estructuras de control repetitivas"
+custom_name: "Lección 7: Estructuras de control repetitivas"
 content:
   - theory_task
+  - edu_task_ciclo_poscondicion
   - edu_task
   - edu_task_factorial
   - edu_task_suma_hasta_n

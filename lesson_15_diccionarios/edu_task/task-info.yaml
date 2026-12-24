@@ -4,9 +4,23 @@ files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 216
-        length: 77
-        placeholder_text: "# TODO: implementa las funciones de la agenda (agregar, eliminar, listar)"
+      - offset: 52
+        length: 45
+        placeholder_text: "# TODO: guarda el teléfono asociado al nombre"
+      - offset: 150
+        length: 73
+        placeholder_text: "# TODO: implementa las funciones de la agenda (agregar, eliminar,\
+      \ listar)"
+      - offset: 228
+        length: 39
+        placeholder_text: "# TODO: consulta el nombre en la agenda"
+      - offset: 329
+        length: 65
+        placeholder_text: "# TODO: elimina el contacto si existe e informa si hubo un\
+      \ cambio"
+      - offset: 448
+        length: 56
+        placeholder_text: "# TODO: devuelve una lista de pares ordenados por nombre"
   - name: tests/test.py
     visible: true
   - name: tests/__init__.py

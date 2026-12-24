@@ -4,8 +4,8 @@ files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 422
-        length: 66
+      - offset: 426
+        length: 62
         placeholder_text: "# TODO: suma los elementos matriz[i][n-1-i] para i en range(n)"
   - name: tests/test.py
     visible: true

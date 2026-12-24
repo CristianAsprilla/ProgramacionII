@@ -1,8 +1,5 @@
 import unittest
-from main import (
-    agregar_producto, actualizar_stock,
-    apilar_operacion, deshacer,
-)
+from main import apilar_operacion, deshacer
 
 
 class TestApilarOperacion(unittest.TestCase):
@@ -46,10 +43,13 @@ class TestDeshacer(unittest.TestCase):
         self.assertIsNone(resultado, msg="Pila vacía debe devolver None")
 
     def test_deshacer_multiple(self):
-        catalogo = {}
-        agregar_producto(catalogo, "A", 1.0, 5)
-        apilar_operacion(None if False else [], {"tipo": "agregar", "nombre": "A"})
-        # Reutilizamos una pila fresca para que la lógica no dependa del append previo
-        pila = [{"tipo": "agregar", "nombre": "A"}]
+        catalogo = {"A": {"precio": 1.0, "stock": 7}}
+        pila = [
+            {"tipo": "agregar", "nombre": "A"},
+            {"tipo": "actualizar", "nombre": "A", "delta": 2},
+        ]
+        deshacer(catalogo, pila)
+        self.assertEqual(catalogo["A"]["stock"], 5)
         deshacer(catalogo, pila)
         self.assertNotIn("A", catalogo)
+        self.assertEqual(pila, [])

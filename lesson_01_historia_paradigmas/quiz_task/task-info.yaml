@@ -10,9 +10,9 @@ options:
   - text: Es un ejemplo de programación funcional (uso de map y lambda).
     is_correct: true
 message_correct: "¡Correcto! El fragmento A usa map y lambda, herramientas clásicas\
-  \ del paradigma funcional. Recordá que Python es multi-paradigma y permite combinar\
+  \ del paradigma funcional. Recuerda que Python es multi-paradigma y permite combinar\
   \ estilos."
-message_incorrect: "Repasá la sección de paradigmas. La pista: mirá el uso de map\
+message_incorrect: "Repasa la sección de paradigmas. La pista: mira el uso de map\
   \ y lambda. ¿A qué paradigma pertenecen?"
 files:
   - name: main.py

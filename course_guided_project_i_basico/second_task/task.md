@@ -40,11 +40,11 @@ Materias inscritas: 6
 
 - El parámetro `trimestre` viene como número (1, 2, 3). Para mostrar "I", "II" o "III"
   puedes usar una lista `["I", "II", "III"][trimestre - 1]` o un `if/elif/else`.
-- Usá `\n` para los saltos de línea dentro del string.
-- No te preocupes por alinear las columnas con espacios exactos: los tests
+- Usa `\n` para los saltos de línea dentro de la cadena.
+- No te preocupes por alinear las columnas con espacios exactos: las pruebas
   verifican que los **datos** estén, no el formato pixel-perfect.
 
 ## ¿Cómo probar?
 
-Hacé clic en **Check** y verifica que pasan los 5 tests. Si todos pasan, ¡tu
+Haz clic en **Check** y comprueba que pasan las pruebas. Si todos pasan, ¡tu
 tarjeta de presentación está lista!

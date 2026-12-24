@@ -1,17 +1,15 @@
 type: marketplace
-title: Programación II
+title: Computer Programming II
 language: Spanish
-summary: "Curso de Programación II del Bachillerato Técnico de Panamá, alineado con\
-  \ la planificación didáctica anual del MEDUCA (Ministerio de Educación de Panamá\
-  ), grado 11°. Apto para cualquier colegio del país. Cubre tres trimestres: (I) Introducció\
-  n al lenguaje y estructuras básicas (variables, tipos de datos, operadores, expresiones\
-  \ y sentencias de entrada/salida); (II) Estructuras de control (alternativas y repetitivas)\
-  \ y subprogramas (funciones, subrutinas y uso crítico de asistentes de IA generativa);\
-  \ (III) Arreglos unidimensionales y bidimensionales, además de estructuras de datos\
-  \ abstractas (listas dinámicas, pilas y diccionarios). El lenguaje de referencia\
-  \ es Python, elegido por su legibilidad y por su carácter multi-paradigma. Las competencias\
-  \ trabajadas son: pensamiento lógico-matemático, tratamiento de la información y\
-  \ competencia digital y aprender a aprender."
+summary: "Learn Python in Spanish through hands-on exercises and three guided projects\
+  \ for 11th-grade students in Panama. Programación II sigue el programa de Programació\
+  n de Computadoras del MEDUCA para el Bachillerato en Tecnología Informática. En\
+  \ 15 lecciones aprenderás variables, entrada y salida, decisiones, ciclos, funciones,\
+  \ arreglos, listas, pilas y diccionarios. Aplicarás lo aprendido al crear una tarjeta\
+  \ de presentación, una calculadora de notas y un inventario escolar. Las actividades\
+  \ se pueden completar sin asistentes de IA."
+vendor:
+  name: Cristian Asprilla
 programming_language: Python
 environment: unittest
 content:
@@ -36,13 +34,16 @@ content:
 additional_files:
   - name: LICENSE
     visible: true
-  - name: requirements.txt
-    visible: true
-    is_binary: true
-  - name: README.md
+  - name: INICIO.md
     visible: true
   - name: COLABORADORES.md
     visible: true
-  - name: MARKETPLACE.md
+  - name: pyproject.toml
     visible: true
-yaml_version: 5
+  - name: uv.lock
+    visible: true
+  - name: .python-version
+    visible: true
+  - name: herramientas/comprobar_instalacion.py
+    visible: true
+yaml_version: 6

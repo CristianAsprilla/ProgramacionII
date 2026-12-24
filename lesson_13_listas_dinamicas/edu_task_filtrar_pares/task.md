@@ -1,8 +1,8 @@
-# Ejercicio: filtrar numeros pares
+# Ejercicio: filtrar números pares
 
 ## Objetivo
 
-Implementa `filtrar_pares(lista)` que retorne una **nueva** lista solo con los numeros pares.
+Implementa `filtrar_pares(lista)` que retorne una **nueva** lista solo con los números pares.
 
 ## Ejemplos
 
@@ -16,10 +16,10 @@ Implementa `filtrar_pares(lista)` que retorne una **nueva** lista solo con los n
 
 ## Pistas
 
-- Un numero es par si `n % 2 == 0`.
-- Podes usar lista por comprension: `[x for x in lista if x % 2 == 0]`.
+- Un número es par si `n % 2 == 0`.
+- Puedes usar lista por comprensión: `[x for x in lista if x % 2 == 0]`.
 - O con un bucle `for` y `append`.
 
-## ¿Como probar?
+## ¿Cómo probar?
 
-Hace clic en **Check** y verifica que los 6 tests pasen.
+Haz clic en **Check** y comprueba que pasan las pruebas.

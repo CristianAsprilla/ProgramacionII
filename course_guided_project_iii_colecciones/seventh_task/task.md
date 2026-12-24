@@ -1,16 +1,16 @@
-# Paso 7: estadisticas del catalogo
+# Paso 7: estadísticas del catálogo
 
-En este paso vas a implementar funciones de **estadisticas** sobre el catalogo.
+En este paso vas a implementar funciones de **estadísticas** sobre el catálogo.
 
 ## Objetivo
 
 ### `valor_total_catalogo(catalogo)`
 
-Suma de todos los precios. `0` si esta vacio.
+Suma de todos los precios. `0` si está vacío.
 
 ### `precio_promedio(catalogo)`
 
-Promedio de precios. `0` si esta vacio.
+Promedio de precios. `0` si está vacío.
 
 ### `cantidad_productos(catalogo)`
 
@@ -22,15 +22,15 @@ Retorna un dict con:
 - `cantidad`: int
 - `valor_total`: float
 - `precio_promedio`: float
-- `mas_caro`: nombre (str) del mas caro
-- `mas_barato`: nombre (str) del mas barato
+- `mas_caro`: nombre (str) del más caro
+- `mas_barato`: nombre (str) del más barato
 
 ## Pistas
 
 - `sum(catalogo.values())` para valor total.
-- Para el promedio: cuida el caso vacio.
+- Para el promedio: cuida el caso vacío.
 - Para los extremos: `max(catalogo, key=catalogo.get)` y `min(catalogo, key=catalogo.get)`.
 
-## ¿Como probar?
+## ¿Cómo probar?
 
-Hace clic en **Check** y verifica que los 8 tests pasen.
+Haz clic en **Check** y comprueba que pasan las pruebas.

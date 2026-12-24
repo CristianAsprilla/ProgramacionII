@@ -1,4 +1,4 @@
-custom_name: "Proyecto Guiado II: Calculadora de notas con menu"
+custom_name: "Proyecto Guiado II: Calculadora de notas con menú"
 content:
   - theory_task
   - first_task
@@ -8,3 +8,4 @@ content:
   - fifth_task
   - sixth_task
   - seventh_task
+  - reto_individual

@@ -4,9 +4,21 @@ files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 227
-        length: 59
-        placeholder_text: "# TODO: implementa los metodos de la clase Pila"
+      - offset: 105
+        length: 36
+        placeholder_text: "# TODO: agrega un elemento a la cima"
+      - offset: 189
+        length: 50
+        placeholder_text: "# TODO: retira y devuelve la cima si hay elementos"
+      - offset: 289
+        length: 41
+        placeholder_text: "# TODO: devuelve la cima si hay elementos"
+      - offset: 386
+        length: 39
+        placeholder_text: "# TODO: comprueba si la pila está vacía"
+      - offset: 491
+        length: 53
+        placeholder_text: "# TODO: usa Pila para verificar los pares de símbolos"
   - name: tests/test.py
     visible: true
   - name: tests/__init__.py

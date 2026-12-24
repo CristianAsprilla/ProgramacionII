@@ -2,7 +2,7 @@
 
 ## Pregunta
 
-¿Que imprime este codigo?
+¿Qué imprime este código?
 
 ```python
 pila = [1, 2, 3]
@@ -13,4 +13,4 @@ print(valor)
 
 ## Pista
 
-`pop()` quita el ultimo elemento de la pila. Si `pila = [1, 2, 3]`, `pop()` devuelve `3` y deja `[1, 2]`.
+`pop()` quita el último elemento de la pila. Si `pila = [1, 2, 3]`, `pop()` devuelve `3` y deja `[1, 2]`.

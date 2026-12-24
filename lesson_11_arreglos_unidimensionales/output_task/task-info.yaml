@@ -5,8 +5,8 @@ files:
     visible: true
     placeholders:
       - offset: 0
-        length: 57
-        placeholder_text: "# TODO: lee los numeros y calcula el promedio de la lista"
+        length: 52
+        placeholder_text: "# TODO: lee N e imprime los primeros N números pares"
   - name: tests/input.txt
     visible: true
   - name: tests/output.txt

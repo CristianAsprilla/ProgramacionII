@@ -1,9 +1,9 @@
-# Quiz: etica al usar IA generativa
+# Quiz: ética al usar IA generativa
 
 ## Pregunta
 
-¿Cual de las siguientes opciones **NO** es una practica etica al usar IA generativa en tus tareas de programacion?
+¿Cuál de las siguientes opciones **NO** es una práctica ética al usar IA generativa en tus tareas de programación?
 
 ## Pista
 
-La IA es una herramienta que asiste. El estudiante debe **entender, probar y adaptar** el codigo. Presentar trabajo que no se comprende es problematico.
+Piensa en cómo demostrar que entiendes el código y cómo reconocer la ayuda recibida.

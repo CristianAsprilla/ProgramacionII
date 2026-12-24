@@ -9,9 +9,9 @@ options:
     is_correct: false
   - text: "Lenguaje BASIC: John Kemeny y Thomas Kurtz"
     is_correct: false
-message_correct: "¡Correcto! Dennis Ritchie creo el lenguaje C en 1972 en los laboratorios\
-  \ Bell. Su influencia es enorme: el sistema operativo Unix y muchisimas bases de\
-  \ software moderno estan escritos en C."
+message_correct: "¡Correcto! Dennis Ritchie creó el lenguaje C en 1972 en los laboratorios\
+  \ Bell. Su influencia es enorme: el sistema operativo Unix y muchísimas piezas de\
+  \ software moderno están escritos en C."
 message_incorrect: "Pista: este lenguaje fue creado en 1972 en los laboratorios Bell\
   \ y dio origen a muchos lenguajes modernos como C++, Java y C#."
 files:

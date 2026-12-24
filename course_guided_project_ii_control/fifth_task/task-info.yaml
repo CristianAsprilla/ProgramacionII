@@ -4,11 +4,12 @@ files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 317
-        length: 85
-        placeholder_text: "# TODO: recorre la lista y retorna el indice de la primera ocurrencia, o -1 si no"
-      - offset: 748
-        length: 65
+      - offset: 321
+        length: 81
+        placeholder_text: "# TODO: recorre la lista y retorna el indice de la primera\
+      \ ocurrencia, o -1 si no"
+      - offset: 752
+        length: 61
         placeholder_text: "# TODO: cuenta cuantas notas cumplen minimo <= nota <= maximo"
   - name: tests/test_task.py
     visible: true

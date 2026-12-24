@@ -1,10 +1,10 @@
 # Estado del clima en Panamá con match/case
 
-En Panamá tenemos cuatro estaciones del año bien marcadas: **lluviosa** (mayo–noviembre), **seca** (diciembre–abril), y dos transiciones cortas llamadas **transición_1** y **transición_2** en algunos reportes climáticos.
+En este ejercicio vas a traducir códigos para dos estaciones y dos estados del tiempo.
 
-Implementa un programa en `main.py` que lea un código numérico (1, 2, 3 o 4) desde la entrada estándar y muestre el nombre de la estación usando `match`/`case`.
+Implementa un programa en `main.py` que lea un código numérico desde la entrada estándar y muestre la etiqueta correspondiente usando `match`/`case`.
 
-| Código | Estación     |
+| Código | Etiqueta     |
 |--------|--------------|
 | 1      | `Seca`       |
 | 2      | `Lluviosa`   |

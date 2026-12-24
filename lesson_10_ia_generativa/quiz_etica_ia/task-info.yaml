@@ -1,21 +1,21 @@
 type: choice
 is_multiple_choice: false
 options:
-  - text: Copiar y entregar codigo de IA como propio sin entenderlo.
+  - text: Copiar y entregar código de IA como propio sin entenderlo.
     is_correct: true
-  - text: "Revisar, probar y entender el codigo antes de usarlo."
+  - text: "Revisar, probar y entender el código antes de usarlo."
     is_correct: false
   - text: Citar la IA como herramienta cuando sea apropiado.
     is_correct: false
-  - text: Adaptar el codigo al contexto del problema real.
+  - text: Adaptar el código al contexto del problema real.
     is_correct: false
-message_correct: "Correcto. Copiar y entregar codigo sin entenderlo es una practica\
-  \ NO etica con IA. La IA es una herramienta que asiste, no reemplaza tu criterio."
+message_correct: "Correcto. Copiar y entregar código sin entenderlo es una práctica\
+  \ NO ética con IA. La IA es una herramienta que asiste, no reemplaza tu criterio."
 message_incorrect: "Pista: la IA es una herramienta que asiste. El estudiante debe\
-  \ entender, probar y adaptar el codigo. NO es etico presentar trabajo que no se\
+  \ entender, probar y adaptar el código. NO es ético presentar trabajo que no se\
   \ comprende."
 files:
   - name: main.py
     visible: true
-custom_name: "Quiz: etica al usar IA generativa"
+custom_name: "Quiz: ética al usar IA generativa"
 local_check: true

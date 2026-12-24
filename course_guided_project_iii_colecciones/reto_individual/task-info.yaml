@@ -1,0 +1,17 @@
+type: edu
+custom_name: "Reto individual: préstamo de materiales"
+files:
+  - name: main.py
+    visible: true
+    placeholders:
+      - offset: 121
+        length: 50
+        placeholder_text: "# TODO: valida la solicitud y registra el préstamo"
+      - offset: 305
+        length: 60
+        placeholder_text: "# TODO: recupera la última operación y devuelve sus unidades"
+  - name: tests/__init__.py
+    visible: true
+    propagatable: false
+  - name: tests/test.py
+    visible: true

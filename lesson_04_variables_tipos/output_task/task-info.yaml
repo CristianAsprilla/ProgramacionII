@@ -4,9 +4,9 @@ files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 0
-        length: 69
-        placeholder_text: "# TODO: lee el nombre desde stdin y muestra un saludo usando f-string"
+      - offset: 27
+        length: 59
+        placeholder_text: "    # TODO: lee el número entero desde stdin\n    numero = 0"
   - name: tests/output.txt
     visible: true
   - name: tests/input.txt

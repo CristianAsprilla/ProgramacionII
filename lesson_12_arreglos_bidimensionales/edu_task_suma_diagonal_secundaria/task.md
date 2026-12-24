@@ -20,10 +20,10 @@ La diagonal secundaria es `3, 5, 7` y suma `15`.
 
 ## Pistas
 
-- Para una matriz n x n, el elemento de la diagonal secundaria en la posicion `i` es `matriz[i][n-1-i]`.
+- Para una matriz n x n, el elemento de la diagonal secundaria en la posición `i` es `matriz[i][n-1-i]`.
 - Itera con `for i in range(n)`.
-- Podes obtener `n` con `len(matriz)`.
+- Puedes obtener `n` con `len(matriz)`.
 
-## ¿Como probar?
+## ¿Cómo probar?
 
-Hace clic en **Check** y verifica que los 4 tests pasen.
+Haz clic en **Check** y comprueba que pasan las pruebas.

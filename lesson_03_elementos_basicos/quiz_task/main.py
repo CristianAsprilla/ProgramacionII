@@ -1,3 +1,3 @@
 if __name__ == '__main__':
-    # Escribí tu respuesta aquí
+    # Escribe tu respuesta aquí
     pass

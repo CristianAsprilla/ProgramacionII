@@ -1,0 +1,14 @@
+type: output
+custom_name: "Reto individual: presupuesto de la feria"
+files:
+  - name: main.py
+    visible: true
+    placeholders:
+      - offset: 0
+        length: 72
+        placeholder_text: "# TODO: lee los tres datos, calcula el subtotal e imprime las\
+      \ dos líneas"
+  - name: tests/input.txt
+    visible: true
+  - name: tests/output.txt
+    visible: true

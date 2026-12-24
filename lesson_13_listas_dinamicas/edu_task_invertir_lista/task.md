@@ -1,6 +1,6 @@
 # Ejercicio: invertir una lista sin reverse()
 
-En esta actividad vas a invertir una lista **sin usar** los metodos built-in `reverse()` ni `reversed()`. El objetivo es que implementes la logica manualmente.
+En esta actividad vas a invertir una lista **sin usar** los métodos incorporadas `reverse()` ni `reversed()`. El objetivo es que implementes la lógica manualmente.
 
 ## Objetivo
 
@@ -18,10 +18,10 @@ Implementa `invertir_lista(lista)` que retorne una **nueva** lista invertida, si
 
 ## Pistas
 
-- Podes usar slicing: `lista[::-1]` (la forma mas pythonica).
+- Puedes usar slicing: `lista[::-1]` (la forma más directa).
 - O con bucle: crear una lista nueva, recorrer la original en reverso, agregar cada elemento.
 - O recursivo.
 
-## ¿Como probar?
+## ¿Cómo probar?
 
-Hace clic en **Check** y verifica que los 6 tests pasen (incluyendo uno que verifica que NO uses `reverse()`).
+Haz clic en **Check** y verifica que pasen las seis pruebas (incluyendo uno que verifica que NO uses `reverse()`).

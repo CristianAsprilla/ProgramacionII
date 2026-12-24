@@ -4,9 +4,18 @@ files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 264
-        length: 79
-        placeholder_text: "# TODO: implementa las funciones de la lista (agregar, buscar, ordenar)"
+      - offset: 43
+        length: 35
+        placeholder_text: "# TODO: agrega el producto al final"
+      - offset: 134
+        length: 50
+        placeholder_text: "# TODO: elimina la primera coincidencia, si existe"
+      - offset: 246
+        length: 49
+        placeholder_text: "# TODO: comprueba si el producto está en la lista"
+      - offset: 348
+        length: 38
+        placeholder_text: "# TODO: devuelve una copia de la lista"
   - name: tests/test.py
     visible: true
   - name: tests/__init__.py

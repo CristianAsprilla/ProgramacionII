@@ -4,15 +4,15 @@ files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 636
-        length: 63
-        placeholder_text: "# TODO: si el nombre ya está en el catálogo, devolvé False."
-      - offset: 962
+      - offset: 640
         length: 60
-        placeholder_text: "# TODO: usa catalogo.get(nombre) y devolvé el resultado."
-      - offset: 1432
-        length: 63
-        placeholder_text: "# TODO: si el producto no existe, devolvé False. Si existe,"
+        placeholder_text: "# TODO: si el nombre ya está en el catálogo, devuelve False."
+      - offset: 968
+        length: 57
+        placeholder_text: "# TODO: usa catalogo.get(nombre) y devuelve el resultado."
+      - offset: 1439
+        length: 60
+        placeholder_text: "# TODO: si el producto no existe, devuelve False. Si existe,"
   - name: tests/test_task.py
     visible: true
     propagatable: false

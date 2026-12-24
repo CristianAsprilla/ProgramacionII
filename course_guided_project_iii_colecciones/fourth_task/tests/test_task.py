@@ -1,4 +1,7 @@
 import unittest
+from contextlib import redirect_stdout
+from io import StringIO
+
 from main import (
     registrar_venta, generar_reporte, ejecutar_opcion,
 )
@@ -8,21 +11,21 @@ class TestRegistrarVenta(unittest.TestCase):
 
     def test_registrar_venta_trim1(self):
         ventas = [[0, 0, 0], [0, 0, 0], [0, 0, 0], [0, 0, 0]]
-        registrar_venta(ventas, 0, 1, 5)
+        registrar_venta(ventas, 0, 0, 5)
         self.assertEqual(ventas[0][0], 5)
         # El total (fila 3) también debe haberse incrementado
         self.assertEqual(ventas[3][0], 5)
 
     def test_registrar_venta_trim2(self):
         ventas = [[0, 0, 0], [0, 0, 0], [0, 0, 0], [0, 0, 0]]
-        registrar_venta(ventas, 1, 2, 10)
+        registrar_venta(ventas, 1, 1, 10)
         self.assertEqual(ventas[1][1], 10)
         self.assertEqual(ventas[3][1], 10)
 
     def test_registrar_venta_acumula(self):
         ventas = [[0, 0, 0], [0, 0, 0], [0, 0, 0], [0, 0, 0]]
-        registrar_venta(ventas, 0, 1, 3)
-        registrar_venta(ventas, 0, 1, 7)
+        registrar_venta(ventas, 0, 0, 3)
+        registrar_venta(ventas, 0, 0, 7)
         self.assertEqual(ventas[0][0], 10)
         self.assertEqual(ventas[3][0], 10)
 
@@ -40,8 +43,20 @@ class TestGenerarReporte(unittest.TestCase):
 
 class TestEjecutarOpcion(unittest.TestCase):
 
+    def test_opcion_deshacer_revierte_ultima_operacion(self):
+        catalogo = {"Cuaderno": {"precio": 2.5, "stock": 20}}
+        pila = [{"tipo": "agregar", "nombre": "Cuaderno"}]
+        ventas = [[0, 0, 0] for _ in range(4)]
+        with redirect_stdout(StringIO()):
+            continuar = ejecutar_opcion("4", catalogo, ventas, [], pila)
+        self.assertIs(continuar, True)
+        self.assertEqual(catalogo, {})
+        self.assertEqual(pila, [])
+
     def test_opcion_salir_devuelve_false(self):
-        self.assertFalse(ejecutar_opcion("6"))
+        ventas = [[0, 0, 0] for _ in range(4)]
+        self.assertIs(ejecutar_opcion("6", {}, ventas, [], []), False)
 
     def test_opcion_invalida_no_termina(self):
-        self.assertNotEqual(ejecutar_opcion("99"), False)
+        ventas = [[0, 0, 0] for _ in range(4)]
+        self.assertIs(ejecutar_opcion("99", {}, ventas, [], []), True)

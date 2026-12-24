@@ -2,18 +2,17 @@ type: choice
 is_multiple_choice: false
 options:
   - text: 1 2 3 4 5
-    is_correct: true
+    is_correct: false
   - text: 0 1 2 3 4 5
     is_correct: false
   - text: 1 2 3 4
-    is_correct: false
+    is_correct: true
   - text: Bucle infinito
     is_correct: false
-message_correct: "Correcto. La condicion es x < 5, asi que se imprime mientras x sea\
-  \ menor que 5. Empieza en 1 y termina al imprimir 5 (cuando x pasa a 6 y sale del\
-  \ bucle)."
-message_incorrect: "Pista: x empieza en 1. El bucle imprime x y luego incrementa.\
-  \ Continua mientras x < 5."
+message_correct: "Correcto. Al llegar a 5, x < 5 es falso y el ciclo termina despué\
+  s de imprimir 4."
+message_incorrect: Evalúa x < 5 antes de cada vuelta. ¿Qué ocurre cuando x llega a
+  5?
 files:
   - name: main.py
     visible: true

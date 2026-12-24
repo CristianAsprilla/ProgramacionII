@@ -1,8 +1,8 @@
-# Quiz de escritorio: slicing en matriz anidada
+# Quiz de escritorio: rebanado de filas
 
 ## Pregunta
 
-¿Que imprime este codigo?
+¿Qué imprime este código?
 
 ```python
 matriz = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]

@@ -3,3 +3,9 @@ custom_name: Funciones reutilizables
 files:
   - name: main.py
     visible: true
+  - name: retorno_funcion.png
+    visible: false
+    is_binary: true
+  - name: retorno_funcion_dark.png
+    visible: false
+    is_binary: true

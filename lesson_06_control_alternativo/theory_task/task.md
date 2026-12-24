@@ -12,9 +12,28 @@ else:
     print("Día fresco")
 ```
 
+Una alternativa **simple** ejecuta una acción cuando se cumple la condición
+(`if`). Una alternativa **doble** elige entre dos caminos (`if/else`).
+Una alternativa **múltiple** puede usar `elif` para decidir entre varios rangos,
+como en el ejemplo, o `match/case` para elegir entre opciones concretas.
+
 ## Comparar valores
 
 Usamos `==` (igual), `!=` (distinto), `<`, `>`, `<=` y `>=`. No confundas `==` con `=`, que asigna un valor. Las condiciones se combinan con `and`, `or` y `not`.
+
+### ¿Qué sucede justo en el mínimo?
+
+![La decisión nota mayor o igual que 3.0 tiene dos ramas. La nota 3.0 alcanza el mínimo y la nota 2.9 queda por debajo.](decision_umbral.png)
+
+Sigue en el diagrama la ruta de `2.9` y la de `3.0`. Predice qué mensaje mostraría el programa para `3.1`. Después cambia la condición a `nota > 3.0` y comprueba qué ocurre justo en el límite.
+
+```python
+nota = 3.0
+if nota >= 3.0:
+    print("Alcanza el mínimo")
+else:
+    print("Queda por debajo")
+```
 
 ## Anidación
 

@@ -2,7 +2,7 @@
 
 ## Pregunta
 
-¿Que imprime este codigo?
+¿Qué imprime este código?
 
 ```python
 d = {"nombre": "Ana", "edad": 17}

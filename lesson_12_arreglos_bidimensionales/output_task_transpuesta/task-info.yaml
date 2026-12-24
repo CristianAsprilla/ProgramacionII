@@ -6,7 +6,7 @@ files:
     placeholders:
       - offset: 0
         length: 54
-        placeholder_text: "# TODO Lee tres filas y muestra la matriz transpuesta."
+        placeholder_text: "# TODO: lee tres filas y muestra la matriz transpuesta"
   - name: tests/input.txt
     visible: true
   - name: tests/output.txt

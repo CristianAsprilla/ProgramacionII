@@ -42,9 +42,9 @@ Esta función debe devolver un `str` listo para imprimir:
 - Para validar el rango usa un `if` con `0 <= nota <= 100`.
 - Para listar las notas numeradas puedes usar `enumerate` o un contador manual
   con un `for`.
-- Los tests verifican los **contenidos**, no el formato exacto de la lista
+- las pruebas verifican los **contenidos**, no el formato exacto de la lista
   numerada, así que no te preocupes por los detalles.
 
 ## ¿Cómo probar?
 
-Hacé clic en **Check** y verifica que pasan los 7 tests.
+Haz clic en **Check** y comprueba que pasan las pruebas.

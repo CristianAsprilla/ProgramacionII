@@ -3,3 +3,9 @@ custom_name: Repeticiones con for y while
 files:
   - name: main.py
     visible: true
+  - name: flujo_ciclo_poscondicion.png
+    visible: false
+    is_binary: true
+  - name: flujo_ciclo_poscondicion_dark.png
+    visible: false
+    is_binary: true

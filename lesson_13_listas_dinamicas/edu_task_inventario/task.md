@@ -1,6 +1,6 @@
-# Práctica: inventario de la tiendita escolar del Bachillerato Tecnico
+# Práctica: inventario de la tiendita escolar del Bachillerato Técnico
 
-Imagina que en el colegio de Panama hay una tiendita administrada por estudiantes
+Imagina que en el colegio de Panamá hay una tiendita administrada por estudiantes
 de 11° grado. Cada producto tiene un **nombre**, un **precio** en balboas (B/.) y un
 **stock** disponible.
 

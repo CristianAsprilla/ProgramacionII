@@ -41,11 +41,11 @@ None
 ## Pistas
 
 - Para el promedio: `sum(notas) / len(notas)`. Cuidado con la **división por
-  cero** cuando la lista está vacía (devolvé `None`).
-- Para máximo y mínimo puedes usar las funciones built-in `max()` y `min()`,
+  cero** cuando la lista está vacía (devuelve `None`).
+- Para máximo y mínimo puedes usar las funciones incorporadas `max()` y `min()`,
   o hacerlo con un `for` si quieres practicar.
-- Manejá el caso de lista vacía devolviendo `None`.
+- Maneja el caso de lista vacía devolviendo `None`.
 
 ## ¿Cómo probar?
 
-Hacé clic en **Check** y verifica que pasan los 10 tests.
+Haz clic en **Check** y comprueba que pasan las pruebas.

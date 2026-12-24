@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 393" width="900" height="393" role="img">
+  <title>Mostrar un mensaje o devolver un valor</title>
+  <rect width="900" height="393" rx="20" fill="#F4F7FC"/>
+  <g font-family="DejaVu Sans,sans-serif" fill="#172742">
+    <text x="38" y="57" font-size="34" font-weight="700">¿Qué recibe el código que llama?</text>
+    <g fill="#DFEAFB" stroke="#4C6A9A">
+      <rect x="35" y="115" width="395" height="231" rx="14"/>
+      <rect x="469" y="115" width="395" height="231" rx="14"/>
+    </g>
+    <g font-size="27" font-weight="700">
+      <text x="56" y="163">Mostrar un mensaje</text>
+      <text x="490" y="163">Devolver un valor</text>
+    </g>
+    <g font-family="DejaVu Sans Mono,monospace" font-weight="700" fill="#1F55A5" font-size="22">
+      <text x="56" y="209">mostrar_encabezado()</text>
+      <text x="490" y="209">calcular_total(3, 1.25)</text>
+    </g>
+    <g font-size="23" fill="#405473">
+      <text x="56" y="262">La consola muestra el texto.</text>
+      <text x="56" y="302">La llamada devuelve None.</text>
+      <text x="490" y="262">La llamada devuelve 3.75.</text>
+      <text x="490" y="302">Puedes guardar 3.75 en total.</text>
+    </g>
+  </g>
+</svg>

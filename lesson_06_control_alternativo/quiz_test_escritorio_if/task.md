@@ -1,8 +1,8 @@
-# Quiz de escritorio: if basico
+# Prueba de escritorio: if básico
 
 ## Pregunta
 
-¿Que imprime este codigo?
+¿Qué imprime este código?
 
 ```python
 x = 10
@@ -14,4 +14,4 @@ else:
 
 ## Pista
 
-`10 > 5` es `True`, asi que se ejecuta el bloque dentro del `if`.
+`10 > 5` es `True`, así que se ejecuta el bloque dentro del `if`.

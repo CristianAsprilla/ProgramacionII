@@ -1,10 +1,10 @@
-# Ejercicio: directorio del programa academico
+# Ejercicio: directorio del programa académico
 
-En esta actividad vas a aplicar lo aprendido sobre **diccionarios** para representar informacion estructurada de un programa academico.
+En esta actividad vas a aplicar lo aprendido sobre **diccionarios** para representar información estructurada de un programa académico.
 
 ## Objetivo
 
-Implementa la funcion `directorio_programa()` que devuelva un diccionario con datos basicos de un programa de **Bachillerato Tecnico** de Panama.
+Implementa la función `directorio_programa()` que devuelva un diccionario con datos básicos de un programa de **Bachillerato Técnico** de Panamá.
 
 ## Claves requeridas
 
@@ -27,10 +27,10 @@ El diccionario devuelto debe tener al menos estas 4 claves:
 
 ## Pistas
 
-- Podes usar la sintaxis `{"clave": "valor", ...}` para crear el diccionario.
+- Puedes usar la sintaxis `{"clave": "valor", ...}` para crear el diccionario.
 - Todos los valores son strings.
-- Podes agregar mas claves si queres (ciudad, lema, etc.) pero las 4 indicadas son obligatorias.
+- Puedes agregar más claves si quieres (ciudad, lema, etc.) pero las 4 indicadas son obligatorias.
 
-## ¿Como probar?
+## ¿Cómo probar?
 
-Hace clic en **Check** y verifica que los 6 tests pasen.
+Haz clic en **Check** y comprueba que pasan las pruebas.

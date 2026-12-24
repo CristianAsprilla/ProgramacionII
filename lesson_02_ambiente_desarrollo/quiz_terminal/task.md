@@ -1,11 +1,11 @@
-# Quiz: comandos basicos de terminal
+# Cuestionario: comandos básicos de terminal
 
-En la teoria aprendiste a usar la terminal. Vamos a poner a prueba tu conocimiento de los comandos mas basicos.
+En la teoría aprendiste a usar la terminal. Vamos a poner a prueba tu conocimiento de los comandos más básicos.
 
 ## Pregunta
 
-¿Como podes **listar los archivos y carpetas** del directorio actual desde la terminal?
+¿Cómo puedes **listar los archivos y carpetas** del directorio actual desde la terminal?
 
 ## Pista
 
-Hay un comando corto de 2 letras que funciona en Linux y Mac. En Windows es diferente pero equivalente.
+Hay un comando corto de 2 letras que funciona en Linux y macOS. En Windows es diferente pero equivalente.

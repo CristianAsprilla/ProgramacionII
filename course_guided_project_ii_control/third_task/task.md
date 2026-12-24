@@ -1,7 +1,10 @@
 # Paso 3: El menú interactivo
 
-¡Último paso! Ya tienes todas las funciones. Ahora falta **conectarlas** en un
+Ya tienes las funciones básicas. Ahora toca **conectarlas** en un
 menú que se repite hasta que el usuario decida salir.
+
+`mostrar_menu()` imprime las cinco opciones y devuelve el texto que el
+usuario escribe con `input()`.
 
 ## Funciones a implementar
 
@@ -20,7 +23,7 @@ hacer lo siguiente:
 | otra | Mostrar un mensaje de "opción no válida". |
 
 **Importante**: la función debe **devolver `False` solo cuando la opción sea `"5"`**.
-En todos los demás casos, devolvé `True` para mantener el programa corriendo.
+En todos los demás casos, devuelve `True` para mantener el programa corriendo.
 
 ### `main()`
 
@@ -28,6 +31,7 @@ Es el bucle principal. Algo como:
 
 ```python
 def main():
+    notas = []
     while True:
         opcion = mostrar_menu()
         if not ejecutar_opcion(opcion, notas):
@@ -39,7 +43,7 @@ def main():
 
 - Para el `match/case` en `ejecutar_opcion`:
   ```python
-  match opcion:
+  match opción:
       case "1":
           ...
       case "5":
@@ -53,5 +57,6 @@ def main():
 
 ## ¿Cómo probar?
 
-Hacé clic en **Check** y verifica que pasan los 4 tests. Cuando esté todo
-verde, ejecutá el archivo (`python main.py`) y prueba las 5 opciones.
+Haz clic en **Check**. Cuando pasen las cuatro pruebas, abre una terminal en
+la raíz del curso, ejecuta `python -m course_guided_project_ii_control.third_task.main`
+y prueba las cinco opciones.

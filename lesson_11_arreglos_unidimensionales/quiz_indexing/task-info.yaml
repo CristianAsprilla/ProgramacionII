@@ -1,20 +1,20 @@
 type: choice
 is_multiple_choice: false
 options:
-  - text: a
+  - text: '20'
     is_correct: false
-  - text: b
+  - text: '30'
     is_correct: true
-  - text: c
+  - text: '40'
     is_correct: false
   - text: Error
     is_correct: false
-message_correct: "En Python los indices empiezan en 0. lst[1] es el segundo elemento,\
-  \ 'b'."
-message_incorrect: "Los indices en Python empiezan en 0, no en 1. lst[1] es el segundo\
-  \ elemento."
+message_correct: "Correcto. Los índices empiezan en 0, así que lista[2] es el tercer\
+  \ elemento, 30."
+message_incorrect: Cuenta las posiciones desde 0. ¿Qué elemento queda en la posición
+  2?
 files:
   - name: main.py
     visible: true
-custom_name: Indices y posiciones en listas
+custom_name: Índices y posiciones en listas
 local_check: true

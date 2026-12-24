@@ -1,16 +1,16 @@
 type: choice
 is_multiple_choice: false
 options:
-  - text: O(1) - constante
+  - text: O(1) - constante amortizada
     is_correct: true
   - text: O(n) - lineal
     is_correct: false
-  - text: O(log n) - logaritmica
+  - text: O(log n) - logarítmica
     is_correct: false
-  - text: O(n^2) - cuadratica
+  - text: O(n^2) - cuadrática
     is_correct: false
 message_correct: "append() agrega al final de la lista, que es O(1) amortizado (la\
-  \ mayoria de las veces es constante)."
+  \ mayoría de las veces es constante)."
 message_incorrect: append() no requiere desplazar elementos. Es O(1) amortizado.
 files:
   - name: main.py

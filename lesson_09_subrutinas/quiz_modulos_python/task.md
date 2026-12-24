@@ -1,9 +1,9 @@
-# Quiz: que es un modulo
+# Quiz: ¿qué es un módulo?
 
 ## Pregunta
 
-¿Que es un modulo en Python?
+¿Qué es un módulo en Python?
 
 ## Pista
 
-Un modulo es la unidad basica de organizacion de codigo en Python. Se crea escribiendo un archivo `.py` y se importa con `import`.
+Un módulo es la unidad básica de organización de código en Python. Se crea escribiendo un archivo `.py` y se importa con `import`.

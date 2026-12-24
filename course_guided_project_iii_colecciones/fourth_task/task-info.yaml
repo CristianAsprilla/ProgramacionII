@@ -4,21 +4,24 @@ files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 900
-        length: 95
-        placeholder_text: "# TODO: suma la cantidad a la celda correspondiente y recalcula la fila de total (indice 3)"
-      - offset: 1301
-        length: 63
+      - offset: 1381
+        length: 91
+        placeholder_text: "# TODO: suma la cantidad a la celda correspondiente y recalcula\
+      \ la fila de total (indice 3)"
+      - offset: 1782
+        length: 59
         placeholder_text: "# TODO: genera un texto con las ventas totales por producto"
-      - offset: 1453
-        length: 47
+      - offset: 1934
+        length: 43
         placeholder_text: "# TODO: imprime las opciones del menu (1-6)"
-      - offset: 1892
-        length: 83
-        placeholder_text: "# TODO: implementa la logica del menu usando las funciones de pasos anteriores:"
-      - offset: 2145
-        length: 86
-        placeholder_text: "# TODO: muestra el menu en bucle y procesa las opciones hasta que el usuario salga"
+      - offset: 2376
+        length: 79
+        placeholder_text: "# TODO: implementa la logica del menu usando las funciones\
+      \ de pasos anteriores:"
+      - offset: 2605
+        length: 82
+        placeholder_text: "# TODO: muestra el menu en bucle y procesa las opciones hasta\
+      \ que el usuario salga"
   - name: tests/test_task.py
     visible: true
     propagatable: false

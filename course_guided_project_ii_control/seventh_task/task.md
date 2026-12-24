@@ -6,11 +6,11 @@ En este paso vas a implementar la **persistencia**: guardar las notas a un archi
 
 ### `guardar_notas(notas, ruta_archivo)`
 
-Guarda cada nota en una linea del archivo.
+Guarda cada nota en una línea del archivo.
 
 ### `cargar_notas(ruta_archivo)`
 
-Lee cada linea del archivo y la convierte a float. Si el archivo no existe, retorna lista vacia.
+Lee cada línea del archivo y la convierte a float. Si el archivo no existe, retorna lista vacía.
 
 ## Pistas
 
@@ -19,6 +19,6 @@ Lee cada linea del archivo y la convierte a float. Si el archivo no existe, reto
 - Para leer: `return [float(linea.strip()) for linea in open(ruta)]`.
 - Para el caso de archivo inexistente: `try/except FileNotFoundError`.
 
-## ¿Como probar?
+## ¿Cómo probar?
 
-Hace clic en **Check** y verifica que los 3 tests pasen.
+Haz clic en **Check** y comprueba que pasan las pruebas.

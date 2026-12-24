@@ -1,6 +1,6 @@
 # Ejercicio: sumar elementos de una lista
 
-Una operacion fundamental con listas. En esta actividad vas a implementar la suma de todos los elementos.
+Una operación fundamental con listas. En esta actividad vas a implementar la suma de todos los elementos.
 
 ## Objetivo
 
@@ -18,10 +18,10 @@ Implementa `sumar_elementos(lista)` que retorne la suma de todos los elementos.
 
 ## Pistas
 
-- Usa `sum(lista)` que es built-in de Python.
+- Usa `sum(lista)` que es incorporadas de Python.
 - O usa un bucle `for total += elem`.
-- Para lista vacia, retorna 0.
+- Para lista vacía, retorna 0.
 
-## ¿Como probar?
+## ¿Cómo probar?
 
-Hace clic en **Check** y verifica que los 5 tests pasen.
+Haz clic en **Check** y comprueba que pasan las pruebas.

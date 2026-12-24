@@ -4,8 +4,8 @@ files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 251
-        length: 54
+      - offset: 255
+        length: 50
         placeholder_text: "# TODO: implementa la inversion sin usar reverse()"
   - name: tests/test.py
     visible: true

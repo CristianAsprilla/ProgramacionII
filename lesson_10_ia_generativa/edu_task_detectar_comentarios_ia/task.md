@@ -1,25 +1,19 @@
-# Ejercicio: detectar comentarios redundantes de IA
+# Revisar comentarios redundantes
 
-El codigo generado por IA a veces incluye comentarios innecesarios como "Esta funcion hace X" o "Ahora retornamos Y". En esta actividad vas a detectarlos.
+Un comentario aporta valor cuando explica una decisión, una restricción o la
+razón de una operación. Algunos comentarios se limitan a narrar el código que
+acompañan.
 
-## Objetivo
+Implementa `tiene_comentarios_redundantes(codigo)`. Devuelve `True` si alguna
+línea que comienza con `#` (después de quitar los espacios iniciales) contiene
+alguno de estos patrones. La comparación ignora mayúsculas y minúsculas.
 
-Implementa `tiene_comentarios_redundantes(codigo)` que retorne `True` si el codigo tiene comentarios que parecen generados por IA.
+- `esta funcion`, `esta clase`, `este metodo`
+- `ahora retornamos`, `ahora hacemos`
+- `el siguiente codigo`
 
-## Patrones a detectar
-
-| Patron | Ejemplo |
-|--------|---------|
-| "esta funcion" / "esta clase" / "este metodo" | "# Esta funcion suma dos numeros" |
-| "ahora retornamos" / "ahora hacemos" | "# Ahora retornamos el resultado" |
-| "el siguiente codigo" | "# El siguiente codigo hace X" |
-
-## Pistas
-
-- Convierte el codigo a minusculas antes de buscar.
-- Cuenta los patrones detectados. Si hay al menos 1, retorna True.
-- Comentarios utiles (ej: "# Algoritmo de Euclides") NO son redundantes.
-
-## ¿Como probar?
-
-Hace clic en **Check** y verifica que los 5 tests pasen.
+El ejercicio usa frases sin tildes para practicar búsqueda de texto. Por
+ejemplo, `# Ahora retornamos el resultado` coincide con un patrón y
+`# Algoritmo de Euclides` no coincide. Revisa el contexto antes de decidir si
+un comentario merece editarse. Estas frases pueden aparecer en código escrito
+por cualquier persona o herramienta.
