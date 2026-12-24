@@ -112,6 +112,11 @@ puntaje en blanco para revisión. Una prueba aprobada confirma ese
 comportamiento con los datos probados. Para evaluar otros casos, incorpora
 pruebas al ejercicio y vuelve a ejecutar el lote con otro nombre de salida.
 
+En las tareas `unittest`, el código entregado se ejecuta junto a las pruebas.
+Un programa escrito para falsificar el informe podría obtener el puntaje
+completo. Lee el código antes de registrar la nota y confírmala con la
+demostración individual.
+
 Para un taller con varios módulos, guarda una carpeta por estudiante.
 Coloca `main.py` y los módulos de ese taller directamente en ella. Si el
 paso importa módulos entregados en pasos anteriores, agrega subcarpetas

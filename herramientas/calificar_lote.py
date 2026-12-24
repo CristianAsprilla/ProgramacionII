@@ -7,10 +7,10 @@ import json
 import re
 import shutil
 import subprocess
-import sys
 from collections import Counter
 from pathlib import Path
-from tempfile import TemporaryDirectory
+from tempfile import TemporaryDirectory, TemporaryFile
+from threading import Event, Timer
 from uuid import uuid4
 
 
@@ -22,14 +22,14 @@ PROYECTOS = {
 }
 ID_ESTUDIANTE = re.compile(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,63}")
 MAX_ARCHIVO = 256 * 1024
+MAX_SALIDA = 64 * 1024
+SEGUNDOS = 15
 
-# Se ejecuta dentro del contenedor, junto a las pruebas del curso.
+# Se ejecuta dentro del contenedor, junto a las pruebas del curso. El código de la
+# entrega comparte este proceso, así que el anfitrión valida todo lo que imprime.
 VERIFICADOR = """
 import contextlib
 import json
-from pathlib import Path
-import subprocess
-import sys
 import unittest
 
 
@@ -41,41 +41,15 @@ class Descartar:
         pass
 
 
-if sys.argv[1] == "output":
-    entrada = Path("tests/input.txt").read_bytes()
-    esperado = Path("tests/output.txt").read_bytes().replace(b"\\r\\n", b"\\n").replace(b"\\r", b"\\n")
-    programa = subprocess.run(
-        [sys.executable, "-B", "main.py"],
-        input=entrada + b"\\n", capture_output=True, timeout=5,
-    )
-    salida = programa.stdout.replace(b"\\r\\n", b"\\n").replace(b"\\r", b"\\n")
-    if programa.returncode:
-        resultado = {"aprobadas": 0, "total": 1, "evidencia": "El programa terminó con error."}
-    elif salida == esperado:
-        resultado = {"aprobadas": 1, "total": 1, "evidencia": "Salida de referencia correcta."}
-    else:
-        resultado = {"aprobadas": 0, "total": 1, "evidencia": "La salida difiere de la referencia."}
-else:
-    with contextlib.redirect_stdout(Descartar()), contextlib.redirect_stderr(Descartar()):
-        cargador = unittest.TestLoader()
-        pruebas = cargador.discover("tests")
-        informe = unittest.TextTestRunner(stream=Descartar(), verbosity=0).run(pruebas)
+with contextlib.redirect_stdout(Descartar()), contextlib.redirect_stderr(Descartar()):
+    cargador = unittest.TestLoader()
+    pruebas = cargador.discover("tests")
+    informe = unittest.TextTestRunner(stream=Descartar(), verbosity=0).run(pruebas)
 
-    omitidas = len(informe.skipped) + len(informe.expectedFailures) + len(informe.unexpectedSuccesses)
-    total = informe.testsRun
-    fallidos = {caso.id().split(" (", 1)[0] for caso, _ in informe.failures + informe.errors}
-    problemas = len(fallidos)
-    if cargador.errors or not total or omitidas or problemas > total:
-        resultado = {"revision": "Revisar la carga o ejecución de la batería de pruebas."}
-    else:
-        fallos = ", ".join(nombre.rsplit(".", 1)[-1] for nombre in sorted(fallidos)[:3])
-        aprobadas = total - problemas
-        evidencia = f"{aprobadas}/{total} pruebas aprobadas."
-        if fallos:
-            evidencia += f" Revisar {fallos}."
-        resultado = {"aprobadas": aprobadas, "total": total, "evidencia": evidencia}
-
-print(json.dumps(resultado, ensure_ascii=False))
+omitidas = len(informe.skipped) + len(informe.expectedFailures) + len(informe.unexpectedSuccesses)
+fallidas = sorted({caso.id().split(" (", 1)[0] for caso, _ in informe.failures + informe.errors})
+completas = not cargador.errors and not omitidas
+print(json.dumps({"fallidas": fallidas, "total": informe.testsRun if completas else 0}))
 """
 
 
@@ -157,10 +131,22 @@ def verificar_docker(imagen):
     return proceso.stdout.strip()
 
 
-def ejecutar(directorio, actividad, tipo, imagen):
+def nombres_de_pruebas(actividad):
+    """Lista las pruebas del curso sin importar código de la entrega."""
+    nombres = []
+    for ruta in sorted((actividad / "tests").glob("test*.py")):
+        for clase in ast.parse(ruta.read_text(encoding="utf-8")).body:
+            if isinstance(clase, ast.ClassDef):
+                nombres += [f"{ruta.stem}.{clase.name}.{metodo.name}" for metodo in clase.body
+                            if isinstance(metodo, ast.FunctionDef) and metodo.name.startswith("test")]
+    return nombres
+
+
+def ejecutar(directorio, actividad, imagen, programa, entrada=b""):
+    """Ejecuta el programa aislado y devuelve su código y salida, o None si superó un límite."""
     nombre = f"programacionii-{uuid4().hex}"
     comando = [
-        "docker", "run", "--rm", "--name", nombre, "--pull=never",
+        "docker", "run", "--rm", "--interactive", "--name", nombre, "--pull=never",
         "--network=none", "--read-only", "--cap-drop=ALL",
         "--security-opt=no-new-privileges", "--user=65534:65534",
         "--pids-limit=32", "--memory=128m", "--cpus=1", "--log-driver=none",
@@ -168,21 +154,66 @@ def ejecutar(directorio, actividad, tipo, imagen):
         "--mount", f"type=bind,source={directorio},target=/entrega,readonly",
         "--workdir", f"/entrega/{actividad.as_posix()}", "--env",
         f"PYTHONPATH=/entrega:/entrega/{actividad.parent.as_posix()}",
-        imagen, "python", "-B", "-c", VERIFICADOR, tipo,
+        imagen, "python", "-B", *programa,
     ]
+    interrumpida = Event()
+    with TemporaryFile() as archivo:
+        archivo.write(entrada)
+        archivo.seek(0)
+        with subprocess.Popen(comando, stdin=archivo, stdout=subprocess.PIPE,
+                              stderr=subprocess.DEVNULL) as proceso:
+            def detener():
+                interrumpida.set()
+                # Con la salida llena, Docker no elimina el contenedor hasta que se cierra el cliente.
+                proceso.kill()
+                subprocess.run(["docker", "rm", "-f", nombre], capture_output=True, timeout=SEGUNDOS)
+
+            temporizador = Timer(SEGUNDOS, detener)
+            temporizador.start()
+            try:
+                salida = proceso.stdout.read(MAX_SALIDA + 1)
+                if len(salida) > MAX_SALIDA:
+                    detener()
+                codigo = proceso.wait()
+            finally:
+                temporizador.cancel()
+    return None if interrumpida.is_set() else (codigo, salida)
+
+
+def normalizar(texto):
+    return texto.replace(b"\r\n", b"\n").replace(b"\r", b"\n")
+
+
+def evaluar_salida(actividad, codigo, salida):
+    esperado = (actividad / "tests/output.txt").read_bytes()
+    if codigo:
+        return {"aprobadas": 0, "total": 1, "evidencia": "El programa terminó con error."}
+    if normalizar(salida) == normalizar(esperado):
+        return {"aprobadas": 1, "total": 1, "evidencia": "Salida de referencia correcta."}
+    return {"aprobadas": 0, "total": 1, "evidencia": "La salida difiere de la referencia."}
+
+
+def evaluar_pruebas(actividad, codigo, salida):
+    """Acepta solo un informe que coincide con las pruebas conocidas del curso."""
+    revision = {"revision": "Revisar la carga o ejecución de la batería de pruebas."}
+    nombres = nombres_de_pruebas(actividad)
     try:
-        proceso = subprocess.run(comando, capture_output=True, text=True, timeout=15)
-    except subprocess.TimeoutExpired:
-        subprocess.run(["docker", "rm", "-f", nombre], capture_output=True, timeout=8)
-        return {"revision": "La ejecución superó el tiempo permitido."}
-    if proceso.returncode == 125:
-        raise ValueError(f"Docker no pudo iniciar la entrega. {proceso.stderr.strip()[:300]}")
-    if proceso.returncode:
-        return {"revision": "La ejecución terminó con error o superó un límite."}
-    try:
-        return json.loads(proceso.stdout)
-    except json.JSONDecodeError:
-        return {"revision": "El verificador no produjo un resultado legible."}
+        informe = json.loads(salida)
+    except (ValueError, RecursionError):
+        return revision
+    if codigo or not nombres or not isinstance(informe, dict) or informe.keys() != {"fallidas", "total"}:
+        return revision
+    fallidas, total = informe["fallidas"], informe["total"]
+    if type(total) is not int or total != len(nombres) or not isinstance(fallidas, list):
+        return revision
+    if any(fallida not in nombres for fallida in fallidas):
+        return revision
+    fallidas = sorted(set(fallidas))
+    aprobadas = total - len(fallidas)
+    evidencia = f"{aprobadas}/{total} pruebas aprobadas."
+    if fallidas:
+        evidencia += f" Revisar {', '.join(nombre.rsplit('.', 1)[-1] for nombre in fallidas[:3])}."
+    return {"aprobadas": aprobadas, "total": total, "evidencia": evidencia}
 
 
 def calificar(entrada, actividad, tipo, imagen, archivos):
@@ -194,11 +225,24 @@ def calificar(entrada, actividad, tipo, imagen, archivos):
             copiar_entrega(entrada, directorio / ruta_actividad.parent, actividad.name, archivos)
         except (OSError, ValueError) as error:
             return {"revision": str(error)}
-        shutil.copytree(actividad / "tests", directorio / ruta_actividad / "tests",
-                        ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
+        # La salida esperada se queda en el anfitrión para que la entrega no pueda leerla.
+        if tipo == "edu":
+            shutil.copytree(actividad / "tests", directorio / ruta_actividad / "tests",
+                            ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
         for archivo in directorio.rglob("*"):
             archivo.chmod(0o755 if archivo.is_dir() else 0o644)
-        return ejecutar(directorio, ruta_actividad, tipo, imagen)
+        if tipo == "output":
+            datos = (actividad / "tests/input.txt").read_bytes() + b"\n"
+            ejecucion = ejecutar(directorio, ruta_actividad, imagen, ["main.py"], datos)
+        else:
+            ejecucion = ejecutar(directorio, ruta_actividad, imagen, ["-c", VERIFICADOR])
+    if ejecucion is None:
+        return {"revision": "La ejecución superó el límite de tiempo o de salida."}
+    # Docker usa 125 si no inicia el contenedor y 137 si lo detiene por memoria.
+    if ejecucion[0] in {125, 137}:
+        return {"revision": "Docker no inició la entrega o la detuvo por un límite."}
+    evaluar = evaluar_salida if tipo == "output" else evaluar_pruebas
+    return evaluar(actividad, *ejecucion)
 
 
 def main():
