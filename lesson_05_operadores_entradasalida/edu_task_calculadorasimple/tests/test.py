@@ -6,16 +6,16 @@ from main import calcular
 class TestCalculadoraSimple(unittest.TestCase):
 
     def test_suma(self):
-        self.assertEqual(calcular(8, 5, "suma"), 13)
+        self.assertEqual(13, calcular(8, 5, "suma"))
 
     def test_resta(self):
-        self.assertEqual(calcular(8, 5, "resta"), 3)
+        self.assertEqual(3, calcular(8, 5, "resta"))
 
     def test_multiplicacion(self):
-        self.assertEqual(calcular(8, 5, "multiplicacion"), 40)
+        self.assertEqual(40, calcular(8, 5, "multiplicacion"))
 
     def test_division(self):
-        self.assertAlmostEqual(calcular(8, 5, "division"), 1.6)
+        self.assertAlmostEqual(1.6, calcular(8, 5, "division"))
 
     def test_division_por_cero_devuelve_none(self):
         self.assertIsNone(calcular(8, 0, "division"))

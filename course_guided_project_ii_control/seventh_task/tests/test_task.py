@@ -19,13 +19,13 @@ class TestPersistencia(unittest.TestCase):
         notas = [4.5, 3.8, 5.0, 2.5]
         guardar_notas(notas, self.ruta)
         resultado = cargar_notas(self.ruta)
-        self.assertEqual(resultado, notas)
+        self.assertEqual(notas, resultado)
 
     def test_archivo_vacio(self):
         guardar_notas([], self.ruta)
         resultado = cargar_notas(self.ruta)
-        self.assertEqual(resultado, [])
+        self.assertEqual([], resultado)
 
     def test_cargar_archivo_no_existe(self):
         resultado = cargar_notas("/tmp/no_existe_archivo_xyz.txt")
-        self.assertEqual(resultado, [])
+        self.assertEqual([], resultado)

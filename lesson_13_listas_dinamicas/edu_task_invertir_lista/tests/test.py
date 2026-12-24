@@ -5,21 +5,21 @@ from main import invertir_lista
 class TestInvertirLista(unittest.TestCase):
 
     def test_lista_normal(self):
-        self.assertEqual(invertir_lista([1, 2, 3, 4]), [4, 3, 2, 1])
+        self.assertEqual([4, 3, 2, 1], invertir_lista([1, 2, 3, 4]))
 
     def test_lista_vacia(self):
-        self.assertEqual(invertir_lista([]), [])
+        self.assertEqual([], invertir_lista([]))
 
     def test_un_elemento(self):
-        self.assertEqual(invertir_lista([5]), [5])
+        self.assertEqual([5], invertir_lista([5]))
 
     def test_strings(self):
-        self.assertEqual(invertir_lista(["a", "b", "c"]), ["c", "b", "a"])
+        self.assertEqual(["c", "b", "a"], invertir_lista(["a", "b", "c"]))
 
     def test_no_modifica_original(self):
         original = [1, 2, 3]
         invertir_lista(original)
-        self.assertEqual(original, [1, 2, 3])
+        self.assertEqual([1, 2, 3], original)
 
     def test_no_usa_reverse(self):
         # Verifica que el codigo no use reverse() ni reversed()

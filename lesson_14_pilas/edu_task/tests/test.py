@@ -14,10 +14,10 @@ class PruebasPila(unittest.TestCase):
         pila.apilar("primero")
         pila.apilar("segundo")
         self.assertFalse(pila.esta_vacia())
-        self.assertEqual(pila.cima(), "segundo")
-        self.assertEqual(pila.desapilar(), "segundo")
-        self.assertEqual(pila.cima(), "primero")
-        self.assertEqual(pila.desapilar(), "primero")
+        self.assertEqual("segundo", pila.cima())
+        self.assertEqual("segundo", pila.desapilar())
+        self.assertEqual("primero", pila.cima())
+        self.assertEqual("primero", pila.desapilar())
         self.assertTrue(pila.esta_vacia())
 
 

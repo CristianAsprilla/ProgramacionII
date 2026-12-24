@@ -5,22 +5,22 @@ from main import valor_total_catalogo, precio_promedio, cantidad_productos, resu
 class TestEstadisticas(unittest.TestCase):
 
     def test_valor_total(self):
-        self.assertEqual(valor_total_catalogo({"A": 1, "B": 2, "C": 3}), 6)
+        self.assertEqual(6, valor_total_catalogo({"A": 1, "B": 2, "C": 3}))
 
     def test_valor_total_vacio(self):
-        self.assertEqual(valor_total_catalogo({}), 0)
+        self.assertEqual(0, valor_total_catalogo({}))
 
     def test_promedio(self):
-        self.assertEqual(precio_promedio({"A": 1, "B": 2, "C": 3}), 2)
+        self.assertEqual(2, precio_promedio({"A": 1, "B": 2, "C": 3}))
 
     def test_promedio_vacio(self):
-        self.assertEqual(precio_promedio({}), 0)
+        self.assertEqual(0, precio_promedio({}))
 
     def test_cantidad(self):
-        self.assertEqual(cantidad_productos({"A": 1, "B": 2}), 2)
+        self.assertEqual(2, cantidad_productos({"A": 1, "B": 2}))
 
     def test_cantidad_vacio(self):
-        self.assertEqual(cantidad_productos({}), 0)
+        self.assertEqual(0, cantidad_productos({}))
 
     def test_resumen_keys(self):
         resumen = resumen_catalogo({"A": 1, "B": 2})
@@ -29,8 +29,8 @@ class TestEstadisticas(unittest.TestCase):
 
     def test_resumen_valores(self):
         resumen = resumen_catalogo({"A": 1, "B": 2, "C": 3})
-        self.assertEqual(resumen["cantidad"], 3)
-        self.assertEqual(resumen["valor_total"], 6)
-        self.assertEqual(resumen["precio_promedio"], 2)
-        self.assertEqual(resumen["mas_caro"], "C")
-        self.assertEqual(resumen["mas_barato"], "A")
+        self.assertEqual(3, resumen["cantidad"])
+        self.assertEqual(6, resumen["valor_total"])
+        self.assertEqual(2, resumen["precio_promedio"])
+        self.assertEqual("C", resumen["mas_caro"])
+        self.assertEqual("A", resumen["mas_barato"])

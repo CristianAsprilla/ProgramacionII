@@ -11,7 +11,7 @@ class TestContarParadigmas(unittest.TestCase):
     def test_cuenta_un_paradigma(self):
         datos = [("Python", "multi-paradigma")]
         resultado = contar_paradigmas(datos)
-        self.assertEqual(resultado.get("multi-paradigma"), 1)
+        self.assertEqual(1, resultado.get("multi-paradigma"))
 
     def test_cuenta_varios_paradigmas(self):
         datos = [
@@ -21,10 +21,10 @@ class TestContarParadigmas(unittest.TestCase):
             ("Haskell", "funcional"),
         ]
         resultado = contar_paradigmas(datos)
-        self.assertEqual(resultado.get("imperativo"), 1)
-        self.assertEqual(resultado.get("poo"), 1)
-        self.assertEqual(resultado.get("multi-paradigma"), 1)
-        self.assertEqual(resultado.get("funcional"), 1)
+        self.assertEqual(1, resultado.get("imperativo"))
+        self.assertEqual(1, resultado.get("poo"))
+        self.assertEqual(1, resultado.get("multi-paradigma"))
+        self.assertEqual(1, resultado.get("funcional"))
 
     def test_cuenta_multiples_del_mismo(self):
         datos = [
@@ -33,8 +33,8 @@ class TestContarParadigmas(unittest.TestCase):
             ("Ruby", "multi-paradigma"),
         ]
         resultado = contar_paradigmas(datos)
-        self.assertEqual(resultado.get("multi-paradigma"), 3)
+        self.assertEqual(3, resultado.get("multi-paradigma"))
 
     def test_lista_vacia_retorna_dict_vacio(self):
         resultado = contar_paradigmas([])
-        self.assertEqual(resultado, {})
+        self.assertEqual({}, resultado)

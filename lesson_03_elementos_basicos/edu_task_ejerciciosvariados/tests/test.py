@@ -6,14 +6,14 @@ from main import contar_vocales, empieza_con_guion_bajo
 class TestContarVocales(unittest.TestCase):
 
     def test_cuenta_vocales_de_una_palabra(self):
-        self.assertEqual(contar_vocales("computadora"), 5)
+        self.assertEqual(5, contar_vocales("computadora"))
 
     def test_no_distingue_mayusculas_y_cuenta_acento(self):
-        self.assertEqual(contar_vocales("Panamá"), 3)
+        self.assertEqual(3, contar_vocales("Panamá"))
 
     def test_cadena_sin_vocales_o_vacia(self):
-        self.assertEqual(contar_vocales("rhythms 123"), 0)
-        self.assertEqual(contar_vocales(""), 0)
+        self.assertEqual(0, contar_vocales("rhythms 123"))
+        self.assertEqual(0, contar_vocales(""))
 
 
 class TestEmpiezaConGuionBajo(unittest.TestCase):

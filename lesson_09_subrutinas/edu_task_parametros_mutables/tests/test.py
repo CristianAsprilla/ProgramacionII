@@ -8,11 +8,11 @@ class PruebasParametros(unittest.TestCase):
         asistencia = ["Ana"]
         alias = asistencia
         self.assertIsNone(agregar_en_sitio(asistencia, "Luis"))
-        self.assertEqual(alias, ["Ana", "Luis"])
+        self.assertEqual(["Ana", "Luis"], alias)
 
     def test_funcion_devuelve_otra_lista(self):
         asistencia = ["Ana"]
         resultado = crear_lista_ampliada(asistencia, "Luis")
-        self.assertEqual(resultado, ["Ana", "Luis"])
-        self.assertEqual(asistencia, ["Ana"])
+        self.assertEqual(["Ana", "Luis"], resultado)
+        self.assertEqual(["Ana"], asistencia)
         self.assertIsNot(resultado, asistencia)

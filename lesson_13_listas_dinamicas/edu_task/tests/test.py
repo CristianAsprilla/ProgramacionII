@@ -12,8 +12,8 @@ class PruebasListaCompras(unittest.TestCase):
         compras = []
         agregar_producto(compras, "arroz")
         agregar_producto(compras, "plátano")
-        self.assertEqual(compras, ["arroz", "plátano"])
-        self.assertEqual(listar_productos(compras), ["arroz", "plátano"])
+        self.assertEqual(["arroz", "plátano"], compras)
+        self.assertEqual(["arroz", "plátano"], listar_productos(compras))
 
     def test_buscar_producto(self):
         compras = ["arroz", "leche"]
@@ -23,12 +23,12 @@ class PruebasListaCompras(unittest.TestCase):
     def test_eliminar_producto(self):
         compras = ["arroz", "leche", "arroz"]
         self.assertTrue(eliminar_producto(compras, "arroz"))
-        self.assertEqual(compras, ["leche", "arroz"])
+        self.assertEqual(["leche", "arroz"], compras)
         self.assertFalse(eliminar_producto(compras, "sal"))
-        self.assertEqual(compras, ["leche", "arroz"])
+        self.assertEqual(["leche", "arroz"], compras)
 
     def test_listar_devuelve_una_copia(self):
         compras = ["pan"]
         listado = listar_productos(compras)
         listado.append("queso")
-        self.assertEqual(compras, ["pan"])
+        self.assertEqual(["pan"], compras)
