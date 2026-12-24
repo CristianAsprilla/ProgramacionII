@@ -51,12 +51,12 @@ uv run --locked python herramientas/empaquetar_piloto.py outputs/programacionii-
 
 Usa un nombre nuevo para cada versión de la entrega. El empaquetador incluye
 las lecciones, los proyectos y la comprobación de instalación. Las claves de
-los cuestionarios, la planilla y el corrector quedan en el repositorio docente.
+los cuestionarios, la planilla y el corrector quedan fuera de ese archivo.
 
 ### Opción B. Importar como curso de JetBrains Academy
 
 Instala el plugin en la máquina piloto y en el equipo docente. Usa
-[el ZIP piloto del curso interactivo](../outputs/programacionii-academy/ProgramacionII-Academy-Piloto-2026-12-09.zip).
+el ZIP del curso interactivo, `ProgramacionII-Academy-2026-12-24.zip`.
 Para actualizarlo desde el proyecto de autor, usa **Create Course Archive**
 en PyCharm. En una cuenta de estudiante, abre
 **My Courses → Open Course from Disk** y selecciona ese archivo. Si el

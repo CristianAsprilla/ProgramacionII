@@ -17,8 +17,8 @@ Este curso de **Programacion II** sigue el curriculo del **MEDUCA** (Ministerio 
 
 ### Requisitos
 
-- **PyCharm Educational** (Community o Professional) o PyCharm Community + plugin JetBrains Academy.
-- Python 3.10 o superior.
+- PyCharm con el complemento JetBrains Academy.
+- `uv`, que prepara Python 3.15 con `uv sync --locked`.
 - Git (para clonar el repo).
 
 ### Pasos
@@ -212,7 +212,7 @@ ProgramacionII/
 ├── README.md                     # Documentacion para estudiantes
 ├── COLABORADORES.md              # Esta guia
 ├── LICENSE                       # Licencia MIT
-├── requirements.txt              # Dependencias Python
+├── pyproject.toml                # Configuración del entorno con uv
 ├── Plan Anual...docx             # Planificacion del MEDUCA
 │
 ├── lesson_01_historia_paradigmas/         # 15 lecciones
