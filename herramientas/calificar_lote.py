@@ -1,0 +1,255 @@
+"""Calcula el criterio de funcionamiento de un lote de entregas Python."""
+
+import argparse
+import ast
+import csv
+import json
+import re
+import shutil
+import subprocess
+import sys
+from collections import Counter
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from uuid import uuid4
+
+
+CURSO = Path(__file__).resolve().parent.parent
+PROYECTOS = {
+    "P1": "course_guided_project_i_basico",
+    "P2": "course_guided_project_ii_control",
+    "P3": "course_guided_project_iii_colecciones",
+}
+ID_ESTUDIANTE = re.compile(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,63}")
+MAX_ARCHIVO = 256 * 1024
+
+# Se ejecuta dentro del contenedor, junto a las pruebas del curso.
+VERIFICADOR = """
+import contextlib
+import json
+from pathlib import Path
+import subprocess
+import sys
+import unittest
+
+
+class Descartar:
+    def write(self, texto):
+        return len(texto)
+
+    def flush(self):
+        pass
+
+
+if sys.argv[1] == "output":
+    entrada = Path("tests/input.txt").read_bytes()
+    esperado = Path("tests/output.txt").read_bytes().replace(b"\\r\\n", b"\\n").replace(b"\\r", b"\\n")
+    programa = subprocess.run(
+        [sys.executable, "-B", "main.py"],
+        input=entrada + b"\\n", capture_output=True, timeout=5,
+    )
+    salida = programa.stdout.replace(b"\\r\\n", b"\\n").replace(b"\\r", b"\\n")
+    if programa.returncode:
+        resultado = {"aprobadas": 0, "total": 1, "evidencia": "El programa terminó con error."}
+    elif salida == esperado:
+        resultado = {"aprobadas": 1, "total": 1, "evidencia": "Salida de referencia correcta."}
+    else:
+        resultado = {"aprobadas": 0, "total": 1, "evidencia": "La salida difiere de la referencia."}
+else:
+    with contextlib.redirect_stdout(Descartar()), contextlib.redirect_stderr(Descartar()):
+        cargador = unittest.TestLoader()
+        pruebas = cargador.discover("tests")
+        informe = unittest.TextTestRunner(stream=Descartar(), verbosity=0).run(pruebas)
+
+    omitidas = len(informe.skipped) + len(informe.expectedFailures) + len(informe.unexpectedSuccesses)
+    total = informe.testsRun
+    fallidos = {caso.id().split(" (", 1)[0] for caso, _ in informe.failures + informe.errors}
+    problemas = len(fallidos)
+    if cargador.errors or not total or omitidas or problemas > total:
+        resultado = {"revision": "Revisar la carga o ejecución de la batería de pruebas."}
+    else:
+        fallos = ", ".join(nombre.rsplit(".", 1)[-1] for nombre in sorted(fallidos)[:3])
+        aprobadas = total - problemas
+        evidencia = f"{aprobadas}/{total} pruebas aprobadas."
+        if fallos:
+            evidencia += f" Revisar {fallos}."
+        resultado = {"aprobadas": aprobadas, "total": total, "evidencia": evidencia}
+
+print(json.dumps(resultado, ensure_ascii=False))
+"""
+
+
+def buscar_actividad(identificador):
+    unidad, _, actividad = identificador.partition("-")
+    if not re.fullmatch(r"[A-Za-z0-9_]+", actividad):
+        raise ValueError(f"ID de actividad inválido: {identificador}")
+    if unidad in PROYECTOS:
+        rutas = [CURSO / PROYECTOS[unidad]]
+    elif re.fullmatch(r"L(?:0[1-9]|1[0-5])", unidad):
+        rutas = list(CURSO.glob(f"lesson_{unidad[1:]}_*"))
+    else:
+        rutas = []
+    if len(rutas) != 1:
+        raise ValueError(f"Actividad desconocida: {identificador}")
+    directorio = rutas[0] / actividad
+    info = directorio / "task-info.yaml"
+    if not info.is_file():
+        raise ValueError(f"Actividad desconocida: {identificador}")
+    tipo = re.search(r"^type:\s*(\w+)\s*$", info.read_text(encoding="utf-8"), re.M)
+    if not tipo or tipo[1] not in {"edu", "output"}:
+        raise ValueError("Esta actividad se califica con la rúbrica docente.")
+    return directorio, tipo[1]
+
+
+def archivos_requeridos(actividad):
+    """Usa los módulos del curso para identificar archivos de la entrega."""
+    archivos = {ruta.relative_to(actividad.parent) for ruta in actividad.glob("*.py")}
+    pendientes = list(archivos)
+    while pendientes:
+        archivo = pendientes.pop()
+        arbol = ast.parse((actividad.parent / archivo).read_text(encoding="utf-8"))
+        for nodo in ast.walk(arbol):
+            if not isinstance(nodo, ast.ImportFrom) or nodo.level or not nodo.module:
+                continue
+            partes = nodo.module.split(".")
+            if len(partes) == 3 and partes[0] == actividad.parent.name:
+                partes = partes[1:]
+            if len(partes) != 2 or partes[1] != "main":
+                continue
+            candidato = Path(partes[0]) / "main.py"
+            if candidato not in archivos and (actividad.parent / candidato).is_file():
+                archivos.add(candidato)
+                pendientes.append(candidato)
+    return sorted(archivos)
+
+
+def copiar_entrega(origen, destino, actividad, archivos):
+    for relativo in archivos:
+        if relativo.parent == Path(actividad):
+            entrada = origen / relativo.name if origen.is_dir() else origen
+            if origen.is_file() and relativo.name != "main.py":
+                raise ValueError(f"Falta {relativo.name}. La entrega necesita una carpeta.")
+        else:
+            entrada = origen / relativo if origen.is_dir() else None
+        if entrada is None or not entrada.is_file():
+            raise ValueError(f"Falta {relativo.as_posix()}.")
+        if entrada.is_symlink() or (origen.is_dir() and any(
+            padre.is_symlink() for padre in entrada.parents if padre == origen or origen in padre.parents
+        )):
+            raise ValueError(f"Revisa el enlace en {relativo.as_posix()}.")
+        if entrada.stat().st_size > MAX_ARCHIVO:
+            raise ValueError(f"{relativo.as_posix()} supera 256 KiB.")
+        salida = destino / relativo
+        salida.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(entrada, salida)
+
+
+def verificar_docker(imagen):
+    comando = ["docker", "image", "inspect", imagen, "--format", "{{.Id}}"]
+    try:
+        proceso = subprocess.run(comando, capture_output=True, text=True, timeout=12, check=True)
+    except FileNotFoundError as error:
+        raise ValueError("Instala o habilita Docker y prepara la imagen de Python.") from error
+    except subprocess.CalledProcessError as error:
+        raise ValueError(f"Docker no puede abrir la imagen local {imagen}. {error.stderr.strip()}") from error
+    except subprocess.TimeoutExpired as error:
+        raise ValueError("Docker no respondió al comprobar la imagen.") from error
+    return proceso.stdout.strip()
+
+
+def ejecutar(directorio, actividad, tipo, imagen):
+    nombre = f"programacionii-{uuid4().hex}"
+    comando = [
+        "docker", "run", "--rm", "--name", nombre, "--pull=never",
+        "--network=none", "--read-only", "--cap-drop=ALL",
+        "--security-opt=no-new-privileges", "--user=65534:65534",
+        "--pids-limit=32", "--memory=128m", "--cpus=1", "--log-driver=none",
+        "--tmpfs", "/tmp:rw,noexec,nosuid,nodev,size=16m,mode=1777",
+        "--mount", f"type=bind,source={directorio},target=/entrega,readonly",
+        "--workdir", f"/entrega/{actividad.as_posix()}", "--env",
+        f"PYTHONPATH=/entrega:/entrega/{actividad.parent.as_posix()}",
+        imagen, "python", "-B", "-c", VERIFICADOR, tipo,
+    ]
+    try:
+        proceso = subprocess.run(comando, capture_output=True, text=True, timeout=15)
+    except subprocess.TimeoutExpired:
+        subprocess.run(["docker", "rm", "-f", nombre], capture_output=True, timeout=8)
+        return {"revision": "La ejecución superó el tiempo permitido."}
+    if proceso.returncode == 125:
+        raise ValueError(f"Docker no pudo iniciar la entrega. {proceso.stderr.strip()[:300]}")
+    if proceso.returncode:
+        return {"revision": "La ejecución terminó con error o superó un límite."}
+    try:
+        return json.loads(proceso.stdout)
+    except json.JSONDecodeError:
+        return {"revision": "El verificador no produjo un resultado legible."}
+
+
+def calificar(entrada, actividad, tipo, imagen, archivos):
+    with TemporaryDirectory(prefix="programacionii-") as ruta:
+        directorio = Path(ruta)
+        directorio.chmod(0o755)
+        ruta_actividad = Path(actividad.parent.name) / actividad.name
+        try:
+            copiar_entrega(entrada, directorio / ruta_actividad.parent, actividad.name, archivos)
+        except (OSError, ValueError) as error:
+            return {"revision": str(error)}
+        shutil.copytree(actividad / "tests", directorio / ruta_actividad / "tests",
+                        ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
+        for archivo in directorio.rglob("*"):
+            archivo.chmod(0o755 if archivo.is_dir() else 0o644)
+        return ejecutar(directorio, ruta_actividad, tipo, imagen)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("actividad", help="ID de la pestaña Rubricas, por ejemplo P2-reto_individual.")
+    parser.add_argument("entregas", type=Path, help="Directorio con un .py o una carpeta por estudiante.")
+    parser.add_argument("--imagen", default="python:3.15-slim", help="Imagen local de Docker.")
+    parser.add_argument("--salida", type=Path, required=True, help="Archivo CSV nuevo.")
+    opciones = parser.parse_args()
+
+    try:
+        actividad, tipo = buscar_actividad(opciones.actividad)
+        archivos = archivos_requeridos(actividad)
+        entradas = [
+            (entrada.stem if entrada.is_file() else entrada.name, entrada)
+            for entrada in sorted(opciones.entregas.iterdir())
+            if entrada.is_dir() or entrada.suffix.lower() == ".py"
+        ]
+        if not entradas:
+            raise ValueError("La carpeta no contiene entregas .py ni carpetas de estudiantes.")
+        if any(not ID_ESTUDIANTE.fullmatch(nombre) or entrada.is_symlink() for nombre, entrada in entradas):
+            raise ValueError("Usa identificadores como EST-01 y archivos o carpetas sin enlaces.")
+        if len({nombre.casefold() for nombre, _ in entradas}) != len(entradas):
+            raise ValueError("Hay identificadores duplicados en el lote.")
+        if opciones.salida.exists():
+            raise ValueError("El archivo de salida ya existe. Selecciona otro nombre.")
+        imagen = verificar_docker(opciones.imagen)
+        resultados = []
+        for nombre, entrada in entradas:
+            resultado = calificar(entrada, actividad, tipo, imagen, archivos)
+            if "revision" in resultado:
+                puntos = ""
+                evidencia = resultado["revision"]
+                estado = "Revisar"
+            else:
+                total = resultado["total"]
+                puntos = (800 * resultado["aprobadas"] + total) // (2 * total)
+                evidencia = resultado["evidencia"]
+                estado = "Pruebas ejecutadas"
+            resultados.append([nombre, opciones.actividad, puntos, "", "", "", evidencia, estado])
+        with opciones.salida.open("x", newline="", encoding="utf-8-sig") as archivo:
+            escritor = csv.writer(archivo)
+            escritor.writerow(["ID estudiante", "ID actividad", "Funcionamiento", "Diseño", "Pruebas",
+                               "Explicación", "Evidencia breve", "Estado automático"])
+            escritor.writerows(resultados)
+    except (OSError, ValueError, subprocess.TimeoutExpired) as error:
+        parser.exit(1, f"{error}\n")
+    resumen = Counter(fila[-1] for fila in resultados)
+    print(f"{len(resultados)} entregas. {resumen['Pruebas ejecutadas']} verificadas, "
+          f"{resumen['Revisar']} para revisar. CSV: {opciones.salida}")
+
+
+if __name__ == "__main__":
+    main()
