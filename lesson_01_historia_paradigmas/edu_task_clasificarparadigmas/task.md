@@ -4,7 +4,7 @@ En la Lección 1 viste que existen distintos **paradigmas de programación**: im
 
 ## Objetivo
 
-Implementa `clasificar_paradigma(codigo)` que reciba un cadena de texto con código Python y devuelva el paradigma detectado.
+Implementa `clasificar_paradigma(codigo)` que reciba una cadena de texto con código Python y devuelva el paradigma detectado.
 
 ## Palabras clave para detectar
 

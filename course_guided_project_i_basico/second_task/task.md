@@ -46,5 +46,5 @@ Materias inscritas: 6
 
 ## ¿Cómo probar?
 
-Haz clic en **Check** y comprueba que pasan las pruebas. Si todos pasan, ¡tu
+Haz clic en **Check** y comprueba que pasan las pruebas. Si todas pasan, ¡tu
 tarjeta de presentación está lista!

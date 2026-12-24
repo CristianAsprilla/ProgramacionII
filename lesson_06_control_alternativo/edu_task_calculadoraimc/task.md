@@ -2,7 +2,7 @@
 
 El **Índice de Masa Corporal (IMC)** se calcula dividiendo el peso (en kg) entre la altura al cuadrado (en metros). Es una referencia rápida que usan los nutricionistas, por ejemplo en los centros de salud de Panamá, para clasificar el estado nutricional de una persona.
 
-Implementa `evaluar_imc(peso, altura)` para que devuelva un cadena de texto con la categoría correcta:
+Implementa `evaluar_imc(peso, altura)` para que devuelva una cadena de texto con la categoría correcta:
 
 | IMC | Categoría |
 |---|---|

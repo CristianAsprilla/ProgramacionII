@@ -10,7 +10,7 @@ desde la consola y muestra un saludo con formato.
 3. Imprimir un saludo con el formato:
 
 ```
-¡Hola <nombre>! tienes <edad> años.
+¡Hola <nombre>! Tienes <edad> años.
 ```
 
 ## Ejemplo de ejecución
@@ -25,14 +25,14 @@ María
 La salida debe ser:
 
 ```
-¡Hola María! tienes 17 años.
+¡Hola María! Tienes 17 años.
 ```
 
 ## Pistas
 
-- Para leer un cadena de texto: `input()`.
+- Para leer una cadena de texto: `input()`.
 - Para leer un entero: `int(input())`.
-- Para el formato: usa una f-string como `f"¡Hola {nombre}! tienes {edad} años."`.
+- Para el formato: usa una f-string como `f"¡Hola {nombre}! Tienes {edad} años."`.
 
 ## ¿Cómo probar?
 

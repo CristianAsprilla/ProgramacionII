@@ -4,7 +4,7 @@ En esta actividad vas a clasificar lenguajes de programación según su año de 
 
 ## Objetivo
 
-Implementa la función `categoria_por_ano(ano)` que retorna un cadena de texto según estas reglas:
+Implementa la función `categoria_por_ano(ano)` que retorna una cadena de texto según estas reglas:
 
 | Rango | Categoría |
 |-------|-----------|
