@@ -2,7 +2,7 @@
 
 ## Estado al 24 de diciembre de 2026
 
-El trabajo local está verificado y organizado en commits en la rama `chore/programacion-ii-cierre`, creada desde `main` en `80c9c6c`. **No se ha publicado nada**: la rama no se subió, no se creó el repositorio de distribución y no se envió la actualización a Marketplace.
+El trabajo local está verificado y organizado en commits en la rama `chore/programacion-ii-cierre`, creada desde `main` en `80c9c6c`. La rama está en GitHub y su revisión se sigue en el [PR 1](https://github.com/CristianAsprilla/ProgramacionII/pull/1) hacia `main`. Los paquetes **no se han publicado**: falta crear el repositorio de distribución y enviar la actualización a Marketplace.
 
 ### Archivos de la entrega
 
@@ -18,7 +18,7 @@ Se generan en el equipo de autor y quedan fuera de Git.
 
 ### Qué falta
 
-1. Aprobar el nombre de la rama y subirla. El remoto es público.
+1. Revisar y fusionar el PR 1. El repositorio no tiene comprobaciones automáticas.
 2. Crear o elegir el repositorio de distribución y publicar los paquetes, salvo el reservado.
 3. Recorrer el ZIP nuevo en la interfaz de PyCharm: **Check** con respuesta incorrecta y correcta, un cuestionario y los diagramas en tema claro y oscuro. La importación solo se probó por línea de comandos.
 4. Enviar la actualización de la ficha 37186 y confirmar que se recibió.
