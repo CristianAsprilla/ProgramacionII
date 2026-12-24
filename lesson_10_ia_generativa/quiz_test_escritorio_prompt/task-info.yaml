@@ -1,13 +1,13 @@
 type: choice
 is_multiple_choice: false
 options:
-  - text: "Pedir solo 'haz una función' sin contexto."
+  - text: "Pedir solo 'haz una funci&oacute;n' sin contexto."
     is_correct: false
-  - text: "Pedir 'haz una función que sume dos números y retorne el resultado'."
+  - text: "Pedir 'haz una funci&oacute;n que sume dos n&uacute;meros y retorne el resultado'."
     is_correct: true
-  - text: Copiar el código de Stack Overflow y pedir que lo arregle.
+  - text: Copiar el c&oacute;digo de Stack Overflow y pedir que lo arregle.
     is_correct: false
-  - text: Escribir todo en mayúsculas porque la IA lee más rápido.
+  - text: Escribir todo en may&uacute;sculas porque la IA lee m&aacute;s r&aacute;pido.
     is_correct: false
 message_correct: "Correcto. Un buen prompt debe ser claro, específico y dar contexto.\
   \ Decir exactamente que quieres (sumar dos números) y que retorne el resultado es\

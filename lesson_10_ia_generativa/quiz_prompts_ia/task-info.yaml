@@ -1,14 +1,14 @@
 type: choice
 is_multiple_choice: false
 options:
-  - text: Haz una función
+  - text: Haz una funci&oacute;n
     is_correct: false
-  - text: "Escribe una función en Python llamada 'sumar' que reciba dos números enteros\
+  - text: "Escribe una funci&oacute;n en Python llamada 'sumar' que reciba dos n&uacute;meros enteros\
       \ (a, b) y retorne su suma. Incluye anotaciones de tipo y un docstring."
     is_correct: true
-  - text: Necesito código en Python
+  - text: Necesito c&oacute;digo en Python
     is_correct: false
-  - text: Cópiame esto de Stack Overflow
+  - text: C&oacute;piame esto de Stack Overflow
     is_correct: false
 message_correct: "Un buen prompt es claro, específico y da contexto. Incluir nombre,\
   \ parámetros, tipo de retorno y documentacion mejora la respuesta."

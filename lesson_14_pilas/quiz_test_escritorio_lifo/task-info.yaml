@@ -7,7 +7,7 @@ options:
     is_correct: false
   - text: '2'
     is_correct: false
-  - text: "Error: pila vacía"
+  - text: "Error: pila vac&iacute;a"
     is_correct: false
 message_correct: "Correcto. En una pila LIFO, pop() quita el último elemento agregado.\
   \ Se apiló 1, luego 2, luego 3. pop() devuelve 3."

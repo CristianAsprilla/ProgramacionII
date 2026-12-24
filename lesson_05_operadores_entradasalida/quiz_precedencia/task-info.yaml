@@ -3,11 +3,11 @@ is_multiple_choice: false
 options:
   - text: "** (potencia)"
     is_correct: true
-  - text: "* (multiplicación)"
+  - text: "* (multiplicaci&oacute;n)"
     is_correct: false
   - text: + (suma)
     is_correct: false
-  - text: = (asignación)
+  - text: = (asignaci&oacute;n)
     is_correct: false
 message_correct: "Correcto. En Python, ** (potencia) tiene la mayor precedencia, seguido\
   \ por *, /, //, %, y luego + y -."

@@ -1,11 +1,11 @@
 type: choice
 is_multiple_choice: false
 options:
-  - text: Confiar siempre en el código que genera la IA porque es muy precisa.
+  - text: Confiar siempre en el c&oacute;digo que genera la IA porque es muy precisa.
     is_correct: false
-  - text: "Revisar, probar y entender el código antes de usarlo en tus proyectos."
+  - text: "Revisar, probar y entender el c&oacute;digo antes de usarlo en tus proyectos."
     is_correct: true
-  - text: Copiar y pegar el código sin verificar para ahorrar tiempo.
+  - text: Copiar y pegar el c&oacute;digo sin verificar para ahorrar tiempo.
     is_correct: false
   - text: Usar la IA solo para tareas que no entiendes en absoluto.
     is_correct: false

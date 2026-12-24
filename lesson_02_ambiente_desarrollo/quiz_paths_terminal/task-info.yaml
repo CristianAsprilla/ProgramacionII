@@ -1,11 +1,11 @@
 type: choice
 is_multiple_choice: false
 options:
-  - text: "Con `pwd` (print working directory)"
+  - text: "Con 'pwd' (print working directory)"
     is_correct: true
-  - text: "Con `whereami`"
+  - text: "Con 'whereami'"
     is_correct: false
-  - text: "Con `dir` (solo Windows)"
+  - text: "Con 'dir' (solo Windows)"
     is_correct: false
   - text: "No se puede, solo lo sabes al iniciar"
     is_correct: false

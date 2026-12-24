@@ -1,11 +1,11 @@
 type: choice
 is_multiple_choice: false
 options:
-  - text: Validar paréntesis balanceados en una expresión.
+  - text: Validar par&eacute;ntesis balanceados en una expresi&oacute;n.
     is_correct: true
   - text: Buscar el mayor elemento de una lista.
     is_correct: false
-  - text: Ordenar alfabéticamente nombres.
+  - text: Ordenar alfab&eacute;ticamente nombres.
     is_correct: false
   - text: Calcular el promedio de notas.
     is_correct: false

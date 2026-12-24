@@ -3,7 +3,7 @@ is_multiple_choice: false
 options:
   - text: "Un archivo .py con funciones, clases y variables que se puede importar."
     is_correct: true
-  - text: Un tipo especial de variable que solo guarda números.
+  - text: Un tipo especial de variable que solo guarda n&uacute;meros.
     is_correct: false
   - text: Una palabra reservada para definir funciones.
     is_correct: false

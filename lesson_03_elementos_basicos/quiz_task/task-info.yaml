@@ -1,13 +1,13 @@
 type: choice
 is_multiple_choice: false
 options:
-  - text: "total = 30 (válido, es snake_case en español)."
+  - text: "total = 30 (v&aacute;lido, es snake_case en espa&ntilde;ol)."
     is_correct: true
-  - text: 2do_trimestre = 11 (válido porque empieza con un dígito).
+  - text: 2do_trimestre = 11 (v&aacute;lido porque empieza con un d&iacute;gito).
     is_correct: false
-  - text: "for = 5 (válido, asignas un valor a la palabra 'for')."
+  - text: "for = 5 (v&aacute;lido, asignas un valor a la palabra 'for')."
     is_correct: false
-  - text: class-nota = 90 (válido porque usa un guion como separador).
+  - text: class-nota = 90 (v&aacute;lido porque usa un guion como separador).
     is_correct: false
 message_correct: "¡Correcto! `total = 30` cumple todas las reglas: empieza con letra,\
   \ no es una palabra reservada y usa snake_case. El resto falla por alguna de las\

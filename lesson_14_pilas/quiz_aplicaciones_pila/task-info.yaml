@@ -1,13 +1,13 @@
 type: choice
 is_multiple_choice: false
 options:
-  - text: Cola de impresión de documentos
+  - text: Cola de impresi&oacute;n de documentos
     is_correct: false
   - text: Deshacer (Ctrl+Z) en un editor de texto
     is_correct: true
-  - text: Búsqueda de archivos por nombre
+  - text: B&uacute;squeda de archivos por nombre
     is_correct: false
-  - text: Ordenamiento de números
+  - text: Ordenamiento de n&uacute;meros
     is_correct: false
 message_correct: Ctrl+Z usa una pila para recordar las acciones y desapilarlas en
   orden inverso (LIFO).

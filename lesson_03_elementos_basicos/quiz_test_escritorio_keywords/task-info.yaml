@@ -5,9 +5,9 @@ options:
     is_correct: false
   - text: "SyntaxError: '=' en vez de '=='."
     is_correct: true
-  - text: "Imprime 'adiós' porque 5 no es igual a 3."
+  - text: "Imprime 'adi&oacute;s' porque 5 no es igual a 3."
     is_correct: false
-  - text: "Imprime 'hola' porque la condición es verdadera."
+  - text: "Imprime 'hola' porque la condici&oacute;n es verdadera."
     is_correct: false
 message_correct: "Correcto. En Python, 'if x = 3' genera SyntaxError porque el operador\
   \ de asignación '=' no se puede usar en una condición. Para comparar se usa '=='\

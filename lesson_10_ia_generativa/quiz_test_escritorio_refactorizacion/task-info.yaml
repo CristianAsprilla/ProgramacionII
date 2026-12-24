@@ -1,11 +1,11 @@
 type: choice
 is_multiple_choice: false
 options:
-  - text: Extraer el calculo a una función llamada calcular_total().
+  - text: Extraer el c&aacute;lculo a una funci&oacute;n llamada calcular_total().
     is_correct: true
-  - text: "Dejar el código como está, funciona bien."
+  - text: "Dejar el c&oacute;digo como est&aacute;, funciona bien."
     is_correct: false
-  - text: Agregar más comentarios para explicarlo.
+  - text: Agregar m&aacute;s comentarios para explicarlo.
     is_correct: false
   - text: Convertir todas las variables a globales.
     is_correct: false

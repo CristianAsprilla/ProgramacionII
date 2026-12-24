@@ -5,7 +5,7 @@ options:
     is_correct: true
   - text: Usar nombres cortos de una letra para todo.
     is_correct: false
-  - text: Mezclar mayúsculas y minúsculas sin reglas.
+  - text: Mezclar may&uacute;sculas y min&uacute;sculas sin reglas.
     is_correct: false
   - text: Usar el mismo nombre para todas las variables.
     is_correct: false

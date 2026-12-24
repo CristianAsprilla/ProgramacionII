@@ -1,12 +1,12 @@
 type: choice
 is_multiple_choice: false
 options:
-  - text: "Las listas se acceden por índice numérico (0, 1, 2...); los diccionarios\
+  - text: "Las listas se acceden por &iacute;ndice num&eacute;rico (0, 1, 2...); los diccionarios\
       \ por claves (nombres)."
     is_correct: true
   - text: Las listas y los diccionarios son exactamente lo mismo en Python.
     is_correct: false
-  - text: "Los diccionarios solo pueden guardar números, no strings."
+  - text: "Los diccionarios solo pueden guardar n&uacute;meros, no strings."
     is_correct: false
   - text: Las listas permiten acceso O(1); los diccionarios solo O(n).
     is_correct: false

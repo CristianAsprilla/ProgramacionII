@@ -3,7 +3,7 @@ is_multiple_choice: false
 options:
   - text: '11'
     is_correct: false
-  - text: "Programación II\nPendiente\n['curso', 'grado', 'activo']"
+  - text: "Tres l&iacute;neas: Programaci&oacute;n II, luego Pendiente y al final ['curso', 'grado', 'activo']"
     is_correct: true
   - text: "'curso'"
     is_correct: false

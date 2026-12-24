@@ -1,9 +1,9 @@
 type: choice
 is_multiple_choice: false
 options:
-  - text: Cuando la condición del bucle nunca se vuelve False.
+  - text: Cuando la condici&oacute;n del bucle nunca se vuelve False.
     is_correct: true
-  - text: Cuando el bucle tiene más de 100 iteraciones.
+  - text: Cuando el bucle tiene m&aacute;s de 100 iteraciones.
     is_correct: false
   - text: "Cuando se olvida el 'print' dentro del bucle."
     is_correct: false

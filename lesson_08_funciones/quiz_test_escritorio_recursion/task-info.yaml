@@ -7,7 +7,7 @@ options:
     is_correct: false
   - text: '1'
     is_correct: false
-  - text: "Error: recursión infinita"
+  - text: "Error: recursi&oacute;n infinita"
     is_correct: false
 message_correct: "Correcto. factorial(5) = 5 * factorial(4) = 5 * 4 * 3 * 2 * 1 =\
   \ 120. La recursión se detiene cuando n es 0 o 1."

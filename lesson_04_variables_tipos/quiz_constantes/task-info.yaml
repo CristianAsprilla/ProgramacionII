@@ -1,11 +1,11 @@
 type: choice
 is_multiple_choice: false
 options:
-  - text: Se escriben en MAYUSCULAS_CON_GUION_BAJO por convención.
+  - text: Se escriben en MAYUSCULAS_CON_GUION_BAJO por convenci&oacute;n.
     is_correct: true
   - text: Se escriben en camelCase como las variables normales.
     is_correct: false
-  - text: Se escriben con la primera letra mayúscula (PascalCase).
+  - text: Se escriben con la primera letra may&uacute;scula (PascalCase).
     is_correct: false
   - text: Python no permite definir constantes.
     is_correct: false

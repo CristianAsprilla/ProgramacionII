@@ -1,13 +1,13 @@
 type: choice
 is_multiple_choice: false
 options:
-  - text: "Con el comando `ls` en Linux/Mac o `dir` en Windows"
+  - text: "Con el comando 'ls' en Linux/Mac o 'dir' en Windows"
     is_correct: true
-  - text: "Con el comando `run` desde la terminal"
+  - text: "Con el comando 'run' desde la terminal"
     is_correct: false
-  - text: "Con el comando `python --list`"
+  - text: "Con el comando 'python --list'"
     is_correct: false
-  - text: Solo desde el explorador de archivos gráfico
+  - text: Solo desde el explorador de archivos gr&aacute;fico
     is_correct: false
 message_correct: "El comando 'ls' (Linux/Mac) y 'dir' (Windows) listan los archivos\
   \ del directorio actual."

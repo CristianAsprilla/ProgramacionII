@@ -5,7 +5,7 @@ options:
     is_correct: false
   - text: Acceso solo en horario diurno
     is_correct: true
-  - text: Acceso con acompañante
+  - text: Acceso con acompa&ntilde;ante
     is_correct: false
   - text: Acceso denegado
     is_correct: false

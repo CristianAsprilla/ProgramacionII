@@ -1,13 +1,13 @@
 type: choice
 is_multiple_choice: false
 options:
-  - text: Copiar y entregar código de IA como propio sin entenderlo.
+  - text: Copiar y entregar c&oacute;digo de IA como propio sin entenderlo.
     is_correct: true
-  - text: "Revisar, probar y entender el código antes de usarlo."
+  - text: "Revisar, probar y entender el c&oacute;digo antes de usarlo."
     is_correct: false
   - text: Citar la IA como herramienta cuando sea apropiado.
     is_correct: false
-  - text: Adaptar el código al contexto del problema real.
+  - text: Adaptar el c&oacute;digo al contexto del problema real.
     is_correct: false
 message_correct: "Correcto. Copiar y entregar código sin entenderlo es una práctica\
   \ NO ética con IA. La IA es una herramienta que asiste, no reemplaza tu criterio."
