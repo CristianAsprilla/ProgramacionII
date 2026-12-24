@@ -2,7 +2,7 @@
 
 ## Estado al 24 de diciembre de 2026
 
-El trabajo local está verificado y organizado en commits en la rama `chore/programacion-ii-cierre`, creada desde `main` en `80c9c6c`. La rama está en GitHub y su revisión se sigue en el [PR 1](https://github.com/CristianAsprilla/ProgramacionII/pull/1) hacia `main`. Los paquetes **no se han publicado**: falta crear el repositorio de distribución y enviar la actualización a Marketplace.
+El trabajo local está verificado y organizado en commits en la rama `chore/programacion-ii-cierre`, creada desde `main` en `80c9c6c`. La rama está en GitHub y su revisión se sigue en el [PR 1](https://github.com/CristianAsprilla/ProgramacionII/pull/1) hacia `main`. Los tres paquetes compartibles están en la versión preliminar [v2026.12.24](https://github.com/CristianAsprilla/programacion-ii-curso/releases/tag/v2026.12.24) de `programacion-ii-curso`, un repositorio **privado** por ahora. El paquete reservado no se subió. Falta enviar la actualización a Marketplace.
 
 ### Archivos de la entrega
 
@@ -19,7 +19,7 @@ Se generan en el equipo de autor y quedan fuera de Git.
 ### Qué falta
 
 1. Revisar y fusionar el PR 1. El repositorio no tiene comprobaciones automáticas.
-2. Crear o elegir el repositorio de distribución y publicar los paquetes, salvo el reservado.
+2. Hacer público `programacion-ii-curso` y quitar la marca de versión preliminar después de los pasos 3 y 5. Mientras sea privado, solo descargan los colaboradores invitados.
 3. Recorrer el ZIP nuevo en la interfaz de PyCharm: **Check** con respuesta incorrecta y correcta, un cuestionario y los diagramas en tema claro y oscuro. La importación solo se probó por línea de comandos.
 4. Enviar la actualización de la ficha 37186 y confirmar que se recibió.
 5. Hacer el piloto en un equipo del colegio.
@@ -123,8 +123,8 @@ El 24 de diciembre se probó con nueve entregas ficticias y con las 106 solucion
 | Revisión editorial y visual | Marcadores, cuestionarios y consignas corregidos. Se agregó el diagrama ausente de la lección 3 | Ver los diagramas en la interfaz de PyCharm |
 | Presentaciones | Cuatro PDF compilados y revisados, con [notas docentes](presentaciones/NOTAS_DOCENTES.md) | Nada pendiente |
 | Evaluación | Planilla sincronizada, edición pública sin claves y corrector probado | Probarlo con un docente |
-| Paquetes | Extraídos en carpetas limpias, con enlaces, pruebas e instalación comprobados | Publicarlos |
-| Repositorio de distribución | Nombre considerado: `programacion-ii-curso` | Autorizar y crear el destino |
+| Paquetes | Extraídos en carpetas limpias, con enlaces, pruebas e instalación comprobados. Publicados en el repositorio privado, salvo el reservado | Nada pendiente |
+| Repositorio de distribución | `programacion-ii-curso` creado como privado, con la versión v2026.12.24 | Hacerlo público después de las pruebas |
 | JetBrains Marketplace | Ficha **37186**, versión inicial enviada | Actualizar la ficha y confirmar la recepción |
 | Piloto escolar | USB preparada con el piloto anterior | Copiar el ZIP nuevo y probar en el colegio |
 

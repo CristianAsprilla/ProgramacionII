@@ -101,4 +101,4 @@ Al cerrar cada sesión, registrar la unidad o entregable, qué se modificó, la 
 - La validación nativa de JetBrains Academy aprobó las 106 actividades de programación. No responde cuestionarios, así que esos quedan para la revisión en la interfaz.
 - `herramientas/empaquetar_docente.py` crea el paquete docente público y el reservado.
 
-Falta probar el ZIP nuevo en la interfaz de PyCharm y en un equipo del colegio, publicar los paquetes y enviar la actualización a Marketplace.
+Falta probar el ZIP nuevo en la interfaz de PyCharm y en un equipo del colegio, hacer público el repositorio de distribución `programacion-ii-curso` y enviar la actualización a Marketplace.
