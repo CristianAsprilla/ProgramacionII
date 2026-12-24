@@ -11,7 +11,7 @@ EVALUACION = "outputs/programacionii-evaluacion"
 
 # La lista es explícita para que un archivo nuevo no se publique por accidente.
 PUBLICO = (
-    "README.md", "INICIO.md", "LICENSE", "COLABORADORES.md", ".python-version", "pyproject.toml",
+    "README.md", "Plan Anual*.docx", "INICIO.md", "LICENSE", "COLABORADORES.md", ".python-version", "pyproject.toml",
     "uv.lock", "course-info.yaml", "docs/COBERTURA_MEDUCA.md", "docs/EVALUACION_DOCENTE.md",
     "docs/INSTALACION_LABORATORIO.md", "docs/presentaciones/*.md", "docs/presentaciones/*.tex",
     "docs/presentaciones/*.svg", "docs/presentaciones/ejemplos/*.py",
