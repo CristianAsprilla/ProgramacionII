@@ -8,6 +8,8 @@
 **/lesson-remote-info.yaml
 
 # Python
+.venv/
+.venv-*/
 __pycache__/
 *.py[cod]
 *$py.class
@@ -15,3 +17,12 @@ __pycache__/
 
 # Distribution
 *.zip
+
+# Material docente reservado y salidas generadas: este repositorio es público
+/docs/soluciones_autor/*.patch
+/outputs/
+/course-remote-info.yaml
+
+# Restos de una ejecución de PyCharm por línea de comandos
+/--archive=/
+/--output=/
