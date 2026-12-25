@@ -12,10 +12,10 @@ class TestPrimos(unittest.TestCase):
             self.assertFalse(es_primo(n), f"se esperaba que {n} NO fuera primo")
 
     def test_lista_primos(self):
-        self.assertEqual(lista_primos(1), [])
-        self.assertEqual(lista_primos(2), [2])
-        self.assertEqual(lista_primos(10), [2, 3, 5, 7])
-        self.assertEqual(lista_primos(30), [2, 3, 5, 7, 11, 13, 17, 19, 23, 29])
+        self.assertEqual([], lista_primos(1))
+        self.assertEqual([2], lista_primos(2))
+        self.assertEqual([2, 3, 5, 7], lista_primos(10))
+        self.assertEqual([2, 3, 5, 7, 11, 13, 17, 19, 23, 29], lista_primos(30))
 
 
 if __name__ == "__main__":

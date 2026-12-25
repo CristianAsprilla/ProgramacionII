@@ -5,19 +5,19 @@ from main import factorial_modular
 class TestFactorialModular(unittest.TestCase):
 
     def test_cero(self):
-        self.assertEqual(factorial_modular(0), 1)
+        self.assertEqual(1, factorial_modular(0))
 
     def test_uno(self):
-        self.assertEqual(factorial_modular(1), 1)
+        self.assertEqual(1, factorial_modular(1))
 
     def test_dos(self):
-        self.assertEqual(factorial_modular(2), 2)
+        self.assertEqual(2, factorial_modular(2))
 
     def test_tres(self):
-        self.assertEqual(factorial_modular(3), 6)
+        self.assertEqual(6, factorial_modular(3))
 
     def test_cinco(self):
-        self.assertEqual(factorial_modular(5), 120)
+        self.assertEqual(120, factorial_modular(5))
 
     def test_diez(self):
-        self.assertEqual(factorial_modular(10), 3628800)
+        self.assertEqual(3628800, factorial_modular(10))

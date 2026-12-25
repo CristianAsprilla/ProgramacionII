@@ -53,4 +53,4 @@ Devuelve un `str` listo para imprimir:
 
 ## ¿Cómo probar?
 
-Hacé clic en **Check** y verifica que pasan los 4 tests.
+Haz clic en **Check** y comprueba que pasan las pruebas.

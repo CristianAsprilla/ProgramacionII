@@ -4,8 +4,8 @@ files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 216
-        length: 49
+      - offset: 220
+        length: 45
         placeholder_text: "# TODO: calcula la suma de 1 a n con un bucle"
   - name: tests/test.py
     visible: true

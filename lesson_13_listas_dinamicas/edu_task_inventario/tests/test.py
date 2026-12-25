@@ -18,25 +18,25 @@ class PruebasInventario(unittest.TestCase):
 
     def test_agregar_y_stock(self):
         agregar_producto("Cuaderno", 2.50, 30)
-        self.assertEqual(stock_actual("Cuaderno"), 30)
-        self.assertEqual(len(inventario), 1)
+        self.assertEqual(30, stock_actual("Cuaderno"))
+        self.assertEqual(1, len(inventario))
 
     def test_agregar_duplicado_actualiza(self):
         agregar_producto("Cuaderno", 2.50, 30)
         agregar_producto("Cuaderno", 2.75, 50)
-        self.assertEqual(len(inventario), 1)
-        self.assertEqual(stock_actual("Cuaderno"), 50)
-        self.assertEqual(inventario[0]["precio"], 2.75)
+        self.assertEqual(1, len(inventario))
+        self.assertEqual(50, stock_actual("Cuaderno"))
+        self.assertEqual(2.75, inventario[0]["precio"])
 
     def test_vender_ok(self):
         agregar_producto("Lápiz", 0.50, 100)
         self.assertTrue(vender("Lápiz", 10))
-        self.assertEqual(stock_actual("Lápiz"), 90)
+        self.assertEqual(90, stock_actual("Lápiz"))
 
     def test_vender_sin_stock(self):
         agregar_producto("Goma", 0.75, 5)
         self.assertFalse(vender("Goma", 10))
-        self.assertEqual(stock_actual("Goma"), 5)
+        self.assertEqual(5, stock_actual("Goma"))
 
     def test_vender_inexistente(self):
         self.assertFalse(vender("Nada", 1))
@@ -48,4 +48,4 @@ class PruebasInventario(unittest.TestCase):
         agregar_producto("Regla", 1.00, 20)
         listado = listar_inventario()
         listado.clear()
-        self.assertEqual(len(inventario), 1)
+        self.assertEqual(1, len(inventario))

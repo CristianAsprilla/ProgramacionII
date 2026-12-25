@@ -10,6 +10,6 @@ Los **colegios de Panamá** evalúan con una escala de **1.0 a 5.0**, donde **3.
 | `3.0 ≤ nota < 3.5` | `"Mínimo aprobatorio"` |
 | `nota < 3.0` | `"Reprobado"` |
 
-> Nota: esta función representa la escala del colegio (1.0–5.0). En la universidad la escala es 0–100; si ves ejemplos con ese rango en otro material, son de nivel universitario, no del Bachillerato Tecnico.
+> Nota: esta función representa la escala del colegio (1.0–5.0). En la universidad la escala es 0–100; si ves ejemplos con ese rango en otro material, son de nivel universitario, no del Bachillerato Técnico.
 
-Conserva la validación: una nota fuera del rango 1.0–5.0 debe lanzar `ValueError("La nota debe estar entre 1.0 y 5.0")`.
+Valida la nota. Si está fuera del rango 1.0–5.0, lanza `ValueError("La nota debe estar entre 1.0 y 5.0")`.

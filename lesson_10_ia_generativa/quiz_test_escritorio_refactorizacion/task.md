@@ -1,8 +1,8 @@
-# Quiz de escritorio: refactorizacion
+# Quiz de escritorio: refactorización
 
 ## Pregunta
 
-Observa este codigo redundante:
+Observa este código redundante:
 
 ```python
 precio1 = 100
@@ -15,8 +15,8 @@ otro_total = (50 + 30 + 20) * 1.07
 print(otro_total)
 ```
 
-¿Cual es la mejor forma de refactorizarlo?
+¿Cuál es la mejor forma de refactorizarlo?
 
 ## Pista
 
-La refactorizacion busca hacer el codigo mas legible y mantenible. Extraer logica repetida a una funcion nombrada es la mejor practica.
+La refactorización busca hacer el código más legible y mantenible. Extraer lógica repetida a una función nombrada es la mejor práctica.

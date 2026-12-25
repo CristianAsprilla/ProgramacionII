@@ -8,6 +8,6 @@ Implementá `fibonacci_recursivo(n)` siguiendo esa definición:
 - `fibonacci_recursivo(1)` debe devolver `1`.
 - Para `n >= 2`, debe devolver la suma de los dos términos anteriores.
 
-Mantén la validación: un `n` negativo debe lanzar `ValueError("N debe ser no negativo")`.
+Si `n` es negativo, lanza `ValueError("N debe ser no negativo")`.
 
 > Tip: revisa primero el caso base para `0` y `1`; sin esa condición, la recursión nunca termina.

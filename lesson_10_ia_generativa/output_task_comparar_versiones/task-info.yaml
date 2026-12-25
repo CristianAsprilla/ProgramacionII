@@ -1,12 +1,12 @@
 type: output
-custom_name: "Reto: comparar dos versiones de codigo"
+custom_name: "Reto: comparar dos versiones de código"
 files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 90
-        length: 68
-        placeholder_text: "# TODO: lee dos versiones de codigo (separadas por linea vacia),"
+      - offset: 31
+        length: 48
+        placeholder_text: "# TODO: lee ambas versiones y compara sus líneas"
   - name: tests/output.txt
     visible: true
   - name: tests/input.txt

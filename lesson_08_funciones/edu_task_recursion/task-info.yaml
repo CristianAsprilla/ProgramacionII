@@ -1,11 +1,11 @@
 type: edu
-custom_name: "Fibonacci con recursión"
+custom_name: Fibonacci con recursión
 files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 412
-        length: 72
+      - offset: 416
+        length: 68
         placeholder_text: "# TODO: implementa la versión recursiva (caso base + caso recursivo)"
   - name: tests/test.py
     visible: true

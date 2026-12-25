@@ -5,7 +5,7 @@
 
 ## ¿Cómo funciona una pila?
 
-Pensá en una pila de platos: el último que apilás es el primero que sacás.
+Piensa en una pila de platos. El último que apilas es el primero que sacas.
 En Python, una **lista** funciona perfectamente como pila si usas solo dos
 operaciones:
 
@@ -53,10 +53,10 @@ estaba vacía.
 
 - Para la operación "agregar", al deshacer usa `del catalogo[nombre]` o
   `catalogo.pop(nombre)`.
-- Para "actualizar", simplemente aplicá el delta opuesto: si guardaste
-  `delta=-5`, al deshacer sumá `5` al stock.
-- Usá `match/case` o `if/elif` para distinguir el tipo de operación.
+- Para «actualizar», aplica el delta opuesto. Si guardaste
+  `delta=-5`, al deshacer suma `5` al stock.
+- Usa `match/case` o `if/elif` para distinguir el tipo de operación.
 
 ## ¿Cómo probar?
 
-Hacé clic en **Check** y verifica que pasan los 5 tests.
+Haz clic en **Check** y comprueba que pasan las seis pruebas.

@@ -36,7 +36,8 @@ Elige una opción: 5
 
 ## Los pasos del proyecto
 
-El proyecto se divide en **tres pasos**:
+Los tres primeros pasos construyen el menú con ejemplos de calificaciones
+en una escala de 0 a 100.
 
 1. **Paso 1**: implementarás las funciones para **agregar notas** y **mostrar
    la lista de notas**.
@@ -45,6 +46,10 @@ El proyecto se divide en **tres pasos**:
 3. **Paso 3**: armarás el **menú principal** que conecta todo con un `while`
    y un `match`.
 
-El código que escribiste en pasos anteriores se mantiene para los siguientes.
+Los pasos 4 y 5 añaden ordenamiento y búsqueda. El paso 6 usa la escala de
+1.0 a 5.0 para practicar la clasificación del desempeño con los rangos del
+enunciado. El paso 7 practica la lectura y escritura en un archivo.
+
+Al integrar el menú, importarás funciones que escribiste en los pasos anteriores.
 
 ¡Empecemos!

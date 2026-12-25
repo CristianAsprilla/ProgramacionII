@@ -1,14 +1,14 @@
 type: edu
-custom_name: "Funciones de geometría y conversión de temperatura"
+custom_name: Funciones de geometría y conversión de temperatura
 files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 275
-        length: 65
+      - offset: 279
+        length: 61
         placeholder_text: "# TODO: devuelve π × radio² (importa math o usa la constante)"
-      - offset: 636
-        length: 64
+      - offset: 640
+        length: 60
         placeholder_text: "# TODO: aplica la fórmula y devuelve el resultado en Celsius"
   - name: tests/test.py
     visible: true

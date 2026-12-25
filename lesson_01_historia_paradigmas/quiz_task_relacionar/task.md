@@ -1,10 +1,10 @@
-# Quiz: creadores de lenguajes
+# Cuestionario: creadores de lenguajes
 
-En esta leccion viste que cada lenguaje de programacion tiene un creador o equipo detras. Vamos a relacionar lenguajes con sus creadores.
+En esta lección viste que cada lenguaje de programación tiene un creador o equipo detrás. Vamos a relacionar lenguajes con sus creadores.
 
 ## Pregunta
 
-¿Quien creo el lenguaje **C**?
+¿Quién creó el lenguaje **C**?
 
 ## Pista
 

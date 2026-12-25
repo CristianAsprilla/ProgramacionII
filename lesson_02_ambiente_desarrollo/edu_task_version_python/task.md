@@ -1,6 +1,6 @@
-# Ejercicio: verificar version de Python
+# Ejercicio: verificar versión de Python
 
-El curso usa caracteristicas de Python 3.10 o superior (como `match/case`). Por eso, es importante poder verificar si la version instalada es compatible.
+Python 3.10 introdujo `match/case`. En este ejercicio usarás esa versión como umbral para practicar comparaciones. En el laboratorio, el curso usa Python 3.15.
 
 ## Objetivo
 
@@ -26,6 +26,6 @@ True
 - Compara: `(major, minor) >= (3, 10)`.
 - Para Python 2, major es 2.
 
-## ¿Como probar?
+## ¿Cómo probar?
 
-Hace clic en **Check** y verifica que los 6 tests pasen.
+Haz clic en **Check** y verifica que las 6 pruebas pasen.

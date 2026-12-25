@@ -1,8 +1,8 @@
-# Quiz de escritorio: bucle while
+# Prueba de escritorio: bucle while
 
 ## Pregunta
 
-¿Que imprime este codigo?
+¿Qué imprime este código?
 
 ```python
 x = 1
@@ -13,4 +13,4 @@ while x < 5:
 
 ## Pista
 
-`x` empieza en 1. El bucle imprime `x` y luego incrementa. Continua mientras `x < 5`.
+`x` empieza en 1. El bucle imprime `x` y luego incrementa. Continúa mientras `x < 5`.

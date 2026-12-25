@@ -2,11 +2,8 @@ from geometria import area_circulo, area_rectangulo
 
 
 def resumen_areas(radio: float, base: float, altura: float) -> tuple[float, float]:
-    """Devuelve las áreas de un círculo y un rectángulo."""
-    circulo = area_circulo(radio)
-    rectangulo = area_rectangulo(base, altura)
-    # TODO: implementa los calculos de areas y retorna la tupla (circulo, rectangulo)
-    return circulo, rectangulo
+    # TODO: usa las funciones del módulo y devuelve las dos áreas
+    return 0.0, 0.0
 
 
 if __name__ == "__main__":

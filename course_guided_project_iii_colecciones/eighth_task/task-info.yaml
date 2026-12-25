@@ -4,15 +4,15 @@ files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 259
-        length: 47
+      - offset: 263
+        length: 43
         placeholder_text: "# TODO: retorna los nombres cuyo stock <= 0"
-      - offset: 642
-        length: 83
+      - offset: 646
+        length: 79
         placeholder_text: "# TODO: retorna tuplas (nombre, cantidad) para los que tienen cantidad < minimo"
-      - offset: 1075
-        length: 71
-        placeholder_text: "# TODO: si no hay productos con stock bajo, retorna 'Todo en orden'"
+      - offset: 1079
+        length: 67
+        placeholder_text: "# TODO: si no hay productos con stock bajo, retorna \"Todo en orden\""
   - name: tests/test_task.py
     visible: true
   - name: tests/__init__.py

@@ -10,7 +10,7 @@ Retorna nombres con stock <= 0.
 
 ### `productos_stock_bajo(stock, minimo=5)`
 
-Retorna tuplas (nombre, cantidad) para stock < minimo.
+Retorna tuplas (nombre, cantidad) para stock < mínimo.
 
 ### `alerta_reabastecimiento(stock, minimo=5)`
 
@@ -25,8 +25,8 @@ Reabastecer:
 ## Pistas
 
 - Para el mensaje, usa `"\n".join(f"- {nombre} (stock: {cantidad})" for ...)`.
-- Si la lista de stock bajo esta vacia, retorna "Todo en orden" sin mas.
+- Si la lista de stock bajo está vacía, retorna "Todo en orden" sin más.
 
-## ¿Como probar?
+## ¿Cómo probar?
 
-Hace clic en **Check** y verifica que los 6 tests pasen.
+Haz clic en **Check** y comprueba que pasan las pruebas.

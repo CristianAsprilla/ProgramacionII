@@ -4,8 +4,8 @@ files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 358
-        length: 65
+      - offset: 362
+        length: 61
         placeholder_text: "# TODO: respeta la precedencia: multiplicacion antes que suma"
   - name: tests/test.py
     visible: true

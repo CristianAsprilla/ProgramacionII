@@ -2,7 +2,7 @@
 
 ## Pregunta
 
-¿Que imprime este codigo?
+¿Qué imprime este código?
 
 ```python
 lst = [1, 2, 3]

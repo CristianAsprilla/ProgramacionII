@@ -1,4 +1,4 @@
-# Formateá datos con una f-string
+# Formatea datos con una f-string
 
 Las f-strings permiten combinar texto y valores de variables en una sola salida legible. Vas a usar una ficha sencilla de estudiante, como las que podrías registrar para organizar las notas del curso.
 
@@ -16,7 +16,7 @@ Después imprime exactamente una línea con este formato:
 Nombre: Juan, Edad: 20, Nota: 4.5
 ```
 
-Para la entrada del archivo de pruebas no agregues etiquetas adicionales ni líneas extra. usa una f-string para construir el mensaje.
+Para la entrada del archivo de pruebas no agregues etiquetas adicionales ni líneas extra. Usa una f-string para construir el mensaje.
 
 > 📌 **Escala de notas del colegio:** usamos la escala **1.0 a 5.0**,
 > donde 3.0 es el mínimo aprobatorio. Este ejercicio usa la escala del colegio.

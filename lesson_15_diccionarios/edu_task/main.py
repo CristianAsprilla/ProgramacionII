@@ -1,29 +1,22 @@
 def agregar_contacto(agenda, nombre, telefono):
-    # INICIO DE LA IMPLEMENTACIÓN
-    agenda[nombre] = telefono
-    # FIN DE LA IMPLEMENTACIÓN
+    # TODO: guarda el teléfono asociado al nombre
+    pass
 
 
 def buscar_contacto(agenda, nombre):
-    # INICIO DE LA IMPLEMENTACIÓN
     # TODO: implementa las funciones de la agenda (agregar, eliminar, listar)
-    return agenda.get(nombre)
-    # FIN DE LA IMPLEMENTACIÓN
+    # TODO: consulta el nombre en la agenda
+    return None
 
 
 def eliminar_contacto(agenda, nombre):
-    # INICIO DE LA IMPLEMENTACIÓN
-    if nombre in agenda:
-        agenda.pop(nombre)
-        return True
+    # TODO: elimina el contacto si existe e informa si hubo un cambio
     return False
-    # FIN DE LA IMPLEMENTACIÓN
 
 
 def listar_contactos(agenda):
-    # INICIO DE LA IMPLEMENTACIÓN
-    return sorted(agenda.items())
-    # FIN DE LA IMPLEMENTACIÓN
+    # TODO: devuelve una lista de pares ordenados por nombre
+    return []
 
 
 if __name__ == "__main__":

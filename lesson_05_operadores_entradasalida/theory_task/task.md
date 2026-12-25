@@ -50,7 +50,7 @@ Para comparar, siempre son **dos iguales** `==`.
 
 ## 3. Operadores lógicos
 
-Combinan condiciones y devuelven un `bool`:
+Con operandos booleanos, los operadores lógicos se comportan así:
 
 | Operador | Significado | Ejemplo | Resultado |
 |---|---|---|---|
@@ -65,6 +65,11 @@ puede_entrar = edad >= 18 and tiene_id
 print(puede_entrar) # False
 ```
 
+`and` y `or` evalúan el segundo operando solo si lo necesitan. Con otros
+tipos, pueden devolver el valor de uno de los operandos. Por ejemplo,
+`"" or "Sin nombre"` devuelve el texto `"Sin nombre"`. `not` devuelve
+siempre `True` o `False`.
+
 ## 4. Expresiones
 
 Una **expresión** es cualquier combinación de valores, variables y operadores
@@ -78,11 +83,14 @@ puede_votar = es_mayor and tiene_id # expresión lógica
 
 ## 5. Sentencias de entrada: `input()`
 
-`input()` lee una línea de texto desde la consola. **Siempre devuelve un
-string**, así que si necesitas un número tienes que convertirlo:
+![Entrada: input devuelve el texto 17. Proceso: int lo convierte en entero y se suma 1. Salida: print muestra 18.](flujo_entrada_proceso_salida.png)
+
+Si escribes `19` y sigues el mismo flujo, ¿en qué paso deja de ser texto? ¿Qué número muestra `print()`?
+
+`input()` lee una línea de texto desde la consola. **Siempre devuelve una cadena de texto**. Para usar el dato como número, conviértelo con `int()` o `float()`.
 
 ```python
-nombre = input("¿Cómo te llamás? ") # str
+nombre = input("¿Cómo te llamas? ") # str
 edad = int(input("¿Cuántos años tienes? ")) # int
 altura = float(input("Tu altura en metros: ")) # float
 ```
@@ -115,4 +123,4 @@ imc = peso / (altura ** 2)
 print(f"Tu IMC es {imc:.2f}")
 ```
 
-> En la siguiente tarea vas a implementar **exactamente** este programa.
+> En la siguiente tarea usarás esta fórmula dentro de una función. Trabaja con datos ficticios.

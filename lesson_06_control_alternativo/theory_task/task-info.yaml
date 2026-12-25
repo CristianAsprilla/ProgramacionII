@@ -3,3 +3,9 @@ custom_name: "Decisiones con if, elif, else y match"
 files:
   - name: main.py
     visible: true
+  - name: decision_umbral_dark.png
+    visible: false
+    is_binary: true
+  - name: decision_umbral.png
+    visible: false
+    is_binary: true

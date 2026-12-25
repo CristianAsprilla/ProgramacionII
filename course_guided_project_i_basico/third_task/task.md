@@ -8,7 +8,7 @@ Implementa dos funciones:
 
 ### `leer_nombre()`
 
-Lee el nombre del estudiante y lo devuelve como string.
+Lee el nombre del estudiante y lo devuelve como texto.
 
 ```python
 >>> leer_nombre()
@@ -30,8 +30,8 @@ Cuantos anos tienes? 17
 
 - Usa `input("mensaje: ")` para mostrar un prompt al usuario.
 - Para el nombre: `resultado = input("prompt: "); return resultado.strip()`.
-- Para la edad: `return int(input("prompt: "))` (esto lanza `ValueError` si no es un numero, eso esta bien para este paso).
+- Para la edad: `return int(input("prompt: "))` (esto lanza `ValueError` si no es un número, eso está bien para este paso).
 
-## ¿Como probar?
+## ¿Cómo probar?
 
-Hace clic en **Check** y verifica que los 3 tests pasen.
+Haz clic en **Check**. Las pruebas verifican la lectura y el tipo de dato devuelto.

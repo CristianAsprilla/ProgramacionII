@@ -1,1 +1,16 @@
 /.idea
+/.git
+/.venv
+/.venv-*
+/.coursecreator
+/.agents
+/.codex
+/.aws
+/.remember
+/docs
+/outputs
+/*.docx
+/MARKETPLACE.md
+/herramientas/calificar_lote.py
+/herramientas/empaquetar_piloto.py
+/herramientas/verificar_curso.py

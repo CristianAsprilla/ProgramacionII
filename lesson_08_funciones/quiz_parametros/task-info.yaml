@@ -1,20 +1,20 @@
 type: choice
 is_multiple_choice: false
 options:
-  - text: "buenos dias, Maria / buenas tardes, Juan"
+  - text: 45.0 y luego 40.0
     is_correct: true
-  - text: "Maria, buenos dias / Juan, buenas tardes"
+  - text: 50 y luego 40.0
     is_correct: false
-  - text: buenos dias Maria / buenas tardes Juan
+  - text: 40.0 y luego 45.0
     is_correct: false
-  - text: Error
+  - text: "Error: falta el argumento descuento"
     is_correct: false
-message_correct: "La primera llamada usa el default 'amigo' (no se imprime), solo\
-  \ 'buenos dias, Maria'. La segunda pasa ambos argumentos."
-message_incorrect: "El orden es: primero el parametro 'nombre', despues 'hora'. La\
-  \ primera llamada solo da 'Maria' como nombre."
+message_correct: "Correcto. La primera llamada aplica el descuento predeterminado\
+  \ de 10 % y la segunda lo reemplaza por 20 %."
+message_incorrect: Calcula cada llamada por separado. ¿Qué valor toma descuento cuando
+  la llamada no lo indica?
 files:
   - name: main.py
     visible: true
-custom_name: Parametros predeterminados
+custom_name: Parámetros predeterminados
 local_check: true

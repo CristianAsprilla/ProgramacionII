@@ -1,8 +1,8 @@
-# Quiz de escritorio: f-strings
+# Prueba de escritorio: f-strings
 
 ## Pregunta
 
-¿Que imprime este codigo?
+¿Qué imprime este código?
 
 ```python
 print(f"Edad: {17}")
@@ -10,4 +10,4 @@ print(f"Edad: {17}")
 
 ## Pista
 
-Las f-strings (con la `f` antes del string) **evaluan** expresiones dentro de llaves `{}`. Un numero se convierte a su representacion como string.
+La `f` antes de las comillas indica que Python debe evaluar las expresiones entre llaves `{}` e insertar su valor en la cadena de texto.

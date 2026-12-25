@@ -3,3 +3,9 @@ custom_name: "Teoría: operadores y E/S"
 files:
   - name: main.py
     visible: true
+  - name: flujo_entrada_proceso_salida.png
+    visible: false
+    is_binary: true
+  - name: flujo_entrada_proceso_salida_dark.png
+    visible: false
+    is_binary: true

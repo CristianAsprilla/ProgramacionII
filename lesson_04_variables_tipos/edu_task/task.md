@@ -25,7 +25,7 @@ datos_rectangulo(8.5, 4.2)
 # -> {"area": 35.7, "perimetro": 25.4}
 ```
 
-#### Tests
+#### Pruebas
 
 `tests/test.py` ejecuta casos de prueba con `unittest`. Vas a poder verificar
 tu solución con el botón *Check*.

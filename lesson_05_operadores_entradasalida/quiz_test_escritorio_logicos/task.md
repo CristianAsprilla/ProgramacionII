@@ -1,8 +1,8 @@
-# Quiz de escritorio: not y or
+# Prueba de escritorio: not y or
 
 ## Pregunta
 
-¿Que imprime este codigo?
+¿Qué imprime este código?
 
 ```python
 print(not (True or False))

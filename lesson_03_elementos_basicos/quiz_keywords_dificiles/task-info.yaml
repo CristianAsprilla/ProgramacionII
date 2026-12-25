@@ -10,9 +10,9 @@ options:
   - text: async
     is_correct: false
 message_correct: "Correcto. 'then' NO es una keyword en Python. Python usa bloques\
-  \ con indentacion en lugar de 'then' como otros lenguajes (ej: Pascal, Ruby)."
+  \ con sangría en lugar de 'then' como otros lenguajes (ej: Pascal, Ruby)."
 message_incorrect: "Pista: 'then' se usa en otros lenguajes pero Python no lo necesita:\
-  \ usa indentacion para delimitar bloques."
+  \ usa sangría para delimitar bloques."
 files:
   - name: main.py
     visible: true

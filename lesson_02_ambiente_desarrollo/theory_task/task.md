@@ -1,209 +1,71 @@
-# Lección 2: Ambiente de desarrollo: instalación y configuración de Python
+# Lección 2. Ambiente de desarrollo y primer programa
 
-Antes de escribir programas más serios, necesitamos un **ambiente de desarrollo** en
-nuestra computadora. En esta lección vas a aprender a:
+En esta lección vas a preparar el intérprete de Python, encontrar tu carpeta de trabajo en la terminal y ejecutar tu primer programa.
 
-1. Instalar **Python** en tu sistema operativo.
-2. Elegir un **IDE** (entorno de desarrollo integrado) — te recomendamos **PyCharm** o
- **VS Code**.
-3. Escribir y ejecutar tu **primer programa** en Python.
-4. Trabajar con la **terminal** y el gestor de paquetes **`pip`**.
+## 1. Intérprete, editor y entorno
 
----
+El **intérprete de Python** lee y ejecuta tu programa. **PyCharm** es un entorno de desarrollo integrado (IDE) que reúne el editor, la consola y el depurador. Un **entorno virtual** guarda el intérprete y los paquetes de un proyecto. Así puedes usar la misma configuración que el resto del laboratorio.
 
-## 1. ¿Qué es Python y por qué lo usamos en este curso?
+Las funciones básicas de PyCharm son gratuitas. Los ejercicios del curso usan la biblioteca estándar. [Información sobre PyCharm](https://www.jetbrains.com/help/pycharm/unified-pycharm.html) Con PyCharm, JetBrains Academy y `uv` puedes completar las actividades. Si el equipo del colegio ya está preparado, verifica el entorno antes de instalar algo.
 
-Python es un lenguaje de programación creado por **Guido van Rossum** en 1991. Sus
-dos grandes ventajas son:
+## 2. Prepara el entorno del curso
 
-- **Legibilidad**: el código se lee casi como inglés.
-- **Versatilidad**: sirve para educación, ciencia de datos, automatización, web,
- inteligencia artificial, etc.
+1. Si recibiste el ZIP de fuentes, extráelo y abre la carpeta del curso con **File → Open**. Si recibiste un archivo de curso de JetBrains Academy, usa **My Courses → Open Course from Disk**. Los siguientes pasos se realizan en la carpeta de trabajo del curso.
+2. Abre la ventana **Terminal** de PyCharm. Ubícate en la carpeta que contiene `pyproject.toml` y `.python-version`.
+3. Ejecuta estos comandos. Esta edición del curso fija la rama **Python 3.15**.
 
-> 🐍 En este curso vamos a usar **Python 3.10 o superior**. Asegurate de no instalar
-> Python 2 (ya está obsoleto).
+   ```bash
+   uv sync --locked
+   uv run --locked python --version
+   uv run --locked python herramientas/comprobar_instalacion.py
+   ```
 
----
+   No omitas este paso aunque PyCharm ya haya creado un entorno al abrir el curso, porque puede haber usado otra versión de Python. `uv sync --locked` lo reemplaza por uno con Python 3.15.
 
-## 2. Instalación de Python
+   El segundo comando muestra `Python 3.15.x`, donde `x` identifica la revisión instalada. El último ejecuta tres pruebas y termina con `OK` si el entorno está listo.
 
-### En Windows
+4. Comprueba que **Python Interpreter** en PyCharm apunte a la `.venv` del curso. Si el IDE te pide seleccionar un intérprete, el archivo es `.venv/Scripts/python.exe` en Windows o `.venv/bin/python` en Linux y macOS.
 
-1. Entrá a [python.org/downloads](https://www.python.org/downloads/).
-2. Descargá la última versión estable (3.10+).
-3. **MUY IMPORTANTE**: en la primera pantalla del instalador, marca la casilla
- *“Add Python to PATH”* antes de hacer clic en *Install Now*.
-4. verifica la instalación abriendo una terminal (`cmd` o `PowerShell`) y escribiendo:
+Si `uv` no aparece en la terminal, consulta la [guía oficial de instalación de uv](https://docs.astral.sh/uv/getting-started/installation/) o avisa a quien administra el laboratorio. La primera preparación puede requerir conexión para obtener Python. En equipos ya preparados, puedes usar `uv sync --locked --offline`.
 
-```bash
-python --version
-```
+## 3. Ejecuta tu primer programa
 
-Deberías ver algo como `Python 3.12.4` (el número exacto puede variar).
-
-### En macOS
-
-macOS trae una versión vieja de Python preinstalada, pero te conviene instalar una
-versión nueva. Las dos formas más fáciles:
-
-- **Instalador oficial**: igual que en Windows, desde
- [python.org/downloads](https://www.python.org/downloads/).
-- **Homebrew** (recomendado si ya lo usás):
-
-```bash
-brew install python
-```
-
-### En Linux (Ubuntu / Debian)
-
-Python suele venir preinstalado, pero es mejor instalar la versión oficial:
-
-```bash
-sudo apt update
-sudo apt install python3 python3-pip python3-venv
-```
-
-> 💡 **Tip Panamá**: si vas al laboratorio del colegio y no puedes instalar nada,
-> puedes usar [python.org/shell](https://www.python.org/shell/) para probar
-> fragmentos de código desde el navegador.
-
----
-
-## 3. Elegir un IDE
-
-Un **IDE** (Integrated Development Environment) es el programa donde vas a escribir
-código. Te recomendamos uno de estos dos:
-
-### PyCharm (Community Edition) — recomendado para empezar
-
-- Hecho por JetBrains (la empresa detrás de IntelliJ).
-- Versión **Community** gratuita y de código abierto.
-- Incluye autocompletado, depurador, integración con Git y soporte para Python.
-- Descarga: [jetbrains.com/pycharm/download](https://www.jetbrains.com/pycharm/download/)
-
-### VS Code — liviano y muy popular
-
-- Editor de Microsoft, gratuito y extensible.
-- Instalás la extensión **“Python”** de Microsoft y listo.
-- Descarga: [code.visualstudio.com](https://code.visualstudio.com/)
-
-> 🆚 ¿Cuál elegir? Si nunca programaste, **PyCharm Community** es más amigable.
-> Si quieres algo liviano o ya usás VS Code para otras materias, **VS Code** está perfecto.
-
----
-
-## 4. Tu primer programa: "Hola, mundo"
-
-Una vez que tengas Python instalado y un IDE listo, crea un archivo llamado
-`hola.py` con este contenido:
+En el ejercicio «Ejercicio: primer programa en Python» abre `main.py`. Dentro del bloque indicado, escribe la instrucción de salida:
 
 ```python
-# Mi primer programa en Python
-print("Hola, mundo!")
+print("Hola, mundo")
 ```
 
-### Ejecutarlo desde el IDE
+Usa **Run** para ejecutar el programa y mira el resultado en la consola. Debes ver una sola línea:
 
-En PyCharm: clic derecho sobre el archivo → *Run 'hola'*.
-En VS Code: abre el archivo y presioná el botón ▶️ arriba a la derecha.
+```text
+Hola, mundo
+```
 
-### Ejecutarlo desde la terminal
+Si abriste el curso con JetBrains Academy, pulsa **Check** en el panel **Task**. **Run** ejecuta lo que escribiste y te permite observar la salida. **Check** compara esa salida con la que pide la actividad. Si falla, revisa las mayúsculas, la coma y el espacio antes de volver a comprobar.
 
-abre una terminal en la carpeta donde guardaste `hola.py` y escribí:
+También puedes ejecutar el archivo desde la terminal. Desde la raíz del curso, usa:
 
 ```bash
-python hola.py
+uv run --locked python lesson_02_ambiente_desarrollo/output_task_holamundo/main.py
 ```
 
-Deberías ver en pantalla:
+## 4. Ubícate en la terminal
 
-```
-Hola, mundo!
-```
-
-En algunas computadoras (sobre todo Linux y macOS) puede ser necesario usar
-`python3` en vez de `python`:
-
-```bash
-python3 hola.py
-```
-
----
-
-## 5. La terminal y `pip`
-
-### Comandos básicos de terminal
-
-| Acción | Windows (cmd) | macOS / Linux |
-|---|---|---|
-| Ver carpeta actual | `cd` | `pwd` |
+| Acción | Windows (PowerShell) | Linux o macOS |
+| --- | --- | --- |
+| Ver la carpeta actual | `Get-Location` | `pwd` |
 | Listar archivos | `dir` | `ls` |
-| Cambiar de carpeta | `cd Carpeta` | `cd Carpeta` |
-| Crear carpeta | `mkdir nueva` | `mkdir nueva` |
+| Entrar en una carpeta | `cd carpeta` | `cd carpeta` |
+| Crear una carpeta | `mkdir nueva` | `mkdir nueva` |
 
-No te preocupes si nunca usaste la terminal: la vamos a usar poco a poco, sobre
-todo para instalar paquetes.
+Si un comando dice que no encuentra el archivo, comprueba primero en qué carpeta estás. `cd ..` sube al directorio anterior. Escribe entre comillas una ruta que contiene espacios.
 
-### ¿Qué es `pip`?
+## 5. Qué hacen uv y pip
 
-`pip` es el **gestor de paquetes** de Python. Te permite instalar librerías extra
-hechas por la comunidad. Viene incluido cuando instalás Python desde
-[python.org](https://www.python.org/).
+`uv` prepara el entorno, usa la versión de Python fijada por el curso y registra las dependencias en `uv.lock`. `pip` sirve para instalar paquetes de Python en proyectos que usan ese gestor. En las actividades de esta edición no necesitas instalar paquetes adicionales.
 
-Por ejemplo, para instalar la librería `requests` (útil para hacer pedidos a
-servidores web):
+Python 3.10 introdujo `match/case`. En las actividades de versiones verás ese número como ejemplo de un mínimo de compatibilidad. Para ejecutar el curso en tu laboratorio, usa el entorno Python 3.15 descrito arriba.
 
-```bash
-pip install requests
-```
-
-Para ver qué tienes instalado:
-
-```bash
-pip list
-```
-
-### Ambientes virtuales (venv)
-
-Cuando un proyecto crece, es buena práctica aislar sus dependencias en un
-**ambiente virtual**. Se crean con:
-
-```bash
-python -m venv mi_entorno
-```
-
-En esta materia todavía no los vamos a usar mucho, pero es bueno que sepas que
-existen. Los retomaremos más adelante.
-
----
-
-## 6. Verificar tu instalación
-
-Antes de seguir, abre una terminal y ejecuta estos comandos para verificar que
-todo esté en orden:
-
-```bash
-python --version
-pip --version
-```
-
-Si ambos responden con un número de versión, tu ambiente está listo. En la próxima
-actividad (un *output task*) vas a escribir un programa que muestre información
-sobre tu instalación de Python usando el módulo `sys`.
-
----
-
-### 📚 Para profundizar
-
-- [Tutorial oficial de Python (en español)](https://docs.python.org/es/3/tutorial/index.html)
-- [Guía de instalación oficial](https://wiki.python.org/moin/BeginnersGuide)
-- [PyCharm Community Edition](https://www.jetbrains.com/pycharm/download/)
-- [Visual Studio Code](https://code.visualstudio.com/)
-
-<div class="hint" title="¿Qué archivos puedes ver?">
-
-En esta lección teórica todos los archivos del proyecto están disponibles para
-examinar. En lecciones prácticas vas a ver menos archivos porque algunos
-contendrán los tests del ejercicio.
-
-</div>
+- [Descarga de PyCharm](https://www.jetbrains.com/pycharm/download/)
+- [Tutorial oficial de Python en español](https://docs.python.org/es/3/tutorial/index.html)

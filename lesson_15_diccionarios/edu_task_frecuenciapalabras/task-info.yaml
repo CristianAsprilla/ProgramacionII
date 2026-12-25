@@ -4,9 +4,9 @@ files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 271
-        length: 79
-        placeholder_text: "# TODO: divide el texto en palabras y cuenta cuantas veces aparece cada una"
+      - offset: 116
+        length: 50
+        placeholder_text: "# TODO: recorre las palabras y actualiza su conteo"
   - name: tests/test.py
     visible: true
   - name: tests/__init__.py

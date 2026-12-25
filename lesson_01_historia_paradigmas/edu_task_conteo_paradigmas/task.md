@@ -1,6 +1,6 @@
 # Ejercicio: contar paradigmas
 
-En esta actividad vas a usar un diccionario para agrupar y contar lenguajes segun su paradigma. Esto es una aplicacion practica de la estructura `dict` que aprendiste en lecciones anteriores.
+En esta actividad vas a usar un diccionario para agrupar y contar lenguajes según su paradigma. Puedes pensar en un diccionario como una tabla que asocia una clave, el nombre del paradigma, con un valor, la cantidad de lenguajes. Verás esta estructura con más detalle en la lección 15.
 
 ## Objetivo
 
@@ -21,9 +21,9 @@ Implementa `contar_paradigmas(lenguajes)` que reciba una lista de tuplas `(nombr
 ## Pistas
 
 - Recorre la lista con `for`.
-- Si el paradigma ya esta en el dict, incrementa; si no, inicializa en 1.
-- Podes usar `dict.get(clave, 0)` para inicializar.
+- Si el paradigma ya está en el diccionario, incrementa su contador. Si aparece por primera vez, inicia el contador en 1.
+- Puedes usar `dict.get(clave, 0)` para inicializar.
 
-## ¿Como probar?
+## ¿Cómo probar?
 
-Hace clic en **Check** y verifica que los 5 tests pasen.
+Haz clic en **Check** y verifica que las 5 pruebas pasen.

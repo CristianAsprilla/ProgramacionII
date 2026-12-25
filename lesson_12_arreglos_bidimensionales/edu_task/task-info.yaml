@@ -4,9 +4,9 @@ files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 192
-        length: 73
-        placeholder_text: "# TODO: implementa la suma de todos los elementos retornando el total"
+      - offset: 41
+        length: 56
+        placeholder_text: "# TODO: recorre la diagonal principal y devuelve su suma"
   - name: tests/test.py
     visible: true
   - name: tests/__init__.py

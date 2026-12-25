@@ -1,6 +1,6 @@
-# Ejercicio: verificar si un numero es primo
+# Ejercicio: verificar si un número es primo
 
-En esta actividad vas a implementar la verificacion clasica de numeros primos, una habilidad fundamental en algoritmos.
+En esta actividad vas a implementar la verificación clásica de números primos, una habilidad fundamental en algoritmos.
 
 ## Objetivo
 
@@ -10,7 +10,7 @@ Implementa `es_primo(n)` que retorne `True` si `n` es primo, `False` en caso con
 
 - 0 y 1 NO son primos.
 - 2 es primo.
-- Un numero es primo si solo es divisible por 1 y por si mismo.
+- Un número es primo si solo es divisible por 1 y por sí mismo.
 
 ## Ejemplos
 
@@ -28,9 +28,9 @@ True
 ## Pistas
 
 - Casos base: n < 2 retorna False, n == 2 retorna True.
-- Para n > 2, verifica que no tenga divisores entre 2 y sqrt(n).
-- Si `n % i == 0` para algun i en ese rango, NO es primo.
+- Para `n > 2`, prueba los divisores desde `2` hasta `math.isqrt(n)`, inclusive.
+- Si `n % i == 0` para algún divisor `i`, devuelve `False`. Si ninguno divide a `n`, devuelve `True`.
 
-## ¿Como probar?
+## ¿Cómo probar?
 
-Hace clic en **Check** y verifica que los 8 tests pasen.
+Haz clic en **Check** y comprueba que pasan las pruebas.

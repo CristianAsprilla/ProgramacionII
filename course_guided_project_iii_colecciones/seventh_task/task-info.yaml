@@ -1,21 +1,23 @@
 type: edu
-custom_name: "Paso 7: estadisticas del catalogo"
+custom_name: "Paso 7: estadísticas del catálogo"
 files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 281
-        length: 42
+      - offset: 285
+        length: 38
         placeholder_text: "# TODO: retorna sum(catalogo.values())"
-      - offset: 575
-        length: 86
-        placeholder_text: "# TODO: si el catalogo esta vacio retorna 0. Si no, retorna valor_total / cantidad"
-      - offset: 888
-        length: 33
+      - offset: 579
+        length: 82
+        placeholder_text: "# TODO: si el catalogo esta vacio retorna 0. Si no, retorna\
+      \ valor_total / cantidad"
+      - offset: 892
+        length: 29
         placeholder_text: "# TODO: retorna len(catalogo)"
-      - offset: 1200
-        length: 97
-        placeholder_text: "# TODO: integra las funciones anteriores. 'mas_caro' y 'mas_barato' son los NOMBRES (strings)"
+      - offset: 1204
+        length: 93
+        placeholder_text: "# TODO: integra las funciones anteriores. 'mas_caro' y 'mas_barato'\
+      \ son los NOMBRES (strings)"
   - name: tests/test_task.py
     visible: true
   - name: tests/__init__.py

@@ -1,0 +1,54 @@
+\documentclass[aspectratio=169,12pt]{beamer}
+\usepackage{graphicx}
+\usepackage{listings}
+\usepackage[spanish,es-nodecimaldot,es-noshorthands]{babel}
+
+\definecolor{tinta}{HTML}{172742}
+\definecolor{azul}{HTML}{2358A5}
+\definecolor{suave}{HTML}{F0F5FC}
+\definecolor{gris}{HTML}{435570}
+
+\usecolortheme{default}
+\setbeamercolor{normal text}{fg=tinta,bg=white}
+\setbeamercolor{structure}{fg=azul}
+\setbeamercolor{frametitle}{fg=tinta}
+\setbeamercolor{block title}{fg=white,bg=azul}
+\setbeamercolor{block body}{fg=tinta,bg=suave}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize items}[circle]
+\setbeamersize{text margin left=9mm,text margin right=9mm}
+\setbeamerfont{frametitle}{size=\LARGE,series=\bfseries}
+\setbeamerfont{block title}{series=\bfseries}
+
+\lstset{language=Python,basicstyle=\ttfamily\large,
+  keywordstyle=\color{azul}\bfseries,backgroundcolor=\color{suave},
+  showstringspaces=false,columns=fullflexible,keepspaces=true,
+  frame=none,framesep=9pt,xleftmargin=9pt,aboveskip=4pt,belowskip=6pt}
+
+\graphicspath{{../../lesson_01_historia_paradigmas/theory_task/}}
+\title{Historia y paradigmas de programación}
+\hypersetup{pdftitle={Historia y paradigmas de programación},pdfsubject={Programación II, lección 1}}
+
+\begin{document}
+
+\begin{frame}[plain]
+  \begin{columns}[c,onlytextwidth]
+    \begin{column}{.50\textwidth}
+      {\large\color{azul}\textbf{Programación II}}\par
+      \vspace{.3cm}
+      {\Huge\bfseries Historia y paradigmas de programación\par}
+      \vspace{.35cm}
+      {\large\color{gris}Undécimo grado\par}
+    \end{column}
+    \begin{column}{.45\textwidth}
+      \includegraphics[width=\linewidth]{guido-van-rossum.jpg}\par
+      \vspace{.08cm}
+      {\scriptsize\color{gris}Guido van Rossum, 2014. Foto de
+        \href{https://commons.wikimedia.org/wiki/File:Guido-portrait-2014.jpg}{Daniel Stroud}.
+        \href{https://creativecommons.org/licenses/by-sa/4.0/}{CC BY-SA 4.0}.}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\input{leccion-01}
+\end{document}

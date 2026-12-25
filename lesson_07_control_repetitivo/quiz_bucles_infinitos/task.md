@@ -1,9 +1,9 @@
-# Quiz: bucles infinitos
+# Cuestionario: bucles infinitos
 
 ## Pregunta
 
-¿Cuando se produce un **bucle infinito** en Python?
+¿Cuándo se produce un **bucle infinito** en Python?
 
 ## Pista
 
-Piensa en un `while(True):` que nunca tiene un `break`: la condicion siempre es `True` y nunca cambia.
+Piensa en un `while(True):` que nunca tiene un `break`: la condición siempre es `True` y nunca cambia.

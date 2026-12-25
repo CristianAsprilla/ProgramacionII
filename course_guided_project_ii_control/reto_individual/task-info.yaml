@@ -1,0 +1,15 @@
+type: edu
+custom_name: "Reto individual: resumen de una jornada"
+files:
+  - name: main.py
+    visible: true
+    placeholders:
+      - offset: 122
+        length: 65
+        placeholder_text: "# TODO: acumula el total y cuenta los días que alcanzan el\
+      \ mínimo"
+  - name: tests/__init__.py
+    visible: true
+    propagatable: false
+  - name: tests/test.py
+    visible: true

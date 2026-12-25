@@ -9,8 +9,8 @@ options:
     is_correct: false
   - text: decimal
     is_correct: false
-message_correct: Cualquier numero con parte decimal es de tipo float en Python.
-message_incorrect: "Los numeros con parte decimal (como 3.14) son float, no int."
+message_correct: Cualquier número con parte decimal es de tipo float en Python.
+message_incorrect: "Los números con parte decimal (como 3.14) son float, no int."
 files:
   - name: main.py
     visible: true

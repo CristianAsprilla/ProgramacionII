@@ -4,8 +4,8 @@ files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 304
-        length: 57
+      - offset: 308
+        length: 53
         placeholder_text: "# TODO: extrae major y minor, retorna True si >= 3.10"
   - name: tests/test.py
     visible: true

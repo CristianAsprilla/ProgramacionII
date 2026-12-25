@@ -4,4 +4,4 @@ Volvamos a la línea de tiempo de la programación para reconocer a una figura f
 
 **¿Quién es considerada la primera programadora de la historia?**
 
-Elige una sola respuesta y recordá quién escribió instrucciones para la máquina analítica de Charles Babbage.
+Elige una sola respuesta y recuerda quién escribió instrucciones para la máquina analítica de Charles Babbage.

@@ -4,8 +4,8 @@ files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 339
-        length: 75
+      - offset: 343
+        length: 71
         placeholder_text: "# TODO: detecta patrones como 'esta funcion...' o 'ahora retornamos...'"
   - name: tests/test.py
     visible: true

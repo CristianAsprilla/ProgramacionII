@@ -1,15 +1,14 @@
 # Programación II — Currículo MEDUCA
 
-[![official project](https://jb.gg/badges/official.svg)](https://confluence.jetbrains.com/display/ALL/JetBrains+on+GitHub)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-Curso de **Programación II** del **Bachillerato Técnico** de Panamá, alineado con la planificación didáctica anual del **MEDUCA** (Ministerio de Educación de Panamá), grado 11°. Apto para cualquier colegio del país.
+Curso en Python para **Programación de Computadoras**, asignatura de **undécimo grado del Bachillerato en Tecnología Informática de Panamá**. El programa de estudio del MEDUCA indica **4 horas de dedicación**.
 
 Este repositorio fue creado a partir del [template oficial de JetBrains Academy](https://github.com/JetBrains-Academy/python-course-template) y personalizado para el programa de la asignatura, con contenidos, ejercicios y ejemplos adaptados al contexto educativo panameño y al currículo del MEDUCA.
 
 ## 📚 Sobre el curso
 
-El curso sigue la planificación oficial del MEDUCA en tres trimestres, con 15 lecciones y 3 proyectos guiados.
+El curso distribuye las cinco áreas del programa del MEDUCA en tres trimestres, con 15 lecciones y 3 proyectos guiados. La [guía de cobertura curricular](docs/COBERTURA_MEDUCA.md) vincula cada área con actividades y evidencias para el aula.
 
 ### Trimestre I — Introducción al lenguaje y estructuras básicas
 1. Historia y paradigmas de los lenguajes de programación.
@@ -24,7 +23,7 @@ El curso sigue la planificación oficial del MEDUCA en tres trimestres, con 15 l
 7. Sentencias repetitivas: `for`, `while`.
 8. Funciones: definición, parámetros y retorno.
 9. Subrutinas y modularización.
-10. (Bonus) IA generativa de código: uso crítico.
+10. Herramientas de IA generativa de código: uso crítico y verificación.
 - **Proyecto Guiado II**: Calculadora de notas con menú.
 
 ### Trimestre III — Arreglos y estructuras de datos abstractas
@@ -34,6 +33,18 @@ El curso sigue la planificación oficial del MEDUCA en tres trimestres, con 15 l
 14. Pilas (LIFO).
 15. Diccionarios.
 - **Proyecto Guiado III**: Sistema de inventario de la tiendita escolar.
+
+## Aprendizaje y evaluación
+
+Las actividades se pueden resolver con la teoría del curso, Python y las
+herramientas de PyCharm. La lección de IA incluye un fragmento para analizar
+sin abrir un asistente.
+
+Cada proyecto cierra con un reto individual que combina código, una traza o
+predicción y una prueba propia. La [guía de evaluación docente](docs/EVALUACION_DOCENTE.md)
+incluye las rúbricas por actividad, la planilla de puntos y el procedimiento
+para calificar archivos Python por lote. Hay [presentaciones por
+trimestre](docs/presentaciones/README.md) con notas para la clase.
 
 ## 🎯 Competencias del MEDUCA trabajadas
 
@@ -47,9 +58,10 @@ El curso sigue la planificación oficial del MEDUCA en tres trimestres, con 15 l
 .
 ├── course-info.yaml                             # Metadata del curso
 ├── README.md                                    # Este archivo
-├── requirements.txt                             # Dependencias de Python
+├── pyproject.toml                               # Configuración del entorno con uv
 ├── Plan Anual - Programación - 11 - 2026.docx  # Planificación didáctica del MEDUCA
-├── PLAN.md                                      # Plan de arquitectura del curso
+├── docs/COBERTURA_MEDUCA.md                     # Guía de cobertura curricular
+├── docs/PLAN.md                                # Plan de arquitectura del curso
 │
 ├── lesson_01_historia_paradigmas/               # Trimestre I
 ├── lesson_02_ambiente_desarrollo/
@@ -104,9 +116,35 @@ lesson_NN_slug/
 
 ## 🚀 Requisitos
 
-- Python 3.10 o superior.
-- PyCharm Educational o el plugin de JetBrains Academy instalado en tu IDE de JetBrains.
-- Ver `requirements.txt` para las dependencias específicas de cada lección.
+- `uv` y una versión de PyCharm compatible con Python 3.15. El archivo
+  `.python-version` fija la rama del curso y `uv.lock` registra el entorno.
+- JetBrains Academy para usar la navegación del curso y el botón **Check**.
+- Las actividades usan la biblioteca estándar de Python.
+
+Desde la raíz del proyecto, prepara la `.venv` y prueba la instalación:
+
+```bash
+uv sync --locked
+uv run --locked python herramientas/comprobar_instalacion.py
+```
+
+En PyCharm, selecciona el intérprete de esa `.venv`. Consulta la [guía de
+inicio](INICIO.md) y la [guía de distribución para el laboratorio](docs/INSTALACION_LABORATORIO.md).
+
+### Ejecutar proyectos guiados desde la terminal
+
+Ejecuta cada paso como módulo desde la carpeta de su proyecto para que Python
+pueda encontrar las funciones de los pasos anteriores. Por ejemplo, para
+probar el menú del segundo proyecto después de completar los pasos 1 a 3:
+
+```bash
+cd course_guided_project_ii_control
+uv run --locked python -m third_task.main
+```
+
+Los ejercicios con `TODO` incluyen código inicial para el estudiante. Usa
+**Check** en JetBrains Academy para recibir retroalimentación mientras los
+completas.
 
 ## 📖 Documentación
 

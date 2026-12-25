@@ -1,6 +1,6 @@
-# TODO: lee el nombre desde stdin y muestra un saludo usando f-string
 if __name__ == '__main__':
-    numero = 0 # lee el número entero desde stdin
+    # TODO: lee el número entero desde stdin
+    numero = 0
     tipo = type(numero).__name__
     doble = numero * 2 # imprime el tipo y el doble del número
     print(f"Tipo: {tipo}")

@@ -1,8 +1,8 @@
-# Quiz de escritorio: append vs insert
+# Quiz de escritorio: `append()` en listas
 
 ## Pregunta
 
-¿Que imprime este codigo?
+¿Qué imprime este código?
 
 ```python
 lst = ["a", "b", "c"]
@@ -12,4 +12,4 @@ print(lst)
 
 ## Pista
 
-`append` agrega al **final**, no al inicio. `lst.append("d")` agrega `"d"` despues de `"c"`.
+`append` agrega al **final**, no al inicio. `lst.append("d")` agrega `"d"` después de `"c"`.

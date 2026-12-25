@@ -20,8 +20,8 @@ def agregar_producto(catalogo, nombre, precio, stock):
     Returns:
         bool: True si se agregó, False si el nombre ya existía.
     """
-    # TODO: si el nombre ya está en el catálogo, devolvé False.
-    # Si no, agrega {"precio": precio, "stock": stock} y devolvé True.
+    # TODO: si el nombre ya está en el catálogo, devuelve False.
+    # Si no, agrega {"precio": precio, "stock": stock} y devuelve True.
     return False
 
 
@@ -31,7 +31,7 @@ def buscar_producto(catalogo, nombre):
     Returns:
         dict | None: diccionario con precio y stock, o None si no existe.
     """
-    # TODO: usa catalogo.get(nombre) y devolvé el resultado.
+    # TODO: usa catalogo.get(nombre) y devuelve el resultado.
     return None
 
 
@@ -46,7 +46,7 @@ def actualizar_stock(catalogo, nombre, cantidad):
     Returns:
         bool: True si se actualizó, False si el producto no existe.
     """
-    # TODO: si el producto no existe, devolvé False. Si existe,
+    # TODO: si el producto no existe, devuelve False. Si existe,
     # modificá catalogo[nombre]["stock"] sumandole 'cantidad'.
     return False
 

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 412" width="900" height="412" role="img">
+  <title>Una decisión cerca del mínimo</title>
+  <rect width="900" height="412" rx="20" fill="#F4F7FC"/>
+  <g font-family="DejaVu Sans,sans-serif" fill="#172742">
+    <text x="38" y="56" font-size="34" font-weight="700">Una decisión cerca del mínimo</text>
+    <text x="38" y="92" font-size="22" fill="#405473">En este ejemplo, el mínimo es 3.0.</text>
+    <polygon points="450,122 637,177 450,232 263,177" fill="#DFEAFB" stroke="#4C6A9A" stroke-width="2"/>
+    <text x="450" y="186" text-anchor="middle" font-size="28" font-weight="700" font-family="DejaVu Sans Mono,monospace">nota &gt;= 3.0</text>
+    <path d="M263 177 H224 V289 M637 177 H677 V289" fill="none" stroke="#1F55A5" stroke-width="3"/>
+    <path d="M215 282 L224 298 L233 282 M668 282 L677 298 L686 282" fill="#1F55A5"/>
+    <g fill="#1F55A5" font-size="23" font-weight="700">
+      <text x="95" y="238">Sí (3.0)</text><text x="693" y="238">No (2.9)</text>
+    </g>
+    <g fill="#DFEAFB" stroke="#4C6A9A">
+      <rect x="38" y="298" width="373" height="69" rx="12"/>
+      <rect x="489" y="298" width="373" height="69" rx="12"/>
+    </g>
+    <g text-anchor="middle" font-size="25" font-weight="700">
+      <text x="224" y="341">Alcanza el mínimo</text>
+      <text x="677" y="341">Queda por debajo</text>
+    </g>
+  </g>
+</svg>

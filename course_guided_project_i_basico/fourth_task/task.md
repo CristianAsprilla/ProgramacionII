@@ -1,6 +1,6 @@
-# Paso 4: IMC y categoria de salud
+# Paso 4: IMC y categoría de salud
 
-En este paso vas a anadir informacion de salud a la tarjeta. Implementa dos funciones que calculan el IMC y clasifican el resultado.
+En este paso vas a añadir información de salud a la tarjeta. Implementa dos funciones que calculan el IMC y clasifican el resultado.
 
 ## Objetivo
 
@@ -15,9 +15,9 @@ Calcula el IMC: `IMC = peso / altura^2`. Redondea a 2 decimales con `round()`.
 
 ### `categoria_imc(imc)`
 
-Clasifica el IMC en una categoria segun la OMS:
+Clasifica el IMC en una categoría según la OMS:
 
-| Rango | Categoria |
+| Rango | Categoría |
 |---|---|
 | IMC < 18.5 | `bajo peso` |
 | 18.5 <= IMC < 25 | `normal` |
@@ -27,9 +27,9 @@ Clasifica el IMC en una categoria segun la OMS:
 ## Pistas
 
 - Usa `round(valor, 2)` para el IMC.
-- Usa `if/elif/else` para la categoria.
+- Usa `if/elif/else` para la categoría.
 - Cuidado con el orden de las comparaciones (de menor a mayor).
 
-## ¿Como probar?
+## ¿Cómo probar?
 
-Hace clic en **Check** y verifica que los 6 tests pasen.
+Haz clic en **Check** y comprueba que pasan las pruebas.

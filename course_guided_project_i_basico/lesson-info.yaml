@@ -1,4 +1,4 @@
-custom_name: "Proyecto Guiado I: Tarjeta de presentacion del estudiante"
+custom_name: "Proyecto Guiado I: Tarjeta de presentación del estudiante"
 content:
   - theory_task
   - first_task
@@ -7,3 +7,4 @@ content:
   - fourth_task
   - fifth_task
   - sixth_task
+  - reto_individual

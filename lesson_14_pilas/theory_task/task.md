@@ -28,6 +28,8 @@ print(pila.pop())  # pop: primero
 print(len(pila) == 0)  # is_empty: True
 ```
 
+![La pila empieza con primero. Al agregar segundo, segundo queda en la cima. Pop devuelve segundo y deja primero en la pila.](secuencia_pila_lifo.png)
+
 Antes de usar `pop` o consultar la cima, conviene comprobar si la pila está vacía. Así evitamos
 intentar retirar un elemento que no existe.
 

@@ -1,6 +1,6 @@
 # Ejercicio: transponer una matriz
 
-La transpuesta de una matriz intercambia filas por columnas. En esta actividad vas a implementar esa operacion fundamental.
+La transpuesta de una matriz intercambia filas por columnas. En esta actividad vas a implementar esa operación fundamental.
 
 ## Objetivo
 
@@ -15,9 +15,9 @@ Implementa `transponer(matriz)` que retorne la matriz transpuesta.
 
 ## Pistas
 
-- Podes usar `zip(*matriz)` que es la forma mas pythonica.
-- O con listas por comprension: `[[fila[i] for fila in matriz] for i in range(len(matriz[0]))]`.
+- Puedes usar `zip(*matriz)` que es la forma más directa.
+- O con listas por comprensión: `[[fila[i] for fila in matriz] for i in range(len(matriz[0]))]`.
 
-## ¿Como probar?
+## ¿Cómo probar?
 
-Hace clic en **Check** y verifica que los 5 tests pasen.
+Haz clic en **Check** y comprueba que pasan las pruebas.

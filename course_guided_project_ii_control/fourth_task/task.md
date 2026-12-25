@@ -1,6 +1,6 @@
 # Paso 4: ordenar las notas
 
-En este paso vas a anadir una funcion para **ordenar las notas** (de menor a mayor o de mayor a menor).
+En este paso vas a añadir una función para **ordenar las notas** (de menor a mayor o de mayor a menor).
 
 ## Objetivo
 
@@ -21,6 +21,6 @@ Retorna una **nueva** lista con las notas ordenadas.
 - `sorted(lista, reverse=descendente)` retorna una nueva lista ordenada sin modificar la original.
 - Si usas `.sort()` modifica la lista original, eso **no** es lo que queremos.
 
-## ¿Como probar?
+## ¿Cómo probar?
 
-Hace clic en **Check** y verifica que los 4 tests pasen.
+Haz clic en **Check** y comprueba que pasan las pruebas.

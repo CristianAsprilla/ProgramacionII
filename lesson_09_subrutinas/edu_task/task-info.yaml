@@ -1,12 +1,21 @@
 type: edu
-custom_name: "Creá un módulo de geometría"
+custom_name: Creá un módulo de geometría
 files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 279
-        length: 85
-        placeholder_text: "# TODO: implementa los calculos de areas y retorna la tupla (circulo, rectangulo)"
+      - offset: 142
+        length: 61
+        placeholder_text: "# TODO: usa las funciones del módulo y devuelve las dos áreas"
+  - name: geometria.py
+    visible: true
+    placeholders:
+      - offset: 185
+        length: 42
+        placeholder_text: "# TODO: devuelve el área con pi y el radio"
+      - offset: 446
+        length: 48
+        placeholder_text: "# TODO: devuelve el área con la base y la altura"
   - name: tests/test.py
     visible: true
   - name: tests/__init__.py

@@ -4,8 +4,8 @@ files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 79
-        length: 44
+      - offset: 83
+        length: 40
         placeholder_text: "# TODO: completa la lectura y la salida."
   - name: tests/input.txt
     visible: true

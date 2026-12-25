@@ -1,8 +1,8 @@
-# Quiz de escritorio: parametros por defecto
+# Prueba de escritorio: parámetros por defecto
 
 ## Pregunta
 
-¿Que imprime este codigo?
+¿Qué imprime este código?
 
 ```python
 def saludar(nombre="Maria"):
@@ -13,4 +13,4 @@ saludar("Ana")
 
 ## Pista
 
-Cuando llamas a una funcion con argumento, ese argumento **reemplaza** al valor por defecto. `saludar("Ana")` usa `"Ana"`, no `"Maria"`.
+Cuando llamas a una función con argumento, ese argumento **reemplaza** al valor por defecto. `saludar("Ana")` usa `"Ana"`, no `"Maria"`.

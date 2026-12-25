@@ -4,8 +4,8 @@ files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 237
-        length: 68
+      - offset: 241
+        length: 64
         placeholder_text: "# TODO: construye la transpuesta intercambiando filas y columnas"
   - name: tests/test.py
     visible: true

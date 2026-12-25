@@ -11,7 +11,7 @@ class TestIntegracion(unittest.TestCase):
         notas = []
         agregar_nota(notas, 80)
         agregar_nota(notas, 90)
-        self.assertEqual(len(notas), 2)
+        self.assertEqual(2, len(notas))
         self.assertIn("80", listar_notas(notas))
         self.assertIn("90", listar_notas(notas))
 
@@ -19,9 +19,9 @@ class TestIntegracion(unittest.TestCase):
         notas = []
         agregar_nota(notas, 100)
         agregar_nota(notas, 80)
-        self.assertEqual(calcular_promedio(notas), 90.0)
-        self.assertEqual(nota_maxima(notas), 100)
-        self.assertEqual(nota_minima(notas), 80)
+        self.assertEqual(90.0, calcular_promedio(notas))
+        self.assertEqual(100, nota_maxima(notas))
+        self.assertEqual(80, nota_minima(notas))
 
 
 class TestEjecutarOpcion(unittest.TestCase):

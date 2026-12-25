@@ -43,6 +43,8 @@ print(notas[0][1])  # Fila 0, columna 1: 4.0
 notas[1][2] = 4.7   # Cambia la fila 1, columna 2
 ```
 
+![Matriz de tres filas y tres columnas. La celda destacada de fila 1 y columna 2 vale 4.6. Los índices empiezan en 0.](indices_matriz_notas.png)
+
 La expresión `notas[i][j]` significa: primero busca la fila `i` y después el elemento `j`
 dentro de esa fila. Un índice inválido produce `IndexError`.
 
@@ -88,3 +90,33 @@ diagonal principal.
 
 **Idea clave:** una matriz es una lista de listas; para recorrer todos sus datos normalmente
 necesitas un `for` externo y un `for` interno.
+
+## Buscar y ordenar sin perder la relación entre filas y columnas
+
+Para buscar una nota concreta y conservar su ubicación, puedes recorrer los
+dos índices y guardar las coordenadas de cada coincidencia. Por ejemplo,
+`4.6` aparece en la posición `(1, 2)` de la matriz de notas.
+
+```python
+coordenadas = []
+for i in range(len(notas)):
+    for j in range(len(notas[i])):
+        if notas[i][j] == 4.6:
+            coordenadas.append((i, j))
+print(coordenadas)
+```
+
+Si cada columna representa una materia, ordenar una fila por sí sola
+reorganiza sus materias. Para presentar a los estudiantes por la nota de la
+primera materia, puedes ordenar **las filas completas** y conservar la
+relación entre cada nota y su columna.
+
+```python
+filas_ordenadas = sorted(notas, key=lambda fila: fila[0])
+print(filas_ordenadas)
+```
+
+Prueba ambos recorridos con una matriz de dos filas y cuatro columnas.
+Busca un valor repetido, escribe sus coordenadas esperadas y compruébalas.
+Luego ordena las filas por la última columna y explica cómo verificaste que
+cada fila conservó sus valores en las materias originales.

@@ -1,9 +1,9 @@
-# Quiz: constantes en Python
+# Cuestionario: constantes en Python
 
 ## Pregunta
 
-Segun la convencion **PEP 8**, ¿como se escriben las constantes en Python?
+Según la convención **PEP 8**, ¿cómo se escriben las constantes en Python?
 
 ## Pista
 
-Python no tiene `const` como keyword (a diferencia de otros lenguajes), pero la convencion PEP 8 es un nombre que **identifica claramente** que el valor no debe cambiar.
+Python no tiene `const` como palabra reservada (a diferencia de otros lenguajes), pero la convención PEP 8 es un nombre que **identifica claramente** que el valor no debe cambiar.

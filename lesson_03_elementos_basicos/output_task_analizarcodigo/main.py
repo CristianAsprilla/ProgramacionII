@@ -13,6 +13,8 @@ def identificar(identificador):
 
 if __name__ == "__main__":
     for linea in sys.stdin:
+        if linea.strip() == "FIN":
+            break
         identificador = linea.split("=", 1)[0].strip()
         if identificar(identificador):
             print(f"válido: {identificador}")

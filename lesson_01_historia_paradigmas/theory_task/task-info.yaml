@@ -4,8 +4,17 @@ files:
   - name: main.py
     visible: true
   - name: academy_logo.png
-    visible: true
+    visible: false
     is_binary: true
   - name: academy_logo_dark.png
-    visible: true
+    visible: false
+    is_binary: true
+  - name: linea_tiempo_programacion.png
+    visible: false
+    is_binary: true
+  - name: linea_tiempo_programacion_dark.png
+    visible: false
+    is_binary: true
+  - name: guido-van-rossum.jpg
+    visible: false
     is_binary: true

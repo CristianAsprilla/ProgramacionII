@@ -1,13 +1,13 @@
 type: choice
 is_multiple_choice: false
 options:
-  - text: Hola Mundo
+  - text: HolaMundo (sin espacio)
     is_correct: false
   - text: Hola Mundo (con un espacio entre ellos)
     is_correct: true
   - text: "Hola,Mundo (con coma)"
     is_correct: false
-  - text: "Error: se necesitan mas argumentos"
+  - text: "Error: se necesitan m&aacute;s argumentos"
     is_correct: false
 message_correct: "Correcto. Cuando print() recibe varios argumentos separados por\
   \ coma, los imprime separados por un espacio por defecto. 'Hola' y 'Mundo' se imprimen\

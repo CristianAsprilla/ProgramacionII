@@ -5,28 +5,28 @@ from main import tipo_variable
 class TestTipoVariable(unittest.TestCase):
 
     def test_int(self):
-        self.assertEqual(tipo_variable(5), "int")
-        self.assertEqual(tipo_variable(0), "int")
-        self.assertEqual(tipo_variable(-10), "int")
+        self.assertEqual("int", tipo_variable(5))
+        self.assertEqual("int", tipo_variable(0))
+        self.assertEqual("int", tipo_variable(-10))
 
     def test_float(self):
-        self.assertEqual(tipo_variable(3.14), "float")
-        self.assertEqual(tipo_variable(0.0), "float")
-        self.assertEqual(tipo_variable(-2.5), "float")
+        self.assertEqual("float", tipo_variable(3.14))
+        self.assertEqual("float", tipo_variable(0.0))
+        self.assertEqual("float", tipo_variable(-2.5))
 
     def test_str(self):
-        self.assertEqual(tipo_variable("hola"), "str")
-        self.assertEqual(tipo_variable(""), "str")
+        self.assertEqual("str", tipo_variable("hola"))
+        self.assertEqual("str", tipo_variable(""))
 
     def test_bool(self):
-        self.assertEqual(tipo_variable(True), "bool")
-        self.assertEqual(tipo_variable(False), "bool")
+        self.assertEqual("bool", tipo_variable(True))
+        self.assertEqual("bool", tipo_variable(False))
 
     def test_list(self):
-        self.assertEqual(tipo_variable([1, 2]), "list")
-        self.assertEqual(tipo_variable([]), "list")
+        self.assertEqual("list", tipo_variable([1, 2]))
+        self.assertEqual("list", tipo_variable([]))
 
     def test_otros(self):
-        self.assertEqual(tipo_variable((1, 2)), "otro")
-        self.assertEqual(tipo_variable({1: 2}), "otro")
-        self.assertEqual(tipo_variable(None), "otro")
+        self.assertEqual("otro", tipo_variable((1, 2)))
+        self.assertEqual("otro", tipo_variable({1: 2}))
+        self.assertEqual("otro", tipo_variable(None))

@@ -1,6 +1,7 @@
-custom_name: "Leccion 9: Subrutinas y modularizacion"
+custom_name: "Lección 9: Subrutinas y modularización"
 content:
   - theory_task
+  - edu_task_parametros_mutables
   - edu_task
   - edu_task_es_primo
   - edu_task_factorial_modular

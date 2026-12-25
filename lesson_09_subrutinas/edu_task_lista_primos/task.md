@@ -16,10 +16,10 @@ Implementa `primos_hasta(n)` que retorne una lista con todos los primos menores 
 
 ## Pistas
 
-- Itera desde 2 hasta n.
-- Si el numero es primo, agregalo a la lista.
-- Podes reutilizar `es_primo()` si lo importas.
+- Recorre los enteros desde `2` hasta `n`, inclusive. Si `n < 2`, devuelve una lista vacía.
+- Si el número es primo, agrégalo a la lista.
+- Puedes reutilizar `es_primo()` si lo importas.
 
-## ¿Como probar?
+## ¿Cómo probar?
 
-Hace clic en **Check** y verifica que los 6 tests pasen.
+Haz clic en **Check** y comprueba que pasan las pruebas.

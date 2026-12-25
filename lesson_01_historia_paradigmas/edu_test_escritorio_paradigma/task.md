@@ -1,14 +1,14 @@
 # Ejercicio: prueba de escritorio de paradigmas
 
-En esta actividad vas a "leer" codigo como si fueras el computador, identificar el paradigma y predecir su comportamiento. Esto se llama **prueba de escritorio** y es una habilidad fundamental para programar.
+En esta actividad vas a "leer" código como si fueras el computador, identificar el paradigma y predecir su comportamiento. Esto se llama **prueba de escritorio** y es una habilidad fundamental para programar.
 
 ## Objetivo
 
-Implementa `predecir_output(codigo, lenguaje)` que reciba un fragmento de codigo y un lenguaje, y retorne una descripcion de su comportamiento segun el paradigma detectado.
+Implementa `predecir_output(codigo, lenguaje)` que reciba un fragmento de código y un lenguaje, y retorne una descripción de su comportamiento según el paradigma detectado.
 
 ## Como funciona
 
-| Si el codigo contiene... | El paradigma es... |
+| Si el código contiene... | El paradigma es... |
 |--------------------------|--------------------|
 | `class`, `self` | POO (orientado a objetos) |
 | `lambda`, `map`, `filter` | Funcional |
@@ -16,10 +16,10 @@ Implementa `predecir_output(codigo, lenguaje)` que reciba un fragmento de codigo
 
 ## Pistas
 
-- Converti el codigo a minusculas antes de buscar.
-- Devuelve strings como "poo", "funcional" o "imperativo".
+- Convierte el código a minúsculas antes de buscar.
+- Devuelve cadenas de texto como "poo", "funcional" o "imperativo".
 - Si hay varios paradigmas, prioriza POO > funcional > imperativo.
 
-## ¿Como probar?
+## ¿Cómo probar?
 
-Hace clic en **Check** y verifica que los 4 tests pasen.
+Haz clic en **Check** y verifica que las 4 pruebas pasen.

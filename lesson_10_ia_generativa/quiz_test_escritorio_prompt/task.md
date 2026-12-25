@@ -1,9 +1,9 @@
-# Quiz: buenas practicas con prompts de IA
+# Quiz: buenas prácticas con prompts de IA
 
 ## Pregunta
 
-Cual de las siguientes opciones es el **mejor prompt** para pedirle a una IA generativa que cree una funcion en Python?
+¿Cuál de las siguientes opciones es el **mejor prompt** para pedirle a una IA generativa que cree una función en Python?
 
 ## Pista
 
-Un buen prompt para IA es claro, especifico y da contexto. Cuanta mas informacion util des, mejor sera la respuesta.
+Un buen prompt para IA es claro, específico y da contexto. Cuanta más información útil des, mejor será la respuesta.

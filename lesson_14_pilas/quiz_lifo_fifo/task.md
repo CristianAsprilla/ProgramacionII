@@ -1,3 +1,3 @@
 # Quiz: diferencia entre pila y cola
 
-Selecciona la respuesta correcta.
+¿En qué orden salen los elementos de una pila y de una cola? Selecciona una sola opción.

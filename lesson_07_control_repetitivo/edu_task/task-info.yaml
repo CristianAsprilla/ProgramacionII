@@ -1,11 +1,11 @@
 type: edu
-custom_name: "Generá la serie de Fibonacci"
+custom_name: Generá la serie de Fibonacci
 files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 293
-        length: 68
+      - offset: 297
+        length: 64
         placeholder_text: "# TODO: construye y devuelve los primeros n números de Fibonacci"
   - name: tests/test.py
     visible: true

@@ -5,8 +5,9 @@ files:
     visible: true
     placeholders:
       - offset: 0
-        length: 60
-        placeholder_text: "# TODO Lee registros nombre,edad y muestra la persona mayor."
+        length: 68
+        placeholder_text: "# TODO: lee registros nombre,edad y muestra la persona de mayor\
+      \ edad"
   - name: tests/input.txt
     visible: true
   - name: tests/output.txt

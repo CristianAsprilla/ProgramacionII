@@ -1,9 +1,9 @@
-# Quiz: palabras que NO son keywords
+# Cuestionario: palabras reservadas en Python
 
 ## Pregunta
 
-¿Cual de las siguientes **NO** es una palabra reservada (keyword) de Python?
+¿Cuál de las siguientes **NO** es una palabra reservada de Python?
 
 ## Pista
 
-`then` se usa en otros lenguajes (como Pascal o Ruby) pero Python **no** lo necesita: usa indentacion para delimitar bloques de codigo.
+`then` se usa en otros lenguajes (como Pascal o Ruby) pero Python **no** lo necesita: usa sangría para delimitar bloques de código.

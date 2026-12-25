@@ -1,11 +1,11 @@
 type: edu
-custom_name: "Ejercicio: contar lineas de codigo"
+custom_name: "Ejercicio: contar líneas de código"
 files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 303
-        length: 58
+      - offset: 307
+        length: 54
         placeholder_text: "# TODO: cuenta lineas que no son comentarios ni vacias"
   - name: tests/test.py
     visible: true

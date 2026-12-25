@@ -1,11 +1,11 @@
 type: edu
-custom_name: "Ejercicio: filtrar numeros pares"
+custom_name: "Ejercicio: filtrar números pares"
 files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 244
-        length: 62
+      - offset: 248
+        length: 58
         placeholder_text: "# TODO: retorna una nueva lista con solo los numeros pares"
   - name: tests/test.py
     visible: true

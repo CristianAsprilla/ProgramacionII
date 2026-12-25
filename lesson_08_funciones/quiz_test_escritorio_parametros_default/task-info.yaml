@@ -2,19 +2,17 @@ type: choice
 is_multiple_choice: false
 options:
   - text: "Hola, Ana"
-    is_correct: false
-  - text: "Hola, Maria"
     is_correct: true
+  - text: "Hola, Maria"
+    is_correct: false
   - text: "Error: falta argumento"
     is_correct: false
   - text: "Hola, None"
     is_correct: false
-message_correct: "Correcto. El parametro 'nombre' tiene valor por defecto 'Maria',\
-  \ pero al llamar a saludar('Ana'), se usa 'Ana'. Asi imprime 'Hola, Ana'."
-message_incorrect: "Pista: cuando llamas a una funcion con argumento, ese argumento\
-  \ reemplaza al valor por defecto. saludar('Ana') usa 'Ana', no 'Maria'."
+message_correct: Correcto. La llamada aporta Ana como argumento de nombre.
+message_incorrect: El valor predeterminado se usa al llamar saludar() sin el argumento.
 files:
   - name: main.py
     visible: true
-custom_name: "Quiz de escritorio: parametros por defecto"
+custom_name: "Quiz de escritorio: parámetros por defecto"
 local_check: true

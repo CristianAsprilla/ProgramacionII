@@ -55,4 +55,4 @@ Devuelve un `str` con la categoría según estos rangos:
 
 ## ¿Cómo probar?
 
-Hacé clic en **Check** y verifica que pasan los 8 tests.
+Haz clic en **Check** y verifica que pasan los 8 tests.

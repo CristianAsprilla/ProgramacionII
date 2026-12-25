@@ -12,7 +12,7 @@ options:
 message_correct: "Correcto. append agrega al final, no al inicio. lst.append('d')\
   \ convierte ['a','b','c'] en ['a','b','c','d']."
 message_incorrect: "Pista: append agrega al FINAL, no al inicio. lst.append('d') agrega\
-  \ 'd' despues de 'c'."
+  \ 'd' después de 'c'."
 files:
   - name: main.py
     visible: true

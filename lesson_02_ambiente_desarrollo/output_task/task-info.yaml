@@ -5,8 +5,8 @@ files:
     visible: true
     placeholders:
       - offset: 0
-        length: 88
-        placeholder_text: "# TODO: lee argumentos de stdin o usa sys.version_info para mostrar la version de Python"
+        length: 59
+        placeholder_text: "# TODO: importa sys e imprime el número mayor de la versión"
   - name: tests/output.txt
     visible: true
   - name: tests/input.txt

@@ -1,10 +1,10 @@
-# Ejercicio: area de un circulo
+# Ejercicio: área de un círculo
 
-En esta actividad vas a implementar la formula matematica del area de un circulo: `A = π * r²`.
+En esta actividad vas a implementar la fórmula matemática del área de un círculo: `A = π * r²`.
 
 ## Objetivo
 
-Implementa `area_circulo(radio)` que reciba el radio y retorne el area usando `math.pi`.
+Implementa `area_circulo(radio)` que reciba el radio y retorne el área usando `math.pi`.
 
 ## Ejemplos
 
@@ -19,8 +19,8 @@ Implementa `area_circulo(radio)` que reciba el radio y retorne el area usando `m
 ## Pistas
 
 - Importa `math` al inicio: `import math`.
-- Formula: `area = math.pi * radio ** 2`.
+- Fórmula: `area = math.pi * radio ** 2`.
 
-## ¿Como probar?
+## ¿Cómo probar?
 
-Hace clic en **Check** y verifica que los 5 tests pasen.
+Haz clic en **Check** y verifica que las 5 pruebas pasen.

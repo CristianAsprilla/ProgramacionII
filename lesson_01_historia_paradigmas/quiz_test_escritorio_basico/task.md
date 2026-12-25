@@ -1,10 +1,10 @@
-# Quiz de escritorio: concatenacion de strings
+# Prueba de escritorio: concatenación de cadenas de texto
 
-**Prueba de escritorio**: leer el codigo y predecir que imprime. Esta es una habilidad fundamental para programar.
+**Prueba de escritorio**: leer el código y predecir qué imprime. Esta es una habilidad fundamental para programar.
 
 ## Pregunta
 
-¿Que imprime este codigo?
+¿Qué imprime este código?
 
 ```python
 print('Hola' + 'Mundo')
@@ -12,4 +12,4 @@ print('Hola' + 'Mundo')
 
 ## Pista
 
-En Python, el operador `+` entre dos strings **concatena** (une) sin agregar espacio entre ellos. Probalo mentalmente: `'Hola' + 'Mundo'` = ?
+En Python, el operador `+` entre dos cadenas de texto **concatena** (une) sin agregar espacio entre ellas. Pruébalo mentalmente: `'Hola' + 'Mundo'` = ?

@@ -4,11 +4,12 @@ files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 449
-        length: 75
-        placeholder_text: "# TODO: calcula el IMC y devolvelo redondeado a 2 decimales con round()"
-      - offset: 758
-        length: 50
+      - offset: 453
+        length: 71
+        placeholder_text: "# TODO: calcula el IMC y devolvelo redondeado a 2 decimales\
+      \ con round()"
+      - offset: 762
+        length: 46
         placeholder_text: "# TODO: implementa los rangos con if/elif/else"
   - name: tests/test.py
     visible: true

@@ -9,7 +9,7 @@ información** en nuestro programa. Para eso usamos **variables** y
 ## 1. ¿Qué es una variable?
 
 Una **variable** es un nombre que apunta a un valor guardado en la memoria.
-puedes pensarla como una **caja con una etiqueta**: la etiqueta es el
+Puedes pensarla como una **caja con una etiqueta**: la etiqueta es el
 identificador y el contenido es el valor.
 
 ```python
@@ -47,7 +47,7 @@ ITBMS = 0.07 # 7% en Panama
 
 La **convención** es solo una sugerencia: técnicamente puedes modificar el
 valor, pero no lo hagas. Cuando veas nombres en mayúsculas con guiones bajos,
-tratálos como si fueran sagrados 🙏.
+trátalos como si fueran sagrados 🙏.
 
 ---
 
@@ -108,8 +108,28 @@ La forma más simple de asignar es con `=`:
 cantidad_estudiantes = 30
 ```
 
-Pero Python trae atajos muy útiles: los **operadores de asignación
-compuestos**. Sirven para modificar el valor de una variable en el lugar.
+### Sigue el valor después de cada asignación
+
+![Después de a = 4, a vale 4 y b todavía no existe. Después de b = a, ambos valen 4. Después de a = 7, a vale 7 y b conserva 4.](flujo_asignacion.png)
+
+Los nombres `a` y `b` se asocian con valores de tipo `int`. Al ejecutar
+`b = a`, ambos apuntan al mismo valor en ese momento. Cuando reasignas
+`a`, `b` conserva su valor.
+
+Predice qué valor y tipo tiene cada nombre después de estas instrucciones.
+¿En qué línea cambia el tipo asociado a `a`?
+
+```python
+a = 9
+b = a
+a = "nueve"
+```
+
+### Asignación compuesta
+
+Los **operadores de asignación compuesta** actualizan el valor de una
+variable. Por ejemplo, `x += 3` suma 3 al valor de `x` y guarda el
+resultado en `x`.
 
 | Operador | Equivalente a | Ejemplo | Resultado |
 |---|---|---|---|
@@ -144,7 +164,7 @@ devuelve varios valores.
 ## 5. Ejemplo integrado: área de un rectángulo
 
 ```python
-# Constantes geometricas
+# Constantes geométricas
 PI = 3.14159
 ITBMS = 0.07
 
@@ -152,7 +172,7 @@ ITBMS = 0.07
 base = 8.5 # metros
 altura = 4.2 # metros
 
-# Calculos usando operadores de asignacion
+# Cálculos con operadores de asignación
 area = base * altura
 perimetro = 2 * (base + altura)
 
@@ -187,7 +207,7 @@ fíjate cómo:
 
 1. **Nombres descriptivos**: `edad_usuario` es mejor que `x`.
 2. **Constantes en mayúsculas**: `PI`, `MAX_INTENTOS`.
-3. **Una variable por línea** (evitá `a = b = c = 0` salvo que sea muy claro).
+3. **Una variable por línea** (evita `a = b = c = 0` salvo que sea muy claro).
 4. **No reutilices nombres** para cosas distintas en el mismo programa.
 5. Si una variable guarda un valor monetario (balboas en Panamá, dólares),
  sé claro con eso: `precio_en_balboas`.

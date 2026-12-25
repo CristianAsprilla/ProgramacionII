@@ -4,8 +4,8 @@ files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 266
-        length: 46
+      - offset: 270
+        length: 42
         placeholder_text: "# TODO: implementa el saludo de bienvenida"
   - name: tests/test_task.py
     visible: true

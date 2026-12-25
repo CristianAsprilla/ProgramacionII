@@ -4,8 +4,8 @@ files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 673
-        length: 86
+      - offset: 878
+        length: 82
         placeholder_text: "# TODO: implementa la tarjeta completa. Usa crear_saludo() para el saludo inicial."
   - name: tests/test_task.py
     visible: true

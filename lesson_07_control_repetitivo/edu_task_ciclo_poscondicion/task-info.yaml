@@ -1,0 +1,14 @@
+type: edu
+custom_name: Ciclo con condición al final
+files:
+  - name: main.py
+    visible: true
+    placeholders:
+      - offset: 86
+        length: 62
+        placeholder_text: "# TODO: lee cada monto antes de evaluar la condición de salida"
+  - name: tests/test.py
+    visible: true
+  - name: tests/__init__.py
+    visible: true
+    propagatable: false

@@ -4,9 +4,9 @@ files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 304
-        length: 81
-        placeholder_text: "# TODO: aplana la matriz, calcula las 3 estadisticas y retorna el diccionario"
+      - offset: 92
+        length: 60
+        placeholder_text: "# TODO: calcula el promedio de cada fila y devuelve la lista"
   - name: tests/test.py
     visible: true
   - name: tests/__init__.py

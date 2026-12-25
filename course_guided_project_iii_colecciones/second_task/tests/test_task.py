@@ -7,23 +7,23 @@ class TestRegistrarOperacion(unittest.TestCase):
     def test_agrega_una_operacion(self):
         historial = []
         registrar_operacion(historial, "agregar", {"nombre": "Cuaderno"})
-        self.assertEqual(len(historial), 1)
-        self.assertEqual(historial[0]["tipo"], "agregar")
-        self.assertEqual(historial[0]["detalles"]["nombre"], "Cuaderno")
+        self.assertEqual(1, len(historial))
+        self.assertEqual("agregar", historial[0]["tipo"])
+        self.assertEqual("Cuaderno", historial[0]["detalles"]["nombre"])
 
     def test_multiples_operaciones(self):
         historial = []
         registrar_operacion(historial, "agregar", {"nombre": "A"})
         registrar_operacion(historial, "actualizar", {"nombre": "B", "delta": 5})
-        self.assertEqual(len(historial), 2)
-        self.assertEqual(historial[1]["tipo"], "actualizar")
+        self.assertEqual(2, len(historial))
+        self.assertEqual("actualizar", historial[1]["tipo"])
 
 
 class TestVerHistorial(unittest.TestCase):
 
     def test_historial_vacio(self):
         resultado = ver_historial([])
-        self.assertIn("no", resultado.lower())
+        self.assertEqual("Sin operaciones todavía.", resultado)
 
     def test_historial_con_operaciones(self):
         historial = [

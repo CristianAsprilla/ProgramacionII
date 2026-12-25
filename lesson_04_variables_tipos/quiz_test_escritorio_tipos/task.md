@@ -1,8 +1,8 @@
-# Quiz de escritorio: type() y __name__
+# Prueba de escritorio: type() y __name__
 
 ## Pregunta
 
-¿Que imprime este codigo?
+¿Qué imprime este código?
 
 ```python
 print(type(3.14).__name__)

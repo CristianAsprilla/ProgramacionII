@@ -1,11 +1,11 @@
 type: edu
-custom_name: "Ejercicio: contar lineas de comentarios"
+custom_name: "Ejercicio: contar líneas de comentarios"
 files:
   - name: main.py
     visible: true
     placeholders:
-      - offset: 305
-        length: 48
+      - offset: 309
+        length: 44
         placeholder_text: "# TODO: cuenta las lineas que empiezan con #"
   - name: tests/test.py
     visible: true

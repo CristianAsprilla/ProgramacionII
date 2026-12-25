@@ -12,4 +12,4 @@ intercambiar(-4, 7) # (7, -4)
 intercambiar("Colón", "Panamá") # ("Panamá", "Colón")
 ```
 
-No cambies los valores originales fuera de la función; simplemente devuelve el par intercambiado. Los tests incluyen números positivos, números negativos y textos relacionados con nuestro país.
+No cambies los valores originales fuera de la función; simplemente devuelve el par intercambiado. Las pruebas incluyen números positivos, números negativos y textos relacionados con nuestro país.

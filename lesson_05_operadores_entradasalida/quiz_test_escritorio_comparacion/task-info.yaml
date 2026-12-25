@@ -1,20 +1,19 @@
 type: choice
 is_multiple_choice: false
 options:
-  - text: "True"
-    is_correct: true
-  - text: "False"
+  - text: 'True'
     is_correct: false
-  - text: 1
+  - text: 'False'
+    is_correct: true
+  - text: '1'
     is_correct: false
   - text: Error
     is_correct: false
-message_correct: Correcto. 5 > 3 es True y 2 < 1 es False. True and False da False.
-  not(False) = True.
-message_incorrect: "Pista: and da True solo si ambos operandos son True. (5 > 3) and\
-  \ (2 < 1) = True and False = False."
+message_correct: Correcto. La primera comparación da True y la segunda da False. El
+  resultado de and es False.
+message_incorrect: "Para que and dé True, las dos comparaciones tienen que ser verdaderas."
 files:
   - name: main.py
     visible: true
-custom_name: "Quiz de escritorio: operadores logicos"
+custom_name: "Quiz de escritorio: operadores lógicos"
 local_check: true

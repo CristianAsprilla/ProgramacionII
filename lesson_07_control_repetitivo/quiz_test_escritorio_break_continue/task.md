@@ -1,8 +1,8 @@
-# Quiz de escritorio: continue
+# Prueba de escritorio: continue
 
 ## Pregunta
 
-¿Que imprime este codigo?
+¿Qué imprime este código?
 
 ```python
 for i in range(1, 6):
@@ -13,4 +13,4 @@ for i in range(1, 6):
 
 ## Pista
 
-`continue` salta a la siguiente iteracion sin ejecutar el resto del bloque. Si `i` es par (`i % 2 == 0`), se ejecuta `continue` y no se imprime.
+`continue` salta a la siguiente iteración sin ejecutar el resto del bloque. Si `i` es par (`i % 2 == 0`), se ejecuta `continue` y no se imprime.

@@ -9,12 +9,12 @@ options:
     is_correct: false
   - text: Kotlin (2011)
     is_correct: false
-message_correct: "FORTRAN fue creado por IBM en 1957, es el primer lenguaje de programacion\
-  \ de alto nivel ampliamente usado."
-message_incorrect: Los lenguajes mas antiguos fueron FORTRAN (1957) y LISP (1958).
-  Python y Java son de los 90s.
+message_correct: IBM publicó FORTRAN en 1957 para facilitar la programación de cálculos
+  científicos.
+message_incorrect: "Compara las fechas de las opciones. FORTRAN apareció en 1957,\
+  \ varias décadas antes de Python y Java."
 files:
   - name: main.py
     visible: true
-custom_name: "Diagnostico: lenguajes historicos"
+custom_name: "Diagnóstico: lenguajes históricos"
 local_check: true

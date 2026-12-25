@@ -1,8 +1,8 @@
-# Quiz de escritorio: match/case
+# Prueba de escritorio: match/case
 
 ## Pregunta
 
-¿Que imprime este codigo (Python 3.10+)?
+¿Qué imprime este código (Python 3.10+)?
 
 ```python
 comando = 1
@@ -17,4 +17,4 @@ match comando:
 
 ## Pista
 
-`match/case` funciona como un switch de otros lenguajes. La variable `comando` vale `1`, asi que entra en `case 1:`.
+`match/case` funciona como un switch de otros lenguajes. La variable `comando` vale `1`, así que entra en `case 1:`.

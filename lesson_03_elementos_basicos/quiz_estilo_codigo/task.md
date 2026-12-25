@@ -1,9 +1,9 @@
-# Quiz: estilo de codigo en Python
+# Cuestionario: estilo de código en Python
 
 ## Pregunta
 
-Segun la guia de estilo **PEP 8** de Python, ¿cual es la mejor practica para nombrar variables y funciones?
+Según la guía de estilo **PEP 8** de Python, ¿cuál es la mejor práctica para nombrar variables y funciones?
 
 ## Pista
 
-La guia oficial de Python (PEP 8) recomienda un estilo consistente para que tu codigo sea legible por otros programadores.
+La guía oficial de Python (PEP 8) recomienda un estilo consistente para que tu código sea legible por otros programadores.

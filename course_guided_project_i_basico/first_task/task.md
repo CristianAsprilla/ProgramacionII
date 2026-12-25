@@ -17,13 +17,13 @@ La función debe recibir un `nombre` (texto) y una `edad` (número entero), y
 
 ## Pistas
 
-- Usá una **f-string** (`f"..."`) para concatenar el nombre y la edad de forma
+- Usa una **f-string** (`f"..."`) para concatenar el nombre y la edad de forma
   legible.
 - El saludo no tiene que ser exactamente igual al ejemplo, pero **debe mencionar
-  el nombre y la edad** (esto es lo que verifican los tests).
-- Mantenelo corto: una sola línea de texto es suficiente.
+  el nombre y la edad** (esto es lo que verifican las pruebas).
+- Mantenlo corto: una sola línea de texto es suficiente.
 
 ## ¿Cómo probar?
 
-Hacé clic en el botón **Check** cuando hayas escrito tu solución. Los tests
+Haz clic en el botón **Check** cuando hayas escrito tu solución. las pruebas
 asegurarán que el saludo contiene tu nombre y tu edad.

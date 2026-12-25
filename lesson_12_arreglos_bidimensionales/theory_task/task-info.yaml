@@ -3,3 +3,9 @@ custom_name: "Teoría: arreglos bidimensionales"
 files:
   - name: main.py
     visible: true
+  - name: indices_matriz_notas.png
+    visible: false
+    is_binary: true
+  - name: indices_matriz_notas_dark.png
+    visible: false
+    is_binary: true

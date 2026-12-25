@@ -8,4 +8,4 @@ n! = 1 × 2 × 3 × … × n
 
 Por convención, `0! = 1` y `1! = 1`. Por ejemplo, `5! = 120`.
 
-Implementa `factorial_iterativo(n)` usando un ciclo (`for` o `while`). No uses recursión: en esta lección practicamos cómo acumular un resultado dentro de un lazo. Mantén la validación: un valor negativo debe lanzar `ValueError("N debe ser no negativo")`.
+Implementa `factorial_iterativo(n)` usando un ciclo (`for` o `while`) para acumular el producto. Si `n` es negativo, lanza `ValueError("N debe ser no negativo")`.

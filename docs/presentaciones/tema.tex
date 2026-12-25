@@ -1,0 +1,114 @@
+\usepackage{graphicx}
+\usepackage{listings}
+\usepackage[spanish,es-nodecimaldot,es-noshorthands]{babel}
+
+\definecolor{tinta}{HTML}{172742}
+\definecolor{azul}{HTML}{2358A5}
+\definecolor{suave}{HTML}{F0F5FC}
+\definecolor{gris}{HTML}{435570}
+\usecolortheme{default}
+\setbeamercolor{normal text}{fg=tinta,bg=white}
+\setbeamercolor{structure}{fg=azul}
+\setbeamercolor{frametitle}{fg=tinta}
+\setbeamercolor{block title}{fg=white,bg=azul}
+\setbeamercolor{block body}{fg=tinta,bg=suave}
+\setbeamercolor{pie}{fg=gris,bg=suave}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize items}[circle]
+\setbeamersize{text margin left=9mm,text margin right=9mm}
+\setbeamerfont{frametitle}{size=\LARGE,series=\bfseries}
+\setbeamerfont{block title}{series=\bfseries}
+\setbeamertemplate{footline}{
+  \begin{beamercolorbox}[wd=\paperwidth,ht=2.6ex,dp=1.1ex,leftskip=9mm,rightskip=9mm]{pie}
+    \insertshorttitle\hspace{.8em}\insertsectionhead\hfill
+    \hyperlink{indice}{Índice}\hspace{.8em}\insertframenumber
+  \end{beamercolorbox}
+}
+\lstset{language=Python,basicstyle=\ttfamily\footnotesize,
+  keywordstyle=\color{azul}\bfseries,backgroundcolor=\color{suave},
+  showstringspaces=false,columns=fullflexible,keepspaces=true,
+  xleftmargin=5pt,xrightmargin=3pt,aboveskip=5pt,belowskip=5pt,
+  literate={á}{{\'a}}1 {é}{{\'e}}1 {í}{{\'i}}1 {ó}{{\'o}}1 {ú}{{\'u}}1 {ñ}{{\~n}}1
+}
+
+\graphicspath{{../../lesson_01_historia_paradigmas/theory_task/}}
+
+\newcommand{\portada}[4]{%
+  \begin{frame}[plain]
+    \begin{columns}[c,onlytextwidth]
+      \begin{column}{.52\textwidth}
+        {\large\color{azul}\textbf{Programación II}\par}
+        \medskip
+        {\Huge\bfseries #1\par}
+        \medskip
+        {\color{gris}Undécimo grado. #2 trimestre\par}
+      \end{column}
+      \begin{column}{.44\textwidth}
+        \includegraphics[width=\linewidth,height=5.3cm,keepaspectratio]{#3}\par
+        \smallskip
+        {\scriptsize\color{gris}#4\par}
+      \end{column}
+    \end{columns}
+  \end{frame}%
+  \begin{frame}[label=indice]{Lecciones y proyecto}
+    \tableofcontents[hideallsubsections]
+  \end{frame}%
+}
+
+\newcommand{\objetivo}[1]{\textbf{Objetivo}\par\smallskip #1\par\medskip}
+\newcommand{\visual}[4]{%
+  \begin{frame}{#1}
+    \begin{columns}[c,onlytextwidth]
+      \begin{column}{.63\textwidth}
+        \centering
+        \includegraphics[width=\linewidth,height=5cm,keepaspectratio]{#2}
+      \end{column}
+      \begin{column}{.33\textwidth}
+        \raggedright
+        \objetivo{#3}
+        #4
+      \end{column}
+    \end{columns}
+  \end{frame}%
+}
+
+\newcommand{\demostracion}[3]{%
+  \begin{frame}{#1}
+    \begin{columns}[c,onlytextwidth]
+      \begin{column}{.66\textwidth}
+        \lstinputlisting{ejemplos/#2.py}
+      \end{column}
+      \begin{column}{.31\textwidth}
+        \raggedright
+        \textbf{Antes de ejecutar}\par\smallskip
+        #3
+      \end{column}
+    \end{columns}
+  \end{frame}%
+}
+
+\newcommand{\practica}[3]{%
+  \begin{frame}{#1}
+    \begin{block}{Actividad de aula}
+      #2
+    \end{block}
+    \medskip
+    \begin{block}{Cierre individual}
+      #3
+    \end{block}
+  \end{frame}%
+}
+
+\newcommand{\evaluacion}[3]{%
+  \begin{frame}{Reto individual y rúbrica}
+    \textbf{#1}\par\smallskip
+    #2\par\medskip
+    \begin{description}
+      \item[Funcionamiento \hfill 400] El programa cumple la consigna.
+      \item[Diseño \hfill 200] La traza explica #3.
+      \item[Pruebas \hfill 200] El caso propio incluye resultado esperado y observado.
+      \item[Explicación \hfill 200] Predices un cambio y demuestras su efecto.
+    \end{description}
+    Entrega \texttt{main.py} y tu hoja de evidencias. Trabaja sin asistentes de IA.
+  \end{frame}%
+}
